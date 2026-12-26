@@ -1,0 +1,928 @@
+{
+  "course": {
+    "id": "spanish-b1-intermediate",
+    "title": "Spanish B1 - Intermediate",
+    "description": "Develop fluency in Spanish: hold conversations, express opinions, travel with confidence, and tell stories in past and future tenses.",
+    "level": "B1",
+    "language": "Spanish",
+    "nativeLanguage": "English",
+    "prerequisite": "spanish-a2-elementary",
+    "totalUnits": 12,
+    "estimatedHours": 48,
+    "version": "1.1.0",
+    "tts": {
+      "locale": "es-ES",
+      "fallbackLocale": "es-MX",
+      "speechRate": 0.45,
+      "pitch": 1.0,
+      "volume": 1.0,
+      "autoPlayVocabulary": true,
+      "autoPlayExercises": false,
+      "highlightOnSpeak": true,
+      "slowSpeedFactor": 0.65
+    }
+  },
+  "units": [
+    {
+      "id": 1,
+      "title": "Expressing Opinions & Preferences",
+      "description": "Learn to give opinions, agree, disagree, and express preferences using subjunctive triggers and opinion phrases.",
+      "icon": "thumb_up",
+      "estimatedMinutes": 240,
+      "tts": { "locale": "es-ES", "speechRate": 0.45 },
+      "vocabulary": [
+        { "spanish": "creo que", "english": "I think that", "pronunciation": "KREH-oh keh", "ttsText": "creo que", "ttsLocale": "es-ES" },
+        { "spanish": "pienso que", "english": "I think that", "pronunciation": "PYEHN-soh keh", "ttsText": "pienso que", "ttsLocale": "es-ES" },
+        { "spanish": "en mi opinión", "english": "in my opinion", "pronunciation": "ehn mee oh-pee-NYOHN", "ttsText": "en mi opinión", "ttsLocale": "es-ES" },
+        { "spanish": "estoy de acuerdo", "english": "I agree", "pronunciation": "ehs-TOY deh ah-KWEHR-doh", "ttsText": "estoy de acuerdo", "ttsLocale": "es-ES" },
+        { "spanish": "no estoy de acuerdo", "english": "I disagree", "pronunciation": "noh ehs-TOY deh ah-KWEHR-doh", "ttsText": "no estoy de acuerdo", "ttsLocale": "es-ES" },
+        { "spanish": "tienes razón", "english": "you're right", "pronunciation": "TYEH-nehs rah-SOHN", "ttsText": "tienes razón", "ttsLocale": "es-ES" },
+        { "spanish": "depende de", "english": "it depends on", "pronunciation": "deh-PEHN-deh deh", "ttsText": "depende de", "ttsLocale": "es-ES" },
+        { "spanish": "por un lado... por otro lado", "english": "on one hand... on the other hand", "pronunciation": "pohr oon LAH-doh... pohr OH-troh LAH-doh", "ttsText": "por un lado... por otro lado", "ttsLocale": "es-ES" },
+        { "spanish": "sin embargo", "english": "however", "pronunciation": "seen ehm-BAHR-goh", "ttsText": "sin embargo", "ttsLocale": "es-ES" },
+        { "spanish": "aunque", "english": "although", "pronunciation": "AWN-keh", "ttsText": "aunque", "ttsLocale": "es-ES" },
+        { "spanish": "me parece que", "english": "it seems to me that", "pronunciation": "meh pah-REH-seh keh", "ttsText": "me parece que", "ttsLocale": "es-ES" },
+        { "spanish": "prefiero", "english": "I prefer", "pronunciation": "preh-FYEH-roh", "ttsText": "prefiero", "ttsLocale": "es-ES" },
+        { "spanish": "me encanta", "english": "I love", "pronunciation": "meh ehn-KAHN-tah", "ttsText": "me encanta", "ttsLocale": "es-ES" },
+        { "spanish": "no soporto", "english": "I can't stand", "pronunciation": "noh soh-POHR-toh", "ttsText": "no soporto", "ttsLocale": "es-ES" }
+      ],
+      "grammar": [
+        {
+          "topic": "Opinion Phrases + Indicative vs. Subjunctive",
+          "explanation": "'Creo que', 'pienso que', 'me parece que' + indicative when affirmative. But 'no creo que', 'no pienso que' + subjunctive.",
+          "examples": [
+            { "text": "Creo que es una buena idea. (affirmative + indicative)", "ttsText": "Creo que es una buena idea.", "ttsLocale": "es-ES" },
+            { "text": "No creo que sea una buena idea. (negative + subjunctive)", "ttsText": "No creo que sea una buena idea.", "ttsLocale": "es-ES" },
+            { "text": "Me parece que tiene razón. / No me parece que tenga razón.", "ttsText": "Me parece que tiene razón. No me parece que tenga razón.", "ttsLocale": "es-ES" }
+          ]
+        },
+        {
+          "topic": "Present Subjunctive (Regular Formation)",
+          "explanation": "Take the yo form of present indicative, drop the '-o', add opposite endings: -AR → -e, -es, -e, -emos, -éis, -en. -ER/-IR → -a, -as, -a, -amos, -áis, -an.",
+          "examples": [
+            { "text": "hablar → hable, hables, hable, hablemos, habléis, hablen", "ttsText": "hablar: hable, hables, hable, hablemos, habléis, hablen.", "ttsLocale": "es-ES" },
+            { "text": "comer → coma, comas, coma, comamos, comáis, coman", "ttsText": "comer: coma, comas, coma, comamos, comáis, coman.", "ttsLocale": "es-ES" },
+            { "text": "vivir → viva, vivas, viva, vivamos, viváis, vivan", "ttsText": "vivir: viva, vivas, viva, vivamos, viváis, vivan.", "ttsLocale": "es-ES" }
+          ]
+        },
+        {
+          "topic": "Subjunctive Triggers: Ojalá, Es importante que, Quiero que",
+          "explanation": "Expressions of wish, emotion, doubt, or necessity trigger the subjunctive.",
+          "examples": [
+            { "text": "Ojalá haga buen tiempo mañana.", "ttsText": "Ojalá haga buen tiempo mañana.", "ttsLocale": "es-ES" },
+            { "text": "Es importante que estudies todos los días.", "ttsText": "Es importante que estudies todos los días.", "ttsLocale": "es-ES" },
+            { "text": "Quiero que vengas a la fiesta.", "ttsText": "Quiero que vengas a la fiesta.", "ttsLocale": "es-ES" }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Complete: 'No creo que ___ (ser) verdad.'",
+          "questionTts": { "text": "Complete: No creo que... verdad. Ser.", "locale": "en-US" },
+          "options": ["es", "sea", "será", "fue"],
+          "optionTts": [
+            { "text": "es", "locale": "es-ES" },
+            { "text": "sea", "locale": "es-ES" },
+            { "text": "será", "locale": "es-ES" },
+            { "text": "fue", "locale": "es-ES" }
+          ],
+          "answer": "sea",
+          "answerTts": { "text": "No creo que sea verdad.", "locale": "es-ES" }
+        },
+        {
+          "type": "fill_blank",
+          "question": "Ojalá ___ (hacer) buen tiempo mañana.",
+          "questionTts": { "text": "Ojalá... buen tiempo mañana. Hacer.", "locale": "es-ES" },
+          "answer": "haga",
+          "answerTts": { "text": "Ojalá haga buen tiempo mañana.", "locale": "es-ES" }
+        },
+        {
+          "type": "multiple_choice",
+          "question": "Which phrase expresses disagreement?",
+          "questionTts": { "text": "Which phrase expresses disagreement?", "locale": "en-US" },
+          "options": ["Tienes razón", "Estoy de acuerdo", "No estoy de acuerdo", "Me parece bien"],
+          "optionTts": [
+            { "text": "Tienes razón", "locale": "es-ES" },
+            { "text": "Estoy de acuerdo", "locale": "es-ES" },
+            { "text": "No estoy de acuerdo", "locale": "es-ES" },
+            { "text": "Me parece bien", "locale": "es-ES" }
+          ],
+          "answer": "No estoy de acuerdo",
+          "answerTts": { "text": "No estoy de acuerdo.", "locale": "es-ES" }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Telling Stories & Anecdotes",
+      "description": "Narrate past events with fluency using preterite, imperfect, and past perfect together.",
+      "icon": "auto_stories",
+      "estimatedMinutes": 240,
+      "tts": { "locale": "es-ES", "speechRate": 0.45 },
+      "vocabulary": [
+        { "spanish": "de repente", "english": "suddenly", "pronunciation": "deh reh-PEHN-teh", "ttsText": "de repente", "ttsLocale": "es-ES" },
+        { "spanish": "de pronto", "english": "all of a sudden", "pronunciation": "deh PROHN-toh", "ttsText": "de pronto", "ttsLocale": "es-ES" },
+        { "spanish": "mientras", "english": "while", "pronunciation": "MYEHN-trahs", "ttsText": "mientras", "ttsLocale": "es-ES" },
+        { "spanish": "cuando de pronto", "english": "when suddenly", "pronunciation": "KWAHN-doh deh PROHN-toh", "ttsText": "cuando de pronto", "ttsLocale": "es-ES" },
+        { "spanish": "al final", "english": "in the end", "pronunciation": "ahl fee-NAHL", "ttsText": "al final", "ttsLocale": "es-ES" },
+        { "spanish": "resulta que", "english": "it turns out that", "pronunciation": "reh-SOOL-tah keh", "ttsText": "resulta que", "ttsLocale": "es-ES" },
+        { "spanish": "por casualidad", "english": "by chance", "pronunciation": "pohr kah-soo-ah-lee-DAHD", "ttsText": "por casualidad", "ttsLocale": "es-ES" },
+        { "spanish": "sin querer", "english": "unintentionally", "pronunciation": "seen keh-REHR", "ttsText": "sin querer", "ttsLocale": "es-ES" },
+        { "spanish": "dar un susto", "english": "to give a fright", "pronunciation": "dar oon SOOS-toh", "ttsText": "dar un susto", "ttsLocale": "es-ES" },
+        { "spanish": "pasarlo bien/mal", "english": "to have a good/bad time", "pronunciation": "pah-SAR-loh BYEHN/MAHL", "ttsText": "pasarlo bien. pasarlo mal.", "ttsLocale": "es-ES" },
+        { "spanish": "me pasó algo increíble", "english": "something incredible happened to me", "pronunciation": "meh pah-SOH AHL-goh een-kreh-EE-bleh", "ttsText": "me pasó algo increíble", "ttsLocale": "es-ES" },
+        { "spanish": "había + participio", "english": "had + past participle (past perfect)", "pronunciation": "ah-BEE-ah", "ttsText": "había más participio", "ttsLocale": "es-ES" }
+      ],
+      "grammar": [
+        {
+          "topic": "Preterite vs. Imperfect in Narratives",
+          "explanation": "Imperfect sets the scene and describes background actions/states. Preterite marks completed actions that advance the story. Use them together for rich narratives.",
+          "examples": [
+            { "text": "Estaba en casa cuando sonó el teléfono. (I was at home when the phone rang.)", "ttsText": "Estaba en casa cuando sonó el teléfono.", "ttsLocale": "es-ES" },
+            { "text": "Mientras caminaba por la calle, vi a mi amigo. (While I was walking down the street, I saw my friend.)", "ttsText": "Mientras caminaba por la calle, vi a mi amigo.", "ttsLocale": "es-ES" },
+            { "text": "Hacía frío y la gente esperaba en la parada. De repente, llegó el autobús.", "ttsText": "Hacía frío y la gente esperaba en la parada. De repente, llegó el autobús.", "ttsLocale": "es-ES" }
+          ]
+        },
+        {
+          "topic": "Past Perfect (Pretérito Pluscuamperfecto)",
+          "explanation": "Form: imperfect of 'haber' (había, habías, había, habíamos, habíais, habían) + past participle. Used for actions that happened before another past action.",
+          "examples": [
+            { "text": "Cuando llegué a la estación, el tren ya había salido. (When I arrived, the train had already left.)", "ttsText": "Cuando llegué a la estación, el tren ya había salido.", "ttsLocale": "es-ES" },
+            { "text": "No pude entrar porque había olvidado las llaves. (I couldn't enter because I had forgotten the keys.)", "ttsText": "No pude entrar porque había olvidado las llaves.", "ttsLocale": "es-ES" },
+            { "text": "Ella me dijo que ya había visto esa película.", "ttsText": "Ella me dijo que ya había visto esa película.", "ttsLocale": "es-ES" }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Complete: 'Cuando llegué, ellos ya ___ (comer).'",
+          "questionTts": { "text": "Complete: Cuando llegué, ellos ya... Comer.", "locale": "en-US" },
+          "options": ["comieron", "comían", "habían comido", "han comido"],
+          "optionTts": [
+            { "text": "comieron", "locale": "es-ES" },
+            { "text": "comían", "locale": "es-ES" },
+            { "text": "habían comido", "locale": "es-ES" },
+            { "text": "han comido", "locale": "es-ES" }
+          ],
+          "answer": "habían comido",
+          "answerTts": { "text": "Cuando llegué, ellos ya habían comido.", "locale": "es-ES" }
+        },
+        {
+          "type": "fill_blank",
+          "question": "Mientras yo ___ (leer), mi madre cocinaba.",
+          "questionTts": { "text": "Mientras yo... mi madre cocinaba. Leer.", "locale": "es-ES" },
+          "answer": "leía",
+          "answerTts": { "text": "Mientras yo leía, mi madre cocinaba.", "locale": "es-ES" }
+        },
+        {
+          "type": "multiple_choice",
+          "question": "Which word introduces a surprising turn in a story?",
+          "questionTts": { "text": "Which word introduces a surprising turn in a story?", "locale": "en-US" },
+          "options": ["Mientras", "De repente", "Sin embargo", "Por eso"],
+          "optionTts": [
+            { "text": "Mientras", "locale": "es-ES" },
+            { "text": "De repente", "locale": "es-ES" },
+            { "text": "Sin embargo", "locale": "es-ES" },
+            { "text": "Por eso", "locale": "es-ES" }
+          ],
+          "answer": "De repente",
+          "answerTts": { "text": "De repente.", "locale": "es-ES" }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Travel & Planning a Trip",
+      "description": "Plan trips, book accommodation, and talk about travel experiences and future plans.",
+      "icon": "flight",
+      "estimatedMinutes": 240,
+      "tts": { "locale": "es-ES", "speechRate": 0.45 },
+      "vocabulary": [
+        { "spanish": "reservar", "english": "to book / reserve", "pronunciation": "reh-sehr-BAR", "ttsText": "reservar", "ttsLocale": "es-ES" },
+        { "spanish": "el vuelo", "english": "the flight", "pronunciation": "ehl BWEH-loh", "ttsText": "el vuelo", "ttsLocale": "es-ES" },
+        { "spanish": "el alojamiento", "english": "the accommodation", "pronunciation": "ehl ah-loh-hah-MYEHN-toh", "ttsText": "el alojamiento", "ttsLocale": "es-ES" },
+        { "spanish": "el hostel", "english": "the hostel", "pronunciation": "ehl ohs-TEHL", "ttsText": "el hostel", "ttsLocale": "es-ES" },
+        { "spanish": "la habitación doble", "english": "the double room", "pronunciation": "lah ah-bee-tah-SYOHN DOH-bleh", "ttsText": "la habitación doble", "ttsLocale": "es-ES" },
+        { "spanish": "la pensión completa", "english": "full board", "pronunciation": "lah pehn-SYOHN kohm-PLEH-tah", "ttsText": "la pensión completa", "ttsLocale": "es-ES" },
+        { "spanish": "el seguro de viaje", "english": "travel insurance", "pronunciation": "ehl seh-GOO-roh deh BYAH-heh", "ttsText": "el seguro de viaje", "ttsLocale": "es-ES" },
+        { "spanish": "hacer las maletas", "english": "to pack the suitcases", "pronunciation": "ah-SEHR lahs mah-LEH-tahs", "ttsText": "hacer las maletas", "ttsLocale": "es-ES" },
+        { "spanish": "el equipaje de mano", "english": "hand luggage", "pronunciation": "ehl eh-kee-PAH-heh deh MAH-noh", "ttsText": "el equipaje de mano", "ttsLocale": "es-ES" },
+        { "spanish": "el itinerario", "english": "the itinerary", "pronunciation": "ehl ee-tee-neh-RAH-ryoh", "ttsText": "el itinerario", "ttsLocale": "es-ES" },
+        { "spanish": "ir de excursión", "english": "to go on an excursion", "pronunciation": "eer deh ehs-koor-SYOHN", "ttsText": "ir de excursión", "ttsLocale": "es-ES" },
+        { "spanish": "el paisaje", "english": "the landscape", "pronunciation": "ehl pah-ee-SAH-heh", "ttsText": "el paisaje", "ttsLocale": "es-ES" },
+        { "spanish": "merecer la pena", "english": "to be worth it", "pronunciation": "meh-reh-SEHR lah PEH-nah", "ttsText": "merecer la pena", "ttsLocale": "es-ES" }
+      ],
+      "grammar": [
+        {
+          "topic": "Future Simple (Regular)",
+          "explanation": "Add endings to the infinitive: -é, -ás, -á, -emos, -éis, -án. Used for future plans and predictions.",
+          "examples": [
+            { "text": "Viajaré a Argentina el próximo verano.", "ttsText": "Viajaré a Argentina el próximo verano.", "ttsLocale": "es-ES" },
+            { "text": "¿Reservarás el hotel esta semana?", "ttsText": "¿Reservarás el hotel esta semana?", "ttsLocale": "es-ES" },
+            { "text": "Llegaremos a las ocho de la mañana.", "ttsText": "Llegaremos a las ocho de la mañana.", "ttsLocale": "es-ES" }
+          ]
+        },
+        {
+          "topic": "Future with Irregular Stems",
+          "explanation": "Irregular verbs use a modified stem + the same future endings: tener → tendr-, poder → podr-, hacer → har-, decir → dir-, salir → saldr-, venir → vendr-, querer → querr-, saber → sabr-.",
+          "examples": [
+            { "text": "Tendré que hacer las maletas esta noche.", "ttsText": "Tendré que hacer las maletas esta noche.", "ttsLocale": "es-ES" },
+            { "text": "¿Podrás venir con nosotros?", "ttsText": "¿Podrás venir con nosotros?", "ttsLocale": "es-ES" },
+            { "text": "Saldremos temprano para evitar el tráfico.", "ttsText": "Saldremos temprano para evitar el tráfico.", "ttsLocale": "es-ES" }
+          ]
+        },
+        {
+          "topic": "Conditional (Polite Requests & Hypotheticals)",
+          "explanation": "Same endings as future added to the infinitive: -ía, -ías, -ía, -íamos, -íais, -ían. Used for polite requests and hypothetical situations.",
+          "examples": [
+            { "text": "¿Podría reservar una habitación doble? (polite request)", "ttsText": "¿Podría reservar una habitación doble?", "ttsLocale": "es-ES" },
+            { "text": "Me gustaría visitar el norte de España. (I would like to...)", "ttsText": "Me gustaría visitar el norte de España.", "ttsLocale": "es-ES" },
+            { "text": "Si tuviera dinero, viajaría por el mundo.", "ttsText": "Si tuviera dinero, viajaría por el mundo.", "ttsLocale": "es-ES" }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "fill_blank",
+          "question": "El próximo verano yo ___ (viajar) a México.",
+          "questionTts": { "text": "El próximo verano yo... a México. Viajar.", "locale": "es-ES" },
+          "answer": "viajaré",
+          "answerTts": { "text": "El próximo verano yo viajaré a México.", "locale": "es-ES" }
+        },
+        {
+          "type": "multiple_choice",
+          "question": "Complete: '¿___ (poder) ayudarme con la reserva?' (polite)",
+          "questionTts": { "text": "Complete: ¿... ayudarme con la reserva? Poder. Polite.", "locale": "en-US" },
+          "options": ["Puedes", "Podrás", "Podrías", "Podías"],
+          "optionTts": [
+            { "text": "Puedes", "locale": "es-ES" },
+            { "text": "Podrás", "locale": "es-ES" },
+            { "text": "Podrías", "locale": "es-ES" },
+            { "text": "Podías", "locale": "es-ES" }
+          ],
+          "answer": "Podrías",
+          "answerTts": { "text": "¿Podrías ayudarme con la reserva?", "locale": "es-ES" }
+        },
+        {
+          "type": "multiple_choice",
+          "question": "Which sentence is in the future?",
+          "questionTts": { "text": "Which sentence is in the future?", "locale": "en-US" },
+          "options": ["Viajé a Perú", "Viajaba mucho", "Viajaré a Perú", "He viajado a Perú"],
+          "optionTts": [
+            { "text": "Viajé a Perú", "locale": "es-ES" },
+            { "text": "Viajaba mucho", "locale": "es-ES" },
+            { "text": "Viajaré a Perú", "locale": "es-ES" },
+            { "text": "He viajado a Perú", "locale": "es-ES" }
+          ],
+          "answer": "Viajaré a Perú",
+          "answerTts": { "text": "Viajaré a Perú.", "locale": "es-ES" }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "At the Hotel & Dealing with Problems",
+      "description": "Check in and out, describe accommodation problems, and make complaints politely.",
+      "icon": "hotel",
+      "estimatedMinutes": 240,
+      "tts": { "locale": "es-ES", "speechRate": 0.45 },
+      "vocabulary": [
+        { "spanish": "la recepción", "english": "the reception", "pronunciation": "lah reh-sehp-SYOHN", "ttsText": "la recepción", "ttsLocale": "es-ES" },
+        { "spanish": "el botones", "english": "the bellboy", "pronunciation": "ehl boh-TOH-nehs", "ttsText": "el botones", "ttsLocale": "es-ES" },
+        { "spanish": "la llave", "english": "the key", "pronunciation": "lah YAH-beh", "ttsText": "la llave", "ttsLocale": "es-ES" },
+        { "spanish": "la tarjeta magnética", "english": "the key card", "pronunciation": "lah tar-HEH-tah mahg-NEH-tee-kah", "ttsText": "la tarjeta magnética", "ttsLocale": "es-ES" },
+        { "spanish": "el ascensor", "english": "the elevator", "pronunciation": "ehl ahs-sehn-SOHR", "ttsText": "el ascensor", "ttsLocale": "es-ES" },
+        { "spanish": "la queja", "english": "the complaint", "pronunciation": "lah KEH-hah", "ttsText": "la queja", "ttsLocale": "es-ES" },
+        { "spanish": "el aire acondicionado", "english": "the air conditioning", "pronunciation": "ehl AY-reh ah-kohn-dee-syoh-NAH-doh", "ttsText": "el aire acondicionado", "ttsLocale": "es-ES" },
+        { "spanish": "la calefacción", "english": "the heating", "pronunciation": "lah kah-leh-fahk-SYOHN", "ttsText": "la calefacción", "ttsLocale": "es-ES" },
+        { "spanish": "la toalla", "english": "the towel", "pronunciation": "lah toh-AH-yah", "ttsText": "la toalla", "ttsLocale": "es-ES" },
+        { "spanish": "las sábanas", "english": "the sheets", "pronunciation": "lahs SAH-bah-nahs", "ttsText": "las sábanas", "ttsLocale": "es-ES" },
+        { "spanish": "no funciona", "english": "it doesn't work", "pronunciation": "noh foon-SYOH-nah", "ttsText": "no funciona", "ttsLocale": "es-ES" },
+        { "spanish": "el ruido", "english": "the noise", "pronunciation": "ehl RWEED-oh", "ttsText": "el ruido", "ttsLocale": "es-ES" },
+        { "spanish": "quejarse de", "english": "to complain about", "pronunciation": "keh-HAR-seh deh", "ttsText": "quejarse de", "ttsLocale": "es-ES" },
+        { "spanish": "¡Es inaceptable!", "english": "It's unacceptable!", "pronunciation": "ehs ee-nah-sehp-TAH-bleh", "ttsText": "¡Es inaceptable!", "ttsLocale": "es-ES" }
+      ],
+      "grammar": [
+        {
+          "topic": "Polite Complaints & Requests",
+          "explanation": "Use conditional and 'podría' + infinitive for polite complaints. Use 'es que...' to give a reason.",
+          "examples": [
+            { "text": "Perdone, es que el aire acondicionado no funciona.", "ttsText": "Perdone, es que el aire acondicionado no funciona.", "ttsLocale": "es-ES" },
+            { "text": "¿Podría cambiarme de habitación? Hay mucho ruido.", "ttsText": "¿Podría cambiarme de habitación? Hay mucho ruido.", "ttsLocale": "es-ES" },
+            { "text": "Me gustaría presentar una queja.", "ttsText": "Me gustaría presentar una queja.", "ttsLocale": "es-ES" }
+          ]
+        },
+        {
+          "topic": "Impersonal 'se'",
+          "explanation": "Used for general statements without a specific subject: 'Se habla inglés', 'Se prohíbe fumar', 'Se alquila'.",
+          "examples": [
+            { "text": "En este hotel se habla inglés.", "ttsText": "En este hotel se habla inglés.", "ttsLocale": "es-ES" },
+            { "text": "No se permite fumar en las habitaciones.", "ttsText": "No se permite fumar en las habitaciones.", "ttsLocale": "es-ES" },
+            { "text": "Se necesita una toalla más, por favor.", "ttsText": "Se necesita una toalla más, por favor.", "ttsLocale": "es-ES" }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "How do you politely ask for a room change?",
+          "questionTts": { "text": "How do you politely ask for a room change?", "locale": "en-US" },
+          "options": ["Dame otra habitación", "¿Podría cambiarme de habitación?", "Quiero otra habitación ya", "Cambia mi habitación"],
+          "optionTts": [
+            { "text": "Dame otra habitación", "locale": "es-ES" },
+            { "text": "¿Podría cambiarme de habitación?", "locale": "es-ES" },
+            { "text": "Quiero otra habitación ya", "locale": "es-ES" },
+            { "text": "Cambia mi habitación", "locale": "es-ES" }
+          ],
+          "answer": "¿Podría cambiarme de habitación?",
+          "answerTts": { "text": "¿Podría cambiarme de habitación?", "locale": "es-ES" }
+        },
+        {
+          "type": "fill_blank",
+          "question": "Perdone, es que la calefacción no ___ (funcionar).",
+          "questionTts": { "text": "Perdone, es que la calefacción no... Funcionar.", "locale": "es-ES" },
+          "answer": "funciona",
+          "answerTts": { "text": "Perdone, es que la calefacción no funciona.", "locale": "es-ES" }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Expressing Feelings & Emotions",
+      "description": "Talk about emotions, moods, and reactions using estar, tener, and subjunctive.",
+      "icon": "mood",
+      "estimatedMinutes": 240,
+      "tts": { "locale": "es-ES", "speechRate": 0.45 },
+      "vocabulary": [
+        { "spanish": "estar nervioso/a", "english": "to be nervous", "pronunciation": "ehs-TAR nehr-BYOH-soh/sah", "ttsText": "estar nervioso. estar nerviosa.", "ttsLocale": "es-ES" },
+        { "spanish": "estar preocupado/a", "english": "to be worried", "pronunciation": "ehs-TAR preh-oh-koo-PAH-doh/dah", "ttsText": "estar preocupado. estar preocupada.", "ttsLocale": "es-ES" },
+        { "spanish": "estar emocionado/a", "english": "to be excited", "pronunciation": "ehs-TAR eh-moh-syoh-NAH-doh/dah", "ttsText": "estar emocionado. estar emocionada.", "ttsLocale": "es-ES" },
+        { "spanish": "estar harto/a", "english": "to be fed up", "pronunciation": "ehs-TAR AR-toh/tah", "ttsText": "estar harto. estar harta.", "ttsLocale": "es-ES" },
+        { "spanish": "sentirse", "english": "to feel", "pronunciation": "sehn-TEER-seh", "ttsText": "sentirse", "ttsLocale": "es-ES" },
+        { "spanish": "me siento feliz", "english": "I feel happy", "pronunciation": "meh SYEHN-toh feh-LEES", "ttsText": "me siento feliz", "ttsLocale": "es-ES" },
+        { "spanish": "tener miedo", "english": "to be afraid", "pronunciation": "teh-NEHR MYEH-doh", "ttsText": "tener miedo", "ttsLocale": "es-ES" },
+        { "spanish": "tener ganas de", "english": "to feel like (doing something)", "pronunciation": "teh-NEHR GAH-nahs deh", "ttsText": "tener ganas de", "ttsLocale": "es-ES" },
+        { "spanish": "dar vergüenza", "english": "to be embarrassing", "pronunciation": "dar behr-GWEHN-sah", "ttsText": "dar vergüenza", "ttsLocale": "es-ES" },
+        { "spanish": "dar pena", "english": "to be sad / feel sorry", "pronunciation": "dar PEH-nah", "ttsText": "dar pena", "ttsLocale": "es-ES" },
+        { "spanish": "me alegro de", "english": "I'm glad about", "pronunciation": "meh ah-LEH-groh deh", "ttsText": "me alegro de", "ttsLocale": "es-ES" },
+        { "spanish": "me da igual", "english": "I don't care / it's all the same to me", "pronunciation": "meh dah ee-GWAHL", "ttsText": "me da igual", "ttsLocale": "es-ES" },
+        { "spanish": "llorar", "english": "to cry", "pronunciation": "yoh-RAR", "ttsText": "llorar", "ttsLocale": "es-ES" },
+        { "spanish": "reír", "english": "to laugh", "pronunciation": "reh-EER", "ttsText": "reír", "ttsLocale": "es-ES" }
+      ],
+      "grammar": [
+        {
+          "topic": "Me alegro de que / Me da pena que + Subjunctive",
+          "explanation": "Emotion expressions followed by 'que' + subjunctive.",
+          "examples": [
+            { "text": "Me alegro de que hayas aprobado el examen.", "ttsText": "Me alegro de que hayas aprobado el examen.", "ttsLocale": "es-ES" },
+            { "text": "Me da pena que no puedas venir.", "ttsText": "Me da pena que no puedas venir.", "ttsLocale": "es-ES" },
+            { "text": "Me sorprende que no te guste.", "ttsText": "Me sorprende que no te guste.", "ttsLocale": "es-ES" }
+          ]
+        },
+        {
+          "topic": "Tener ganas de + Infinitive",
+          "explanation": "Expresses desire/intention to do something.",
+          "examples": [
+            { "text": "Tengo ganas de viajar este verano.", "ttsText": "Tengo ganas de viajar este verano.", "ttsLocale": "es-ES" },
+            { "text": "¿Tienes ganas de salir esta noche?", "ttsText": "¿Tienes ganas de salir esta noche?", "ttsLocale": "es-ES" },
+            { "text": "No tengo ganas de estudiar hoy.", "ttsText": "No tengo ganas de estudiar hoy.", "ttsLocale": "es-ES" }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Complete: 'Me alegro de que ___ (venir) a la fiesta.'",
+          "questionTts": { "text": "Complete: Me alegro de que... a la fiesta. Venir.", "locale": "en-US" },
+          "options": ["vienes", "vendrás", "vengas", "viniste"],
+          "optionTts": [
+            { "text": "vienes", "locale": "es-ES" },
+            { "text": "vendrás", "locale": "es-ES" },
+            { "text": "vengas", "locale": "es-ES" },
+            { "text": "viniste", "locale": "es-ES" }
+          ],
+          "answer": "vengas",
+          "answerTts": { "text": "Me alegro de que vengas a la fiesta.", "locale": "es-ES" }
+        },
+        {
+          "type": "fill_blank",
+          "question": "Tengo ganas ___ ir al cine esta noche.",
+          "questionTts": { "text": "Tengo ganas... ir al cine esta noche.", "locale": "es-ES" },
+          "answer": "de",
+          "answerTts": { "text": "Tengo ganas de ir al cine esta noche.", "locale": "es-ES" }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "The Subjunctive: Advice, Wishes & Doubt",
+      "description": "Use subjunctive after expressions of advice, wish, doubt, and negation.",
+      "icon": "psychology",
+      "estimatedMinutes": 240,
+      "tts": { "locale": "es-ES", "speechRate": 0.45 },
+      "vocabulary": [
+        { "spanish": "te recomiendo que", "english": "I recommend you", "pronunciation": "teh reh-koh-MYEHN-doh keh", "ttsText": "te recomiendo que", "ttsLocale": "es-ES" },
+        { "spanish": "te sugiero que", "english": "I suggest you", "pronunciation": "teh soo-HYEH-roh keh", "ttsText": "te sugiero que", "ttsLocale": "es-ES" },
+        { "spanish": "es mejor que", "english": "it's better if", "pronunciation": "ehs meh-HOHR keh", "ttsText": "es mejor que", "ttsLocale": "es-ES" },
+        { "spanish": "es importante que", "english": "it's important that", "pronunciation": "ehs eem-pohr-TAHN-teh keh", "ttsText": "es importante que", "ttsLocale": "es-ES" },
+        { "spanish": "hace falta que", "english": "it's necessary that", "pronunciation": "AH-seh FAHL-tah keh", "ttsText": "hace falta que", "ttsLocale": "es-ES" },
+        { "spanish": "no creo que", "english": "I don't think that", "pronunciation": "noh KREH-oh keh", "ttsText": "no creo que", "ttsLocale": "es-ES" },
+        { "spanish": "dudo que", "english": "I doubt that", "pronunciation": "DOO-doh keh", "ttsText": "dudo que", "ttsLocale": "es-ES" },
+        { "spanish": "es posible que", "english": "it's possible that", "pronunciation": "ehs poh-SEE-bleh keh", "ttsText": "es posible que", "ttsLocale": "es-ES" },
+        { "spanish": "quizás / tal vez", "english": "maybe", "pronunciation": "kee-SAS / tahl BEHS", "ttsText": "quizás. tal vez.", "ttsLocale": "es-ES" },
+        { "spanish": "ojalá", "english": "hopefully / I wish", "pronunciation": "oh-hah-LAH", "ttsText": "ojalá", "ttsLocale": "es-ES" },
+        { "spanish": "a menos que", "english": "unless", "pronunciation": "ah MEH-nohs keh", "ttsText": "a menos que", "ttsLocale": "es-ES" },
+        { "spanish": "para que", "english": "so that", "pronunciation": "PAH-rah keh", "ttsText": "para que", "ttsLocale": "es-ES" },
+        { "spanish": "antes de que", "english": "before (something happens)", "pronunciation": "AHN-tehs deh keh", "ttsText": "antes de que", "ttsLocale": "es-ES" }
+      ],
+      "grammar": [
+        {
+          "topic": "Subjunctive with Imperfect Subjunctive (Introduction)",
+          "explanation": "Form: take the ellos preterite form, drop '-ron', add endings: -ra, -ras, -ra, -ramos, -rais, -ran. Used for past-tense subjunctive and hypothetical situations.",
+          "examples": [
+            { "text": "Quería que vinieras a mi casa.", "ttsText": "Quería que vinieras a mi casa.", "ttsLocale": "es-ES" },
+            { "text": "Si tuviera dinero, viajaría.", "ttsText": "Si tuviera dinero, viajaría.", "ttsLocale": "es-ES" },
+            { "text": "Era importante que estudiara más.", "ttsText": "Era importante que estudiara más.", "ttsLocale": "es-ES" }
+          ]
+        },
+        {
+          "topic": "Subjunctive Conjugation Review (Irregulars)",
+          "explanation": "Common irregulars: ser → sea, ir → vaya, haber → haya, saber → sepa, dar → dé, estar → esté, tener → tenga, venir → venga, hacer → haga, poder → pueda, querer → quiera, decir → diga.",
+          "examples": [
+            { "text": "Es importante que seas puntual.", "ttsText": "Es importante que seas puntual.", "ttsLocale": "es-ES" },
+            { "text": "No creo que vaya a llover.", "ttsText": "No creo que vaya a llover.", "ttsLocale": "es-ES" },
+            { "text": "Dudo que sepan la respuesta.", "ttsText": "Dudo que sepan la respuesta.", "ttsLocale": "es-ES" }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "fill_blank",
+          "question": "Te recomiendo que ___ (estudiar) más.",
+          "questionTts": { "text": "Te recomiendo que... más. Estudiar.", "locale": "es-ES" },
+          "answer": "estudies",
+          "answerTts": { "text": "Te recomiendo que estudies más.", "locale": "es-ES" }
+        },
+        {
+          "type": "multiple_choice",
+          "question": "Complete: 'Dudo que ___ (venir) mañana.'",
+          "questionTts": { "text": "Complete: Dudo que... mañana. Venir.", "locale": "en-US" },
+          "options": ["viene", "vendrá", "venga", "vino"],
+          "optionTts": [
+            { "text": "viene", "locale": "es-ES" },
+            { "text": "vendrá", "locale": "es-ES" },
+            { "text": "venga", "locale": "es-ES" },
+            { "text": "vino", "locale": "es-ES" }
+          ],
+          "answer": "venga",
+          "answerTts": { "text": "Dudo que venga mañana.", "locale": "es-ES" }
+        },
+        {
+          "type": "multiple_choice",
+          "question": "Which expression requires the subjunctive?",
+          "questionTts": { "text": "Which expression requires the subjunctive?", "locale": "en-US" },
+          "options": ["Creo que", "Me parece que", "No creo que", "Es verdad que"],
+          "optionTts": [
+            { "text": "Creo que", "locale": "es-ES" },
+            { "text": "Me parece que", "locale": "es-ES" },
+            { "text": "No creo que", "locale": "es-ES" },
+            { "text": "Es verdad que", "locale": "es-ES" }
+          ],
+          "answer": "No creo que",
+          "answerTts": { "text": "No creo que.", "locale": "es-ES" }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Work & Professional Life",
+      "description": "Talk about jobs, work routines, and professional goals; write a simple CV summary and handle interviews.",
+      "icon": "work",
+      "estimatedMinutes": 240,
+      "tts": { "locale": "es-ES", "speechRate": 0.45 },
+      "vocabulary": [
+        { "spanish": "el currículum", "english": "the résumé / CV", "pronunciation": "ehl koo-REE-koo-loom", "ttsText": "el currículum", "ttsLocale": "es-ES" },
+        { "spanish": "la entrevista de trabajo", "english": "the job interview", "pronunciation": "lah ehn-treh-VEES-tah deh trah-BAH-hoh", "ttsText": "la entrevista de trabajo", "ttsLocale": "es-ES" },
+        { "spanish": "el puesto", "english": "the position / post", "pronunciation": "ehl PWES-toh", "ttsText": "el puesto", "ttsLocale": "es-ES" },
+        { "spanish": "la empresa", "english": "the company", "pronunciation": "lah ehm-PREH-sah", "ttsText": "la empresa", "ttsLocale": "es-ES" },
+        { "spanish": "el sueldo", "english": "the salary", "pronunciation": "ehl SWEHL-doh", "ttsText": "el sueldo", "ttsLocale": "es-ES" },
+        { "spanish": "el horario laboral", "english": "working hours", "pronunciation": "ehl oh-RAH-ryoh lah-boh-RAHL", "ttsText": "el horario laboral", "ttsLocale": "es-ES" },
+        { "spanish": "el turno", "english": "the shift", "pronunciation": "ehl TOOR-noh", "ttsText": "el turno", "ttsLocale": "es-ES" },
+        { "spanish": "trabajar a tiempo completo", "english": "to work full-time", "pronunciation": "trah-bah-HAR ah TYEHM-poh kohm-PLEH-toh", "ttsText": "trabajar a tiempo completo", "ttsLocale": "es-ES" },
+        { "spanish": "trabajar a tiempo parcial", "english": "to work part-time", "pronunciation": "trah-bah-HAR ah TYEHM-poh pahr-SYAHL", "ttsText": "trabajar a tiempo parcial", "ttsLocale": "es-ES" },
+        { "spanish": "estar en paro", "english": "to be unemployed", "pronunciation": "ehs-TAR ehn PAH-roh", "ttsText": "estar en paro", "ttsLocale": "es-ES" },
+        { "spanish": "solicitar", "english": "to apply for", "pronunciation": "soh-lee-see-TAR", "ttsText": "solicitar", "ttsLocale": "es-ES" },
+        { "spanish": "la experiencia laboral", "english": "work experience", "pronunciation": "lah ehs-peh-RYEHN-syah lah-boh-RAHL", "ttsText": "la experiencia laboral", "ttsLocale": "es-ES" },
+        { "spanish": "ascender", "english": "to be promoted", "pronunciation": "ah-sehn-DEHR", "ttsText": "ascender", "ttsLocale": "es-ES" },
+        { "spanish": "la reunión", "english": "the meeting", "pronunciation": "lah reh-oo-NYOHN", "ttsText": "la reunión", "ttsLocale": "es-ES" }
+      ],
+      "grammar": [
+        {
+          "topic": "Present Perfect (Pretérito Perfecto)",
+          "explanation": "Form: present of 'haber' (he, has, ha, hemos, habéis, han) + past participle. Used for recent past or experiences without a specific time.",
+          "examples": [
+            { "text": "He trabajado en tres empresas diferentes.", "ttsText": "He trabajado en tres empresas diferentes.", "ttsLocale": "es-ES" },
+            { "text": "¿Has tenido alguna entrevista de trabajo?", "ttsText": "¿Has tenido alguna entrevista de trabajo?", "ttsLocale": "es-ES" },
+            { "text": "Nunca he estado en paro.", "ttsText": "Nunca he estado en paro.", "ttsLocale": "es-ES" }
+          ]
+        },
+        {
+          "topic": "Conditional for Professional Politeness",
+          "explanation": "Use conditional forms for polite inquiries in professional contexts.",
+          "examples": [
+            { "text": "¿Podría enviarme más información sobre el puesto?", "ttsText": "¿Podría enviarme más información sobre el puesto?", "ttsLocale": "es-ES" },
+            { "text": "Me gustaría solicitar el puesto de profesor.", "ttsText": "Me gustaría solicitar el puesto de profesor.", "ttsLocale": "es-ES" },
+            { "text": "¿Tendrían disponibilidad la próxima semana?", "ttsText": "¿Tendrían disponibilidad la próxima semana?", "ttsLocale": "es-ES" }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "fill_blank",
+          "question": "¿___ (tener) experiencia en este sector?",
+          "questionTts": { "text": "¿... experiencia en este sector? Tener.", "locale": "es-ES" },
+          "answer": "Tienes",
+          "answerTts": { "text": "¿Tienes experiencia en este sector?", "locale": "es-ES" }
+        },
+        {
+          "type": "multiple_choice",
+          "question": "Complete: 'He ___ (trabajar) en una empresa internacional.'",
+          "questionTts": { "text": "Complete: He... en una empresa internacional. Trabajar.", "locale": "en-US" },
+          "options": ["trabajé", "trabajaba", "trabajado", "trabajo"],
+          "optionTts": [
+            { "text": "trabajé", "locale": "es-ES" },
+            { "text": "trabajaba", "locale": "es-ES" },
+            { "text": "trabajado", "locale": "es-ES" },
+            { "text": "trabajo", "locale": "es-ES" }
+          ],
+          "answer": "trabajado",
+          "answerTts": { "text": "He trabajado en una empresa internacional.", "locale": "es-ES" }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Media, News & Current Events",
+      "description": "Discuss news, media, and current events; report what others said using indirect speech.",
+      "icon": "newspaper",
+      "estimatedMinutes": 240,
+      "tts": { "locale": "es-ES", "speechRate": 0.45 },
+      "vocabulary": [
+        { "spanish": "las noticias", "english": "the news", "pronunciation": "lahs noh-TEE-syahs", "ttsText": "las noticias", "ttsLocale": "es-ES" },
+        { "spanish": "el periódico", "english": "the newspaper", "pronunciation": "ehl peh-RYOH-dee-koh", "ttsText": "el periódico", "ttsLocale": "es-ES" },
+        { "spanish": "la revista", "english": "the magazine", "pronunciation": "lah reh-BEES-tah", "ttsText": "la revista", "ttsLocale": "es-ES" },
+        { "spanish": "el artículo", "english": "the article", "pronunciation": "ehl ar-TEE-koo-loh", "ttsText": "el artículo", "ttsLocale": "es-ES" },
+        { "spanish": "la noticia", "english": "the news item", "pronunciation": "lah noh-TEE-syah", "ttsText": "la noticia", "ttsLocale": "es-ES" },
+        { "spanish": "el titular", "english": "the headline", "pronunciation": "ehl tee-too-LAR", "ttsText": "el titular", "ttsLocale": "es-ES" },
+        { "spanish": "la entrevista", "english": "the interview", "pronunciation": "lah ehn-treh-VEES-tah", "ttsText": "la entrevista", "ttsLocale": "es-ES" },
+        { "spanish": "el/la periodista", "english": "the journalist", "pronunciation": "ehl/ah peh-ryoh-DEES-tah", "ttsText": "el periodista. la periodista.", "ttsLocale": "es-ES" },
+        { "spanish": "informar sobre", "english": "to report on", "pronunciation": "een-fohr-MAR SOH-breh", "ttsText": "informar sobre", "ttsLocale": "es-ES" },
+        { "spanish": "según", "english": "according to", "pronunciation": "seh-GOON", "ttsText": "según", "ttsLocale": "es-ES" },
+        { "spanish": "la noticia más importante", "english": "the main news item", "pronunciation": "lah noh-TEE-syah mahs eem-pohr-TAHN-teh", "ttsText": "la noticia más importante", "ttsLocale": "es-ES" },
+        { "spanish": "estar al día", "english": "to keep up to date", "pronunciation": "ehs-TAR ahl DEE-ah", "ttsText": "estar al día", "ttsLocale": "es-ES" },
+        { "spanish": "ver el telediario", "english": "to watch the news", "pronunciation": "behr ehl teh-leh-DYAH-ryoh", "ttsText": "ver el telediario", "ttsLocale": "es-ES" }
+      ],
+      "grammar": [
+        {
+          "topic": "Indirect Speech (Reported Speech)",
+          "explanation": "Report what someone said using 'que' + backshift of tenses: present → imperfect, preterite → past perfect, future → conditional.",
+          "examples": [
+            { "text": "Dijo que estaba cansado. (He said he was tired.)", "ttsText": "Dijo que estaba cansado.", "ttsLocale": "es-ES" },
+            { "text": "Explicó que había vivido en Francia. (He explained he had lived in France.)", "ttsText": "Explicó que había vivido en Francia.", "ttsLocale": "es-ES" },
+            { "text": "Anunció que llegaría tarde. (He announced he would arrive late.)", "ttsText": "Anunció que llegaría tarde.", "ttsLocale": "es-ES" }
+          ]
+        },
+        {
+          "topic": "Passive Voice with 'se'",
+          "explanation": "Use 'se' + verb for passive reporting: 'Se informó que...', 'Se dice que...', 'Se cree que...'.",
+          "examples": [
+            { "text": "Se dice que el presidente va a visitar España.", "ttsText": "Se dice que el presidente va a visitar España.", "ttsLocale": "es-ES" },
+            { "text": "Se informó que habrá cambios en el gobierno.", "ttsText": "Se informó que habrá cambios en el gobierno.", "ttsLocale": "es-ES" },
+            { "text": "Se cree que el acuerdo se firmará pronto.", "ttsText": "Se cree que el acuerdo se firmará pronto.", "ttsLocale": "es-ES" }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Complete: 'El periodista dijo que ___ (haber) un accidente.'",
+          "questionTts": { "text": "Complete: El periodista dijo que... un accidente. Haber.", "locale": "en-US" },
+          "options": ["hay", "había", "habrá", "haya"],
+          "optionTts": [
+            { "text": "hay", "locale": "es-ES" },
+            { "text": "había", "locale": "es-ES" },
+            { "text": "habrá", "locale": "es-ES" },
+            { "text": "haya", "locale": "es-ES" }
+          ],
+          "answer": "había",
+          "answerTts": { "text": "El periodista dijo que había un accidente.", "locale": "es-ES" }
+        },
+        {
+          "type": "fill_blank",
+          "question": "___ dice que va a llover mañana. (It is said that...)",
+          "questionTts": { "text": "... dice que va a llover mañana. It is said that.", "locale": "es-ES" },
+          "answer": "Se",
+          "answerTts": { "text": "Se dice que va a llover mañana.", "locale": "es-ES" }
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Cultural Topics & Comparisons",
+      "description": "Compare cultures, traditions, and customs using comparative structures and cultural vocabulary.",
+      "icon": "public",
+      "estimatedMinutes": 240,
+      "tts": { "locale": "es-ES", "speechRate": 0.45 },
+      "vocabulary": [
+        { "spanish": "la costumbre", "english": "the custom", "pronunciation": "lah kohs-TOOM-breh", "ttsText": "la costumbre", "ttsLocale": "es-ES" },
+        { "spanish": "la tradición", "english": "the tradition", "pronunciation": "lah trah-dee-SYOHN", "ttsText": "la tradición", "ttsLocale": "es-ES" },
+        { "spanish": "la fiesta", "english": "the festival / party", "pronunciation": "lah FYEHS-tah", "ttsText": "la fiesta", "ttsLocale": "es-ES" },
+        { "spanish": "el desfile", "english": "the parade", "pronunciation": "ehl dehs-FEE-leh", "ttsText": "el desfile", "ttsLocale": "es-ES" },
+        { "spanish": "la corrida de toros", "english": "the bullfight", "pronunciation": "lah koh-REE-dah deh TOH-rohs", "ttsText": "la corrida de toros", "ttsLocale": "es-ES" },
+        { "spanish": "el flamenco", "english": "flamenco", "pronunciation": "ehl flah-MEHN-koh", "ttsText": "el flamenco", "ttsLocale": "es-ES" },
+        { "spanish": "la gastronomía", "english": "gastronomy / cuisine", "pronunciation": "lah gahs-troh-noh-MEE-ah", "ttsText": "la gastronomía", "ttsLocale": "es-ES" },
+        { "spanish": "el horario", "english": "the timetable / schedule", "pronunciation": "ehl oh-RAH-ryoh", "ttsText": "el horario", "ttsLocale": "es-ES" },
+        { "spanish": "comparar con", "english": "to compare with", "pronunciation": "kohm-pah-RAR kohn", "ttsText": "comparar con", "ttsLocale": "es-ES" },
+        { "spanish": "la siesta", "english": "the siesta / nap", "pronunciation": "lah SYEHS-tah", "ttsText": "la siesta", "ttsLocale": "es-ES" },
+        { "spanish": "el pueblo", "english": "the town / village / people", "pronunciation": "ehl PWEH-bloh", "ttsText": "el pueblo", "ttsLocale": "es-ES" },
+        { "spanish": "la sociedad", "english": "the society", "pronunciation": "lah soh-syeh-DAHD", "ttsText": "la sociedad", "ttsLocale": "es-ES" },
+        { "spanish": "las costumbres varían", "english": "customs vary", "pronunciation": "lahs kohs-TOOM-brehs bah-REE-ahn", "ttsText": "las costumbres varían", "ttsLocale": "es-ES" }
+      ],
+      "grammar": [
+        {
+          "topic": "Comparatives & Superlatives",
+          "explanation": "Comparatives: más/menos + adjective + que; tan + adjective + como. Irregulars: mejor, peor, mayor, menor. Superlative: el/la más/menos + adjective.",
+          "examples": [
+            { "text": "La comida española es más variada que la inglesa.", "ttsText": "La comida española es más variada que la inglesa.", "ttsLocale": "es-ES" },
+            { "text": "El flamenco es tan emocionante como el tango.", "ttsText": "El flamenco es tan emocionante como el tango.", "ttsLocale": "es-ES" },
+            { "text": "Es el país más visitado de Europa.", "ttsText": "Es el país más visitado de Europa.", "ttsLocale": "es-ES" },
+            { "text": "Madrid es mayor que Sevilla.", "ttsText": "Madrid es mayor que Sevilla.", "ttsLocale": "es-ES" }
+          ]
+        },
+        {
+          "topic": "Passive with 'ser' + Past Participle",
+          "explanation": "Use 'ser' + past participle + 'por' for passive constructions in formal/cultural texts.",
+          "examples": [
+            { "text": "La paella es considerada un plato típico español.", "ttsText": "La paella es considerada un plato típico español.", "ttsLocale": "es-ES" },
+            { "text": "El flamenco fue declarado Patrimonio de la Humanidad.", "ttsText": "El flamenco fue declarado Patrimonio de la Humanidad.", "ttsLocale": "es-ES" },
+            { "text": "Las tradiciones son transmitidas de generación en generación.", "ttsText": "Las tradiciones son transmitidas de generación en generación.", "ttsLocale": "es-ES" }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "fill_blank",
+          "question": "La paella es ___ conocida que el gazpacho. (more)",
+          "questionTts": { "text": "La paella es... conocida que el gazpacho. More.", "locale": "es-ES" },
+          "answer": "más",
+          "answerTts": { "text": "La paella es más conocida que el gazpacho.", "locale": "es-ES" }
+        },
+        {
+          "type": "multiple_choice",
+          "question": "Complete: 'El flamenco es ___ (considerar) un arte español.'",
+          "questionTts": { "text": "Complete: El flamenco es... un arte español. Considerar.", "locale": "en-US" },
+          "options": ["considera", "considerado", "considerando", "considerar"],
+          "optionTts": [
+            { "text": "considera", "locale": "es-ES" },
+            { "text": "considerado", "locale": "es-ES" },
+            { "text": "considerando", "locale": "es-ES" },
+            { "text": "considerar", "locale": "es-ES" }
+          ],
+          "answer": "considerado",
+          "answerTts": { "text": "El flamenco es considerado un arte español.", "locale": "es-ES" }
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Giving Advice & Making Suggestions",
+      "description": "Give advice, make suggestions, and respond to them using conditional, imperatives, and subjunctive.",
+      "icon": "lightbulb",
+      "estimatedMinutes": 240,
+      "tts": { "locale": "es-ES", "speechRate": 0.45 },
+      "vocabulary": [
+        { "spanish": "deberías", "english": "you should", "pronunciation": "deh-beh-REE-ahs", "ttsText": "deberías", "ttsLocale": "es-ES" },
+        { "spanish": "tienes que", "english": "you have to", "pronunciation": "TYEH-nehs keh", "ttsText": "tienes que", "ttsLocale": "es-ES" },
+        { "spanish": "te aconsejo que", "english": "I advise you to", "pronunciation": "teh ah-kohn-SEH-hoh keh", "ttsText": "te aconsejo que", "ttsLocale": "es-ES" },
+        { "spanish": "yo en tu lugar", "english": "if I were you", "pronunciation": "yoh ehn too loo-GAR", "ttsText": "yo en tu lugar", "ttsLocale": "es-ES" },
+        { "spanish": "¿por qué no...?", "english": "why don't you...?", "pronunciation": "pohr keh noh", "ttsText": "¿Por qué no?", "ttsLocale": "es-ES" },
+        { "spanish": "¿y si...?", "english": "what if...?", "pronunciation": "ee see", "ttsText": "¿Y si?", "ttsLocale": "es-ES" },
+        { "spanish": "es buena idea", "english": "it's a good idea", "pronunciation": "ehs BWEH-nah ee-DEH-ah", "ttsText": "es buena idea", "ttsLocale": "es-ES" },
+        { "spanish": "mejor", "english": "better", "pronunciation": "meh-HOHR", "ttsText": "mejor", "ttsLocale": "es-ES" },
+        { "spanish": "hacer caso", "english": "to pay attention / listen to", "pronunciation": "ah-SEHR KAH-soh", "ttsText": "hacer caso", "ttsLocale": "es-ES" },
+        { "spanish": "tener cuidado", "english": "to be careful", "pronunciation": "teh-NEHR kweh-DAH-doh", "ttsText": "tener cuidado", "ttsLocale": "es-ES" },
+        { "spanish": "evitar", "english": "to avoid", "pronunciation": "eh-bee-TAR", "ttsText": "evitar", "ttsLocale": "es-ES" },
+        { "spanish": "aprovechar", "english": "to take advantage of", "pronunciation": "ah-proh-beh-CHAR", "ttsText": "aprovechar", "ttsLocale": "es-ES" }
+      ],
+      "grammar": [
+        {
+          "topic": "Conditional for Advice: Deberías, Podrías",
+          "explanation": "Use conditional of 'deber' (deberías) and 'poder' (podrías) for soft advice.",
+          "examples": [
+            { "text": "Deberías descansar más.", "ttsText": "Deberías descansar más.", "ttsLocale": "es-ES" },
+            { "text": "Podrías hablar con tu jefe.", "ttsText": "Podrías hablar con tu jefe.", "ttsLocale": "es-ES" },
+            { "text": "Yo que tú, iría al médico.", "ttsText": "Yo que tú, iría al médico.", "ttsLocale": "es-ES" }
+          ]
+        },
+        {
+          "topic": "Subjunctive after Advice Expressions",
+          "explanation": "Te aconsejo que, te recomiendo que, es mejor que + subjunctive.",
+          "examples": [
+            { "text": "Te aconsejo que no lo hagas.", "ttsText": "Te aconsejo que no lo hagas.", "ttsLocale": "es-ES" },
+            { "text": "Es mejor que hables con ella directamente.", "ttsText": "Es mejor que hables con ella directamente.", "ttsLocale": "es-ES" },
+            { "text": "Te recomiendo que reserves con antelación.", "ttsText": "Te recomiendo que reserves con antelación.", "ttsLocale": "es-ES" }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "fill_blank",
+          "question": "Te aconsejo que ___ (hablar) con tu profesor.",
+          "questionTts": { "text": "Te aconsejo que... con tu profesor. Hablar.", "locale": "es-ES" },
+          "answer": "hables",
+          "answerTts": { "text": "Te aconsejo que hables con tu profesor.", "locale": "es-ES" }
+        },
+        {
+          "type": "multiple_choice",
+          "question": "Which phrase gives polite advice?",
+          "questionTts": { "text": "Which phrase gives polite advice?", "locale": "en-US" },
+          "options": ["Tienes que hacerlo", "Deberías hacerlo", "Hazlo ya", "Es obligatorio"],
+          "optionTts": [
+            { "text": "Tienes que hacerlo", "locale": "es-ES" },
+            { "text": "Deberías hacerlo", "locale": "es-ES" },
+            { "text": "Hazlo ya", "locale": "es-ES" },
+            { "text": "Es obligatorio", "locale": "es-ES" }
+          ],
+          "answer": "Deberías hacerlo",
+          "answerTts": { "text": "Deberías hacerlo.", "locale": "es-ES" }
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Hypothetical Situations & 'Si' Clauses",
+      "description": "Talk about hypothetical situations and consequences using conditional sentences.",
+      "icon": "alt_route",
+      "estimatedMinutes": 240,
+      "tts": { "locale": "es-ES", "speechRate": 0.45 },
+      "vocabulary": [
+        { "spanish": "si tuviera", "english": "if I had", "pronunciation": "see too-BYEH-rah", "ttsText": "si tuviera", "ttsLocale": "es-ES" },
+        { "spanish": "si pudiera", "english": "if I could", "pronunciation": "see poo-DYEH-rah", "ttsText": "si pudiera", "ttsLocale": "es-ES" },
+        { "spanish": "si fuera", "english": "if I were", "pronunciation": "see FWEH-rah", "ttsText": "si fuera", "ttsLocale": "es-ES" },
+        { "spanish": "si ganara la lotería", "english": "if I won the lottery", "pronunciation": "see gah-NAH-rah lah loh-teh-REE-ah", "ttsText": "si ganara la lotería", "ttsLocale": "es-ES" },
+        { "spanish": "me gustaría", "english": "I would like", "pronunciation": "meh goos-TAH-ree-ah", "ttsText": "me gustaría", "ttsLocale": "es-ES" },
+        { "spanish": "viajaría", "english": "I would travel", "pronunciation": "byah-hah-REE-ah", "ttsText": "viajaría", "ttsLocale": "es-ES" },
+        { "spanish": "compraría", "english": "I would buy", "pronunciation": "kohm-prah-REE-ah", "ttsText": "compraría", "ttsLocale": "es-ES" },
+        { "spanish": "sería", "english": "it would be", "pronunciation": "seh-REE-ah", "ttsText": "sería", "ttsLocale": "es-ES" },
+        { "spanish": "en tu lugar", "english": "in your place / if I were you", "pronunciation": "ehn too loo-GAR", "ttsText": "en tu lugar", "ttsLocale": "es-ES" },
+        { "spanish": "de lo contrario", "english": "otherwise", "pronunciation": "deh loh kohn-TRAH-ryoh", "ttsText": "de lo contrario", "ttsLocale": "es-ES" },
+        { "spanish": "imagínate", "english": "imagine", "pronunciation": "ee-mah-HEE-nah-teh", "ttsText": "imagínate", "ttsLocale": "es-ES" },
+        { "spanish": "es una lástima", "english": "it's a shame", "pronunciation": "ehs OO-nah LAHS-tee-mah", "ttsText": "es una lástima", "ttsLocale": "es-ES" }
+      ],
+      "grammar": [
+        {
+          "topic": "Si + Imperfect Subjunctive + Conditional",
+          "explanation": "For hypothetical/unreal situations in the present or future: 'Si' + imperfect subjunctive, main clause in conditional.",
+          "examples": [
+            { "text": "Si tuviera dinero, viajaría por todo el mundo.", "ttsText": "Si tuviera dinero, viajaría por todo el mundo.", "ttsLocale": "es-ES" },
+            { "text": "Si pudiera, te ayudaría.", "ttsText": "Si pudiera, te ayudaría.", "ttsLocale": "es-ES" },
+            { "text": "Si fuera tú, aceptaría la oferta.", "ttsText": "Si fuera tú, aceptaría la oferta.", "ttsLocale": "es-ES" }
+          ]
+        },
+        {
+          "topic": "Si + Present Indicative + Future/Present",
+          "explanation": "For real/likely conditions: 'Si' + present indicative, main clause in present or future.",
+          "examples": [
+            { "text": "Si llueve, no saldremos.", "ttsText": "Si llueve, no saldremos.", "ttsLocale": "es-ES" },
+            { "text": "Si estudias, aprobarás el examen.", "ttsText": "Si estudias, aprobarás el examen.", "ttsLocale": "es-ES" },
+            { "text": "Si tienes tiempo, llámame.", "ttsText": "Si tienes tiempo, llámame.", "ttsLocale": "es-ES" }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "fill_blank",
+          "question": "Si ___ (tener) más tiempo, viajaría más.",
+          "questionTts": { "text": "Si... más tiempo, viajaría más. Tener.", "locale": "es-ES" },
+          "answer": "tuviera",
+          "answerTts": { "text": "Si tuviera más tiempo, viajaría más.", "locale": "es-ES" }
+        },
+        {
+          "type": "multiple_choice",
+          "question": "Complete: 'Si llueve mañana, ___ (quedarse) en casa.'",
+          "questionTts": { "text": "Complete: Si llueve mañana,... en casa. Quedarse.", "locale": "en-US" },
+          "options": ["nos quedaremos", "nos quedaríamos", "nos quedamos", "nos quedáramos"],
+          "optionTts": [
+            { "text": "nos quedaremos", "locale": "es-ES" },
+            { "text": "nos quedaríamos", "locale": "es-ES" },
+            { "text": "nos quedamos", "locale": "es-ES" },
+            { "text": "nos quedáramos", "locale": "es-ES" }
+          ],
+          "answer": "nos quedaremos",
+          "answerTts": { "text": "Si llueve mañana, nos quedaremos en casa.", "locale": "es-ES" }
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Review & Fluency Practice",
+      "description": "Consolidate B1 skills: conversations, opinions, storytelling, travel, and hypotheticals in real-life contexts.",
+      "icon": "record_voice_over",
+      "estimatedMinutes": 240,
+      "tts": { "locale": "es-ES", "speechRate": 0.45 },
+      "vocabulary": [
+        { "spanish": "¿Qué opinas sobre...?", "english": "What do you think about...?", "pronunciation": "keh oh-PEE-nahs SOH-breh", "ttsText": "¿Qué opinas sobre?", "ttsLocale": "es-ES" },
+        { "spanish": "¿Estás de acuerdo?", "english": "Do you agree?", "pronunciation": "ehs-TAHS deh ah-KWEHR-doh", "ttsText": "¿Estás de acuerdo?", "ttsLocale": "es-ES" },
+        { "spanish": "Cuéntame", "english": "Tell me", "pronunciation": "KWEHN-tah-meh", "ttsText": "Cuéntame", "ttsLocale": "es-ES" },
+        { "spanish": "¿Qué pasó?", "english": "What happened?", "pronunciation": "keh pah-SOH", "ttsText": "¿Qué pasó?", "ttsLocale": "es-ES" },
+        { "spanish": "¿Qué harías si...?", "english": "What would you do if...?", "pronunciation": "keh ah-REE-ahs see", "ttsText": "¿Qué harías si?", "ttsLocale": "es-ES" },
+        { "spanish": "En resumen", "english": "In summary", "pronunciation": "ehn reh-SOO-mehn", "ttsText": "En resumen", "ttsLocale": "es-ES" },
+        { "spanish": "Por lo tanto", "english": "Therefore", "pronunciation": "pohr loh TAHN-toh", "ttsText": "Por lo tanto", "ttsLocale": "es-ES" },
+        { "spanish": "A fin de cuentas", "english": "After all / at the end of the day", "pronunciation": "ah feen deh KWEHN-tahs", "ttsText": "A fin de cuentas", "ttsLocale": "es-ES" },
+        { "spanish": "Personalmente", "english": "Personally", "pronunciation": "pehr-soh-nahl-MEHN-teh", "ttsText": "Personalmente", "ttsLocale": "es-ES" },
+        { "spanish": "Sin duda", "english": "Without a doubt", "pronunciation": "seen DOO-dah", "ttsText": "Sin duda", "ttsLocale": "es-ES" }
+      ],
+      "grammar": [
+        {
+          "topic": "Connecting Ideas (Discourse Markers)",
+          "explanation": "Use markers to structure opinions and stories: además (moreover), sin embargo (however), por eso (that's why), aunque (although), por ejemplo (for example), en resumen (in summary).",
+          "examples": [
+            { "text": "Personalmente, creo que es una buena idea. Sin embargo, hay algunos riesgos.", "ttsText": "Personalmente, creo que es una buena idea. Sin embargo, hay algunos riesgos.", "ttsLocale": "es-ES" },
+            { "text": "Por un lado, viajar es caro. Por otro lado, aprendes mucho.", "ttsText": "Por un lado, viajar es caro. Por otro lado, aprendes mucho.", "ttsLocale": "es-ES" },
+            { "text": "A fin de cuentas, lo importante es ser feliz.", "ttsText": "A fin de cuentas, lo importante es ser feliz.", "ttsLocale": "es-ES" }
+          ]
+        },
+        {
+          "topic": "Tense Integration Review",
+          "explanation": "B1 requires fluid switching between present, past (preterite, imperfect, perfect, pluperfect), future, conditional, and subjunctive.",
+          "examples": [
+            { "text": "Ayer me dijo que si pudiera, vendría, pero que había tenido un problema. (He told me yesterday that if he could, he would come, but that he had had a problem.)", "ttsText": "Ayer me dijo que si pudiera, vendría, pero que había tenido un problema.", "ttsLocale": "es-ES" },
+            { "text": "Espero que hayas disfrutado del viaje y que volvamos a vernos pronto.", "ttsText": "Espero que hayas disfrutado del viaje y que volvamos a vernos pronto.", "ttsLocale": "es-ES" }
+          ]
+        }
+      ],
+      "conversationPractice": [
+        {
+          "scenario": "Debating a current topic",
+          "dialogue": [
+            { "speaker": "A", "text": "¿Qué opinas sobre el teletrabajo?", "ttsText": "¿Qué opinas sobre el teletrabajo?", "ttsLocale": "es-ES", "ttsVoice": "female" },
+            { "speaker": "B", "text": "Personalmente, creo que tiene muchas ventajas. Por un lado, ahorras tiempo. Sin embargo, a veces te sientes aislado.", "ttsText": "Personalmente, creo que tiene muchas ventajas. Por un lado, ahorras tiempo. Sin embargo, a veces te sientes aislado.", "ttsLocale": "es-ES", "ttsVoice": "male" },
+            { "speaker": "A", "text": "Estoy de acuerdo. Aunque pienso que es importante mantener el contacto con los compañeros.", "ttsText": "Estoy de acuerdo. Aunque pienso que es importante mantener el contacto con los compañeros.", "ttsLocale": "es-ES", "ttsVoice": "female" },
+            { "speaker": "B", "text": "Sin duda. ¿Y tú, preferirías trabajar desde casa o en la oficina?", "ttsText": "Sin duda. ¿Y tú, preferirías trabajar desde casa o en la oficina?", "ttsLocale": "es-ES", "ttsVoice": "male" },
+            { "speaker": "A", "text": "Yo en tu lugar, trabajaría en híbrido. Es lo mejor de ambos mundos.", "ttsText": "Yo en tu lugar, trabajaría en híbrido. Es lo mejor de ambos mundos.", "ttsLocale": "es-ES", "ttsVoice": "female" }
+          ]
+        },
+        {
+          "scenario": "Telling an anecdote",
+          "dialogue": [
+            { "speaker": "A", "text": "Cuéntame, ¿qué tal el viaje a Perú?", "ttsText": "Cuéntame, ¿qué tal el viaje a Perú?", "ttsLocale": "es-ES", "ttsVoice": "female" },
+            { "speaker": "B", "text": "¡Increíble! Resulta que cuando llegamos a Cusco, había perdido mi maleta.", "ttsText": "¡Increíble! Resulta que cuando llegamos a Cusco, había perdido mi maleta.", "ttsLocale": "es-ES", "ttsVoice": "male" },
+            { "speaker": "A", "text": "¡No me digas! ¿Y qué pasó?", "ttsText": "¡No me digas! ¿Y qué pasó?", "ttsLocale": "es-ES", "ttsVoice": "female" },
+            { "speaker": "B", "text": "Mientras esperaba en el aeropuerto, conocí a una pareja que me ayudó. Al final, apareció la maleta.", "ttsText": "Mientras esperaba en el aeropuerto, conocí a una pareja que me ayudó. Al final, apareció la maleta.", "ttsLocale": "es-ES", "ttsVoice": "male" },
+            { "speaker": "A", "text": "¡Qué suerte! ¿Y qué harías si volvieras a perderla?", "ttsText": "¡Qué suerte! ¿Y qué harías si volvieras a perderla?", "ttsLocale": "es-ES", "ttsVoice": "female" },
+            { "speaker": "B", "text": "Si tuviera que pasar por eso otra vez, llevaría el equipaje de mano conmigo. Pero fue una experiencia inolvidable.", "ttsText": "Si tuviera que pasar por eso otra vez, llevaría el equipaje de mano conmigo. Pero fue una experiencia inolvidable.", "ttsLocale": "es-ES", "ttsVoice": "male" }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Complete: 'Si pudiera, ___ (viajar) a Japón.'",
+          "questionTts": { "text": "Complete: Si pudiera,... a Japón. Viajar.", "locale": "en-US" },
+          "options": ["viajo", "viajaré", "viajaría", "viajaba"],
+          "optionTts": [
+            { "text": "viajo", "locale": "es-ES" },
+            { "text": "viajaré", "locale": "es-ES" },
+            { "text": "viajaría", "locale": "es-ES" },
+            { "text": "viajaba", "locale": "es-ES" }
+          ],
+          "answer": "viajaría",
+          "answerTts": { "text": "Si pudiera, viajaría a Japón.", "locale": "es-ES" }
+        },
+        {
+          "type": "fill_blank",
+          "question": "No creo que ___ (haber) ningún problema. (subjunctive)",
+          "questionTts": { "text": "No creo que... ningún problema. Haber.", "locale": "es-ES" },
+          "answer": "haya",
+          "answerTts": { "text": "No creo que haya ningún problema.", "locale": "es-ES" }
+        },
+        {
+          "type": "multiple_choice",
+          "question": "Which expression introduces a contrasting opinion?",
+          "questionTts": { "text": "Which expression introduces a contrasting opinion?", "locale": "en-US" },
+          "options": ["Además", "Sin embargo", "Por ejemplo", "En resumen"],
+          "optionTts": [
+            { "text": "Además", "locale": "es-ES" },
+            { "text": "Sin embargo", "locale": "es-ES" },
+            { "text": "Por ejemplo", "locale": "es-ES" },
+            { "text": "En resumen", "locale": "es-ES" }
+          ],
+          "answer": "Sin embargo",
+          "answerTts": { "text": "Sin embargo.", "locale": "es-ES" }
+        }
+      ]
+    }
+  ]
+}

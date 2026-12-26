@@ -1,0 +1,881 @@
+{
+  "course": {
+    "id": "spanish-a1-beginner",
+    "title": "Spanish A1 - Beginner",
+    "description": "Learn the fundamentals of Spanish: greetings, introductions, alphabet, numbers, and basic verbs.",
+    "level": "A1",
+    "language": "Spanish",
+    "nativeLanguage": "English",
+    "totalUnits": 12,
+    "estimatedHours": 36,
+    "version": "1.1.0",
+    "tts": {
+      "locale": "es-ES",
+      "fallbackLocale": "es-MX",
+      "speechRate": 0.45,
+      "pitch": 1.0,
+      "volume": 1.0,
+      "autoPlayVocabulary": true,
+      "autoPlayExercises": false,
+      "highlightOnSpeak": true,
+      "slowSpeedFactor": 0.65
+    }
+  },
+  "units": [
+    {
+      "id": 1,
+      "title": "Greetings & Farewells",
+      "description": "Learn how to greet people and say goodbye in Spanish at different times of day.",
+      "icon": "waving_hand",
+      "estimatedMinutes": 180,
+      "tts": { "locale": "es-ES", "speechRate": 0.45 },
+      "vocabulary": [
+        { "spanish": "Hola", "english": "Hello", "pronunciation": "OH-lah", "ttsText": "Hola", "ttsLocale": "es-ES" },
+        { "spanish": "Buenos días", "english": "Good morning", "pronunciation": "BWEH-nohs DEE-ahs", "ttsText": "Buenos días", "ttsLocale": "es-ES" },
+        { "spanish": "Buenas tardes", "english": "Good afternoon", "pronunciation": "BWEH-nahs TAR-dehs", "ttsText": "Buenas tardes", "ttsLocale": "es-ES" },
+        { "spanish": "Buenas noches", "english": "Good evening / Good night", "pronunciation": "BWEH-nahs NOH-chehs", "ttsText": "Buenas noches", "ttsLocale": "es-ES" },
+        { "spanish": "Adiós", "english": "Goodbye", "pronunciation": "ah-DYOHS", "ttsText": "Adiós", "ttsLocale": "es-ES" },
+        { "spanish": "Hasta luego", "english": "See you later", "pronunciation": "AHS-tah LWEH-goh", "ttsText": "Hasta luego", "ttsLocale": "es-ES" },
+        { "spanish": "Hasta mañana", "english": "See you tomorrow", "pronunciation": "AHS-tah mah-NYAH-nah", "ttsText": "Hasta mañana", "ttsLocale": "es-ES" },
+        { "spanish": "¿Cómo estás?", "english": "How are you? (informal)", "pronunciation": "KOH-moh ehs-TAHS", "ttsText": "¿Cómo estás?", "ttsLocale": "es-ES" },
+        { "spanish": "¿Cómo está usted?", "english": "How are you? (formal)", "pronunciation": "KOH-moh ehs-TAH oos-TEHD", "ttsText": "¿Cómo está usted?", "ttsLocale": "es-ES" },
+        { "spanish": "Bien, gracias", "english": "Fine, thank you", "pronunciation": "BYEHN GRAH-syahs", "ttsText": "Bien, gracias", "ttsLocale": "es-ES" }
+      ],
+      "grammar": [
+        {
+          "topic": "Formal vs. Informal Greetings",
+          "explanation": "Use 'tú' forms with friends and family, and 'usted' forms with strangers, elders, or in professional settings.",
+          "examples": [
+            { "text": "¿Cómo estás? (informal)", "ttsText": "¿Cómo estás?", "ttsLocale": "es-ES" },
+            { "text": "¿Cómo está usted? (formal)", "ttsText": "¿Cómo está usted?", "ttsLocale": "es-ES" }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "How do you say 'Good morning' in Spanish?",
+          "questionTts": { "text": "How do you say 'Good morning' in Spanish?", "locale": "en-US" },
+          "options": ["Buenas noches", "Buenos días", "Buenas tardes", "Hola"],
+          "optionTts": [
+            { "text": "Buenas noches", "locale": "es-ES" },
+            { "text": "Buenos días", "locale": "es-ES" },
+            { "text": "Buenas tardes", "locale": "es-ES" },
+            { "text": "Hola", "locale": "es-ES" }
+          ],
+          "answer": "Buenos días",
+          "answerTts": { "text": "Buenos días", "locale": "es-ES" }
+        },
+        {
+          "type": "multiple_choice",
+          "question": "Which greeting is appropriate for a stranger?",
+          "questionTts": { "text": "Which greeting is appropriate for a stranger?", "locale": "en-US" },
+          "options": ["¿Cómo estás?", "¿Cómo está usted?", "¿Qué tal?", "¿Y tú?"],
+          "optionTts": [
+            { "text": "¿Cómo estás?", "locale": "es-ES" },
+            { "text": "¿Cómo está usted?", "locale": "es-ES" },
+            { "text": "¿Qué tal?", "locale": "es-ES" },
+            { "text": "¿Y tú?", "locale": "es-ES" }
+          ],
+          "answer": "¿Cómo está usted?",
+          "answerTts": { "text": "¿Cómo está usted?", "locale": "es-ES" }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Introductions & Personal Information",
+      "description": "Introduce yourself and others, share your name, age, and nationality.",
+      "icon": "person",
+      "estimatedMinutes": 180,
+      "tts": { "locale": "es-ES", "speechRate": 0.45 },
+      "vocabulary": [
+        { "spanish": "Me llamo...", "english": "My name is...", "pronunciation": "meh YAH-moh", "ttsText": "Me llamo", "ttsLocale": "es-ES" },
+        { "spanish": "¿Cómo te llamas?", "english": "What is your name? (informal)", "pronunciation": "KOH-moh teh YAH-mahs", "ttsText": "¿Cómo te llamas?", "ttsLocale": "es-ES" },
+        { "spanish": "¿Cómo se llama usted?", "english": "What is your name? (formal)", "pronunciation": "KOH-moh seh YAH-mah oos-TEHD", "ttsText": "¿Cómo se llama usted?", "ttsLocale": "es-ES" },
+        { "spanish": "Mucho gusto", "english": "Nice to meet you", "pronunciation": "MOO-choh GOOS-toh", "ttsText": "Mucho gusto", "ttsLocale": "es-ES" },
+        { "spanish": "El gusto es mío", "english": "The pleasure is mine", "pronunciation": "ehl GOOS-toh ehs MEE-oh", "ttsText": "El gusto es mío", "ttsLocale": "es-ES" },
+        { "spanish": "Soy de...", "english": "I am from...", "pronunciation": "soy deh", "ttsText": "Soy de", "ttsLocale": "es-ES" },
+        { "spanish": "Tengo ... años", "english": "I am ... years old", "pronunciation": "TEHN-goh ... AH-nyohs", "ttsText": "Tengo años", "ttsLocale": "es-ES" },
+        { "spanish": "¿De dónde eres?", "english": "Where are you from? (informal)", "pronunciation": "deh DOHN-deh EH-rehs", "ttsText": "¿De dónde eres?", "ttsLocale": "es-ES" },
+        { "spanish": "¿Cuántos años tienes?", "english": "How old are you? (informal)", "pronunciation": "KWAHN-tohs AH-nyohs TYEH-nehs", "ttsText": "¿Cuántos años tienes?", "ttsLocale": "es-ES" },
+        { "spanish": "Encantado / Encantada", "english": "Delighted (masc./fem.)", "pronunciation": "ehn-kahn-TAH-doh / ehn-kahn-TAH-dah", "ttsText": "Encantado. Encantada.", "ttsLocale": "es-ES" }
+      ],
+      "grammar": [
+        {
+          "topic": "The verb 'llamarse' (to be called)",
+          "explanation": "'Llamarse' is a reflexive verb. Conjugation: me llamo, te llamas, se llama, nos llamamos, os llamáis, se llaman.",
+          "examples": [
+            { "text": "Me llamo Ana.", "ttsText": "Me llamo Ana.", "ttsLocale": "es-ES" },
+            { "text": "¿Cómo te llamas?", "ttsText": "¿Cómo te llamas?", "ttsLocale": "es-ES" },
+            { "text": "Él se llama Carlos.", "ttsText": "Él se llama Carlos.", "ttsLocale": "es-ES" }
+          ]
+        },
+        {
+          "topic": "The verb 'ser' (to be) - Singular",
+          "explanation": "Used for identity, origin, and nationality. Conjugation: yo soy, tú eres, él/ella/usted es.",
+          "examples": [
+            { "text": "Soy de México.", "ttsText": "Soy de México.", "ttsLocale": "es-ES" },
+            { "text": "Eres estudiante.", "ttsText": "Eres estudiante.", "ttsLocale": "es-ES" },
+            { "text": "Ella es española.", "ttsText": "Ella es española.", "ttsLocale": "es-ES" }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "fill_blank",
+          "question": "Me ___ Ana. (My name is Ana.)",
+          "questionTts": { "text": "Me... Ana.", "locale": "es-ES" },
+          "answer": "llamo",
+          "answerTts": { "text": "Me llamo Ana.", "locale": "es-ES" }
+        },
+        {
+          "type": "multiple_choice",
+          "question": "How do you say 'I am from Spain'?",
+          "questionTts": { "text": "How do you say 'I am from Spain'?", "locale": "en-US" },
+          "options": ["Soy España", "Soy de España", "Estoy de España", "Tengo España"],
+          "optionTts": [
+            { "text": "Soy España", "locale": "es-ES" },
+            { "text": "Soy de España", "locale": "es-ES" },
+            { "text": "Estoy de España", "locale": "es-ES" },
+            { "text": "Tengo España", "locale": "es-ES" }
+          ],
+          "answer": "Soy de España",
+          "answerTts": { "text": "Soy de España", "locale": "es-ES" }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "The Spanish Alphabet & Pronunciation",
+      "description": "Master the Spanish alphabet and learn correct pronunciation of each letter and sound.",
+      "icon": "abc",
+      "estimatedMinutes": 180,
+      "tts": { "locale": "es-ES", "speechRate": 0.40 },
+      "vocabulary": [
+        { "spanish": "A", "english": "a", "pronunciation": "ah", "ttsText": "a", "ttsLocale": "es-ES", "ttsRate": 0.40 },
+        { "spanish": "B", "english": "b", "pronunciation": "beh", "ttsText": "be", "ttsLocale": "es-ES", "ttsRate": 0.40 },
+        { "spanish": "C", "english": "c", "pronunciation": "seh", "ttsText": "ce", "ttsLocale": "es-ES", "ttsRate": 0.40 },
+        { "spanish": "CH", "english": "ch", "pronunciation": "cheh", "ttsText": "che", "ttsLocale": "es-ES", "ttsRate": 0.40 },
+        { "spanish": "D", "english": "d", "pronunciation": "deh", "ttsText": "de", "ttsLocale": "es-ES", "ttsRate": 0.40 },
+        { "spanish": "E", "english": "e", "pronunciation": "eh", "ttsText": "e", "ttsLocale": "es-ES", "ttsRate": 0.40 },
+        { "spanish": "F", "english": "f", "pronunciation": "EH-feh", "ttsText": "efe", "ttsLocale": "es-ES", "ttsRate": 0.40 },
+        { "spanish": "G", "english": "g", "pronunciation": "heh", "ttsText": "ge", "ttsLocale": "es-ES", "ttsRate": 0.40 },
+        { "spanish": "H", "english": "h", "pronunciation": "AH-cheh", "ttsText": "hache", "ttsLocale": "es-ES", "ttsRate": 0.40 },
+        { "spanish": "I", "english": "i", "pronunciation": "ee", "ttsText": "i", "ttsLocale": "es-ES", "ttsRate": 0.40 },
+        { "spanish": "J", "english": "j", "pronunciation": "HOH-tah", "ttsText": "jota", "ttsLocale": "es-ES", "ttsRate": 0.40 },
+        { "spanish": "K", "english": "k", "pronunciation": "kah", "ttsText": "ka", "ttsLocale": "es-ES", "ttsRate": 0.40 },
+        { "spanish": "L", "english": "l", "pronunciation": "EH-leh", "ttsText": "ele", "ttsLocale": "es-ES", "ttsRate": 0.40 },
+        { "spanish": "LL", "english": "ll", "pronunciation": "EH-yeh", "ttsText": "elle", "ttsLocale": "es-ES", "ttsRate": 0.40 },
+        { "spanish": "M", "english": "m", "pronunciation": "EH-meh", "ttsText": "eme", "ttsLocale": "es-ES", "ttsRate": 0.40 },
+        { "spanish": "N", "english": "n", "pronunciation": "EH-neh", "ttsText": "ene", "ttsLocale": "es-ES", "ttsRate": 0.40 },
+        { "spanish": "Ñ", "english": "ñ", "pronunciation": "EH-nyeh", "ttsText": "eñe", "ttsLocale": "es-ES", "ttsRate": 0.40 },
+        { "spanish": "O", "english": "o", "pronunciation": "oh", "ttsText": "o", "ttsLocale": "es-ES", "ttsRate": 0.40 },
+        { "spanish": "P", "english": "p", "pronunciation": "peh", "ttsText": "pe", "ttsLocale": "es-ES", "ttsRate": 0.40 },
+        { "spanish": "Q", "english": "q", "pronunciation": "koo", "ttsText": "cu", "ttsLocale": "es-ES", "ttsRate": 0.40 },
+        { "spanish": "R", "english": "r", "pronunciation": "EH-reh", "ttsText": "erre", "ttsLocale": "es-ES", "ttsRate": 0.40 },
+        { "spanish": "RR", "english": "rr", "pronunciation": "EH-rreh", "ttsText": "erre doble", "ttsLocale": "es-ES", "ttsRate": 0.40 },
+        { "spanish": "S", "english": "s", "pronunciation": "EH-seh", "ttsText": "ese", "ttsLocale": "es-ES", "ttsRate": 0.40 },
+        { "spanish": "T", "english": "t", "pronunciation": "teh", "ttsText": "te", "ttsLocale": "es-ES", "ttsRate": 0.40 },
+        { "spanish": "U", "english": "u", "pronunciation": "oo", "ttsText": "u", "ttsLocale": "es-ES", "ttsRate": 0.40 },
+        { "spanish": "V", "english": "v", "pronunciation": "oo-beh", "ttsText": "uve", "ttsLocale": "es-ES", "ttsRate": 0.40 },
+        { "spanish": "W", "english": "w", "pronunciation": "oo-beh doh-bleh", "ttsText": "uve doble", "ttsLocale": "es-ES", "ttsRate": 0.40 },
+        { "spanish": "X", "english": "x", "pronunciation": "EH-kees", "ttsText": "equis", "ttsLocale": "es-ES", "ttsRate": 0.40 },
+        { "spanish": "Y", "english": "y", "pronunciation": "ee GREE-yeh-gah", "ttsText": "i griega", "ttsLocale": "es-ES", "ttsRate": 0.40 },
+        { "spanish": "Z", "english": "z", "pronunciation": "SEH-tah", "ttsText": "zeta", "ttsLocale": "es-ES", "ttsRate": 0.40 }
+      ],
+      "grammar": [
+        {
+          "topic": "Vowel Pronunciation",
+          "explanation": "Spanish vowels are always pronounced consistently: A (ah), E (eh), I (ee), O (oh), U (oo). Unlike English, they never change sound.",
+          "examples": [
+            { "text": "casa (KAH-sah)", "ttsText": "casa", "ttsLocale": "es-ES" },
+            { "text": "mesa (MEH-sah)", "ttsText": "mesa", "ttsLocale": "es-ES" },
+            { "text": "niño (NEE-nyoh)", "ttsText": "niño", "ttsLocale": "es-ES" }
+          ]
+        },
+        {
+          "topic": "Special Consonants",
+          "explanation": "'Ñ' sounds like 'ny' in 'canyon'. 'H' is always silent. 'J' sounds like 'h' in 'hot'. 'LL' sounds like 'y' in 'yes' (in most regions).",
+          "examples": [
+            { "text": "España (ehs-PAH-nyah)", "ttsText": "España", "ttsLocale": "es-ES" },
+            { "text": "hola (OH-lah)", "ttsText": "hola", "ttsLocale": "es-ES" },
+            { "text": "jugar (hoo-GAR)", "ttsText": "jugar", "ttsLocale": "es-ES" },
+            { "text": "llave (YAH-beh)", "ttsText": "llave", "ttsLocale": "es-ES" }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "How is the letter 'H' pronounced in Spanish?",
+          "questionTts": { "text": "How is the letter H pronounced in Spanish?", "locale": "en-US" },
+          "options": ["Like English 'h'", "It is silent", "Like 'j'", "Like 'ch'"],
+          "optionTts": [
+            { "text": "Like English h", "locale": "en-US" },
+            { "text": "It is silent", "locale": "en-US" },
+            { "text": "Like j", "locale": "en-US" },
+            { "text": "Like ch", "locale": "en-US" }
+          ],
+          "answer": "It is silent",
+          "answerTts": { "text": "It is silent", "locale": "en-US" }
+        },
+        {
+          "type": "multiple_choice",
+          "question": "What sound does 'ñ' make?",
+          "questionTts": { "text": "What sound does eñe make?", "locale": "en-US" },
+          "options": ["n", "ny", "ng", "m"],
+          "optionTts": [
+            { "text": "n", "locale": "en-US" },
+            { "text": "ny", "locale": "en-US" },
+            { "text": "ng", "locale": "en-US" },
+            { "text": "m", "locale": "en-US" }
+          ],
+          "answer": "ny",
+          "answerTts": { "text": "ny", "locale": "en-US" }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Numbers 0–30",
+      "description": "Count from zero to thirty and use numbers for age, phone numbers, and quantities.",
+      "icon": "numbers",
+      "estimatedMinutes": 180,
+      "tts": { "locale": "es-ES", "speechRate": 0.42 },
+      "vocabulary": [
+        { "spanish": "cero", "english": "zero", "pronunciation": "SEH-roh", "ttsText": "cero", "ttsLocale": "es-ES" },
+        { "spanish": "uno", "english": "one", "pronunciation": "OO-noh", "ttsText": "uno", "ttsLocale": "es-ES" },
+        { "spanish": "dos", "english": "two", "pronunciation": "dohs", "ttsText": "dos", "ttsLocale": "es-ES" },
+        { "spanish": "tres", "english": "three", "pronunciation": "trehs", "ttsText": "tres", "ttsLocale": "es-ES" },
+        { "spanish": "cuatro", "english": "four", "pronunciation": "KWAH-troh", "ttsText": "cuatro", "ttsLocale": "es-ES" },
+        { "spanish": "cinco", "english": "five", "pronunciation": "SEEN-koh", "ttsText": "cinco", "ttsLocale": "es-ES" },
+        { "spanish": "seis", "english": "six", "pronunciation": "SEH-ees", "ttsText": "seis", "ttsLocale": "es-ES" },
+        { "spanish": "siete", "english": "seven", "pronunciation": "SYEH-teh", "ttsText": "siete", "ttsLocale": "es-ES" },
+        { "spanish": "ocho", "english": "eight", "pronunciation": "OH-choh", "ttsText": "ocho", "ttsLocale": "es-ES" },
+        { "spanish": "nueve", "english": "nine", "pronunciation": "NWEH-beh", "ttsText": "nueve", "ttsLocale": "es-ES" },
+        { "spanish": "diez", "english": "ten", "pronunciation": "DYEHZ", "ttsText": "diez", "ttsLocale": "es-ES" },
+        { "spanish": "once", "english": "eleven", "pronunciation": "OHN-seh", "ttsText": "once", "ttsLocale": "es-ES" },
+        { "spanish": "doce", "english": "twelve", "pronunciation": "DOH-seh", "ttsText": "doce", "ttsLocale": "es-ES" },
+        { "spanish": "trece", "english": "thirteen", "pronunciation": "TREH-seh", "ttsText": "trece", "ttsLocale": "es-ES" },
+        { "spanish": "catorce", "english": "fourteen", "pronunciation": "kah-TOHR-seh", "ttsText": "catorce", "ttsLocale": "es-ES" },
+        { "spanish": "quince", "english": "fifteen", "pronunciation": "KEEN-seh", "ttsText": "quince", "ttsLocale": "es-ES" },
+        { "spanish": "dieciséis", "english": "sixteen", "pronunciation": "dyeh-see-SEH-ees", "ttsText": "dieciséis", "ttsLocale": "es-ES" },
+        { "spanish": "diecisiete", "english": "seventeen", "pronunciation": "dyeh-see-SYEH-teh", "ttsText": "diecisiete", "ttsLocale": "es-ES" },
+        { "spanish": "dieciocho", "english": "eighteen", "pronunciation": "dyeh-SYOH-choh", "ttsText": "dieciocho", "ttsLocale": "es-ES" },
+        { "spanish": "diecinueve", "english": "nineteen", "pronunciation": "dyeh-see-NWEH-beh", "ttsText": "diecinueve", "ttsLocale": "es-ES" },
+        { "spanish": "veinte", "english": "twenty", "pronunciation": "BEYN-teh", "ttsText": "veinte", "ttsLocale": "es-ES" },
+        { "spanish": "veintiuno", "english": "twenty-one", "pronunciation": "beyn-TYOO-noh", "ttsText": "veintiuno", "ttsLocale": "es-ES" },
+        { "spanish": "veintidós", "english": "twenty-two", "pronunciation": "beyn-tee-DOHS", "ttsText": "veintidós", "ttsLocale": "es-ES" },
+        { "spanish": "veintitrés", "english": "twenty-three", "pronunciation": "beyn-tee-TREHS", "ttsText": "veintitrés", "ttsLocale": "es-ES" },
+        { "spanish": "veinticuatro", "english": "twenty-four", "pronunciation": "beyn-tee-KWAH-troh", "ttsText": "veinticuatro", "ttsLocale": "es-ES" },
+        { "spanish": "veinticinco", "english": "twenty-five", "pronunciation": "beyn-tee-SEEN-koh", "ttsText": "veinticinco", "ttsLocale": "es-ES" },
+        { "spanish": "veintiséis", "english": "twenty-six", "pronunciation": "beyn-tee-SEH-ees", "ttsText": "veintiséis", "ttsLocale": "es-ES" },
+        { "spanish": "veintisiete", "english": "twenty-seven", "pronunciation": "beyn-tee-SYEH-teh", "ttsText": "veintisiete", "ttsLocale": "es-ES" },
+        { "spanish": "veintiocho", "english": "twenty-eight", "pronunciation": "beyn-TYOH-choh", "ttsText": "veintiocho", "ttsLocale": "es-ES" },
+        { "spanish": "veintinueve", "english": "twenty-nine", "pronunciation": "beyn-tee-NWEH-beh", "ttsText": "veintinueve", "ttsLocale": "es-ES" },
+        { "spanish": "treinta", "english": "thirty", "pronunciation": "TREYN-tah", "ttsText": "treinta", "ttsLocale": "es-ES" }
+      ],
+      "grammar": [
+        {
+          "topic": "Numbers 16–19",
+          "explanation": "These numbers are formed by combining 'dieci' (ten) + the unit: dieciséis, diecisiete, dieciocho, diecinueve.",
+          "examples": [
+            { "text": "16 = diez + seis → dieciséis", "ttsText": "dieciséis", "ttsLocale": "es-ES" },
+            { "text": "17 = diez + siete → diecisiete", "ttsText": "diecisiete", "ttsLocale": "es-ES" }
+          ]
+        },
+        {
+          "topic": "Numbers 21–29",
+          "explanation": "These are written as one word: 'veinti' + the unit. From 31 onward, they are written as separate words: treinta y uno.",
+          "examples": [
+            { "text": "21 = veintiuno", "ttsText": "veintiuno", "ttsLocale": "es-ES" },
+            { "text": "31 = treinta y uno", "ttsText": "treinta y uno", "ttsLocale": "es-ES" }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "What is 'quince' in English?",
+          "questionTts": { "text": "What is quince in English?", "locale": "en-US" },
+          "options": ["Five", "Fifteen", "Fifty", "Fourteen"],
+          "optionTts": [
+            { "text": "Five", "locale": "en-US" },
+            { "text": "Fifteen", "locale": "en-US" },
+            { "text": "Fifty", "locale": "en-US" },
+            { "text": "Fourteen", "locale": "en-US" }
+          ],
+          "answer": "Fifteen",
+          "answerTts": { "text": "Fifteen", "locale": "en-US" }
+        },
+        {
+          "type": "fill_blank",
+          "question": "12 = ___",
+          "questionTts": { "text": "Twelve equals...", "locale": "en-US" },
+          "answer": "doce",
+          "answerTts": { "text": "doce", "locale": "es-ES" }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Numbers 31–100 & Days of the Week",
+      "description": "Continue counting to one hundred and learn the days of the week.",
+      "icon": "calendar",
+      "estimatedMinutes": 180,
+      "tts": { "locale": "es-ES", "speechRate": 0.42 },
+      "vocabulary": [
+        { "spanish": "cuarenta", "english": "forty", "pronunciation": "kwah-REHN-tah", "ttsText": "cuarenta", "ttsLocale": "es-ES" },
+        { "spanish": "cincuenta", "english": "fifty", "pronunciation": "seen-KWEHN-tah", "ttsText": "cincuenta", "ttsLocale": "es-ES" },
+        { "spanish": "sesenta", "english": "sixty", "pronunciation": "seh-SEHN-tah", "ttsText": "sesenta", "ttsLocale": "es-ES" },
+        { "spanish": "setenta", "english": "seventy", "pronunciation": "seh-TEHN-tah", "ttsText": "setenta", "ttsLocale": "es-ES" },
+        { "spanish": "ochenta", "english": "eighty", "pronunciation": "oh-CHEHN-tah", "ttsText": "ochenta", "ttsLocale": "es-ES" },
+        { "spanish": "noventa", "english": "ninety", "pronunciation": "noh-BEHN-tah", "ttsText": "noventa", "ttsLocale": "es-ES" },
+        { "spanish": "cien / ciento", "english": "one hundred", "pronunciation": "syehn / SYEHN-toh", "ttsText": "cien. ciento.", "ttsLocale": "es-ES" },
+        { "spanish": "lunes", "english": "Monday", "pronunciation": "LOO-nehs", "ttsText": "lunes", "ttsLocale": "es-ES" },
+        { "spanish": "martes", "english": "Tuesday", "pronunciation": "MAR-tehs", "ttsText": "martes", "ttsLocale": "es-ES" },
+        { "spanish": "miércoles", "english": "Wednesday", "pronunciation": "MYEHR-koh-lehs", "ttsText": "miércoles", "ttsLocale": "es-ES" },
+        { "spanish": "jueves", "english": "Thursday", "pronunciation": "HWEH-behs", "ttsText": "jueves", "ttsLocale": "es-ES" },
+        { "spanish": "viernes", "english": "Friday", "pronunciation": "BYEHR-nehs", "ttsText": "viernes", "ttsLocale": "es-ES" },
+        { "spanish": "sábado", "english": "Saturday", "pronunciation": "SAH-bah-doh", "ttsText": "sábado", "ttsLocale": "es-ES" },
+        { "spanish": "domingo", "english": "Sunday", "pronunciation": "doh-MEEN-goh", "ttsText": "domingo", "ttsLocale": "es-ES" },
+        { "spanish": "¿Qué día es hoy?", "english": "What day is today?", "pronunciation": "keh DEE-ah ehs oy", "ttsText": "¿Qué día es hoy?", "ttsLocale": "es-ES" },
+        { "spanish": "Hoy es...", "english": "Today is...", "pronunciation": "oy ehs", "ttsText": "Hoy es", "ttsLocale": "es-ES" }
+      ],
+      "grammar": [
+        {
+          "topic": "Days of the Week",
+          "explanation": "Days of the week are not capitalized in Spanish. They are masculine: 'el lunes', 'el martes', etc.",
+          "examples": [
+            { "text": "Hoy es lunes.", "ttsText": "Hoy es lunes.", "ttsLocale": "es-ES" },
+            { "text": "El miércoles tengo clase.", "ttsText": "El miércoles tengo clase.", "ttsLocale": "es-ES" }
+          ]
+        },
+        {
+          "topic": "Numbers 31–99",
+          "explanation": "Tens + 'y' + units: treinta y uno (31), cuarenta y dos (42), etc.",
+          "examples": [
+            { "text": "45 = cuarenta y cinco", "ttsText": "cuarenta y cinco", "ttsLocale": "es-ES" },
+            { "text": "78 = setenta y ocho", "ttsText": "setenta y ocho", "ttsLocale": "es-ES" }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "What is 'miércoles' in English?",
+          "questionTts": { "text": "What is miércoles in English?", "locale": "en-US" },
+          "options": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+          "optionTts": [
+            { "text": "Monday", "locale": "en-US" },
+            { "text": "Tuesday", "locale": "en-US" },
+            { "text": "Wednesday", "locale": "en-US" },
+            { "text": "Thursday", "locale": "en-US" }
+          ],
+          "answer": "Wednesday",
+          "answerTts": { "text": "Wednesday", "locale": "en-US" }
+        },
+        {
+          "type": "fill_blank",
+          "question": "50 = ___",
+          "questionTts": { "text": "Fifty equals...", "locale": "en-US" },
+          "answer": "cincuenta",
+          "answerTts": { "text": "cincuenta", "locale": "es-ES" }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Basic Verbs: Ser, Estar, Tener",
+      "description": "Learn the three most important Spanish verbs: 'ser' (to be), 'estar' (to be), and 'tener' (to have).",
+      "icon": "verbs",
+      "estimatedMinutes": 180,
+      "tts": { "locale": "es-ES", "speechRate": 0.45 },
+      "vocabulary": [
+        { "spanish": "ser", "english": "to be (identity/permanent)", "pronunciation": "sehr", "ttsText": "ser", "ttsLocale": "es-ES" },
+        { "spanish": "estar", "english": "to be (state/location)", "pronunciation": "ehs-TAR", "ttsText": "estar", "ttsLocale": "es-ES" },
+        { "spanish": "tener", "english": "to have", "pronunciation": "teh-NEHR", "ttsText": "tener", "ttsLocale": "es-ES" },
+        { "spanish": "yo soy", "english": "I am", "pronunciation": "yoh soy", "ttsText": "yo soy", "ttsLocale": "es-ES" },
+        { "spanish": "tú eres", "english": "you are (informal)", "pronunciation": "too EH-rehs", "ttsText": "tú eres", "ttsLocale": "es-ES" },
+        { "spanish": "él/ella es", "english": "he/she is", "pronunciation": "ehl/EH-yah ehs", "ttsText": "él es. ella es.", "ttsLocale": "es-ES" },
+        { "spanish": "yo estoy", "english": "I am (state)", "pronunciation": "yoh ehs-TOY", "ttsText": "yo estoy", "ttsLocale": "es-ES" },
+        { "spanish": "tú estás", "english": "you are (state)", "pronunciation": "too ehs-TAHS", "ttsText": "tú estás", "ttsLocale": "es-ES" },
+        { "spanish": "yo tengo", "english": "I have", "pronunciation": "yoh TEHN-goh", "ttsText": "yo tengo", "ttsLocale": "es-ES" },
+        { "spanish": "tú tienes", "english": "you have", "pronunciation": "too TYEH-nehs", "ttsText": "tú tienes", "ttsLocale": "es-ES" },
+        { "spanish": "bien", "english": "well / good", "pronunciation": "byehn", "ttsText": "bien", "ttsLocale": "es-ES" },
+        { "spanish": "mal", "english": "bad / poorly", "pronunciation": "mahl", "ttsText": "mal", "ttsLocale": "es-ES" },
+        { "spanish": "cansado/a", "english": "tired", "pronunciation": "kahn-SAH-doh/dah", "ttsText": "cansado. cansada.", "ttsLocale": "es-ES" },
+        { "spanish": "contento/a", "english": "happy", "pronunciation": "kohn-TEHN-toh/tah", "ttsText": "contento. contenta.", "ttsLocale": "es-ES" }
+      ],
+      "grammar": [
+        {
+          "topic": "Ser vs. Estar",
+          "explanation": "'Ser' is used for permanent characteristics (identity, origin, profession). 'Estar' is used for temporary states (mood, location, condition).",
+          "examples": [
+            { "text": "Soy estudiante. (I am a student - identity)", "ttsText": "Soy estudiante.", "ttsLocale": "es-ES" },
+            { "text": "Estoy cansado. (I am tired - temporary state)", "ttsText": "Estoy cansado.", "ttsLocale": "es-ES" },
+            { "text": "Ella es de Perú. (She is from Peru - origin)", "ttsText": "Ella es de Perú.", "ttsLocale": "es-ES" },
+            { "text": "Estamos en casa. (We are at home - location)", "ttsText": "Estamos en casa.", "ttsLocale": "es-ES" }
+          ]
+        },
+        {
+          "topic": "Tener - Present Tense (Singular)",
+          "explanation": "Conjugation: yo tengo, tú tienes, él/ella/usted tiene.",
+          "examples": [
+            { "text": "Tengo veinte años. (I am 20 years old)", "ttsText": "Tengo veinte años.", "ttsLocale": "es-ES" },
+            { "text": "¿Tienes hermanos? (Do you have siblings?)", "ttsText": "¿Tienes hermanos?", "ttsLocale": "es-ES" },
+            { "text": "Ella tiene un perro. (She has a dog)", "ttsText": "Ella tiene un perro.", "ttsLocale": "es-ES" }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Complete: 'Yo ___ de México.' (I am from Mexico.)",
+          "questionTts": { "text": "Complete: Yo... de México. I am from Mexico.", "locale": "en-US" },
+          "options": ["estoy", "soy", "tengo", "es"],
+          "optionTts": [
+            { "text": "estoy", "locale": "es-ES" },
+            { "text": "soy", "locale": "es-ES" },
+            { "text": "tengo", "locale": "es-ES" },
+            { "text": "es", "locale": "es-ES" }
+          ],
+          "answer": "soy",
+          "answerTts": { "text": "Yo soy de México.", "locale": "es-ES" }
+        },
+        {
+          "type": "multiple_choice",
+          "question": "Complete: 'Ella ___ cansada.' (She is tired.)",
+          "questionTts": { "text": "Complete: Ella... cansada. She is tired.", "locale": "en-US" },
+          "options": ["es", "está", "tiene", "soy"],
+          "optionTts": [
+            { "text": "es", "locale": "es-ES" },
+            { "text": "está", "locale": "es-ES" },
+            { "text": "tiene", "locale": "es-ES" },
+            { "text": "soy", "locale": "es-ES" }
+          ],
+          "answer": "está",
+          "answerTts": { "text": "Ella está cansada.", "locale": "es-ES" }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Regular -AR Verbs",
+      "description": "Conjugate and use regular -AR verbs in the present tense.",
+      "icon": "verb_ar",
+      "estimatedMinutes": 180,
+      "tts": { "locale": "es-ES", "speechRate": 0.45 },
+      "vocabulary": [
+        { "spanish": "hablar", "english": "to speak / to talk", "pronunciation": "ah-BLAR", "ttsText": "hablar", "ttsLocale": "es-ES" },
+        { "spanish": "estudiar", "english": "to study", "pronunciation": "ehs-too-DYAR", "ttsText": "estudiar", "ttsLocale": "es-ES" },
+        { "spanish": "trabajar", "english": "to work", "pronunciation": "trah-bah-HAR", "ttsText": "trabajar", "ttsLocale": "es-ES" },
+        { "spanish": "escuchar", "english": "to listen", "pronunciation": "ehs-koo-CHAR", "ttsText": "escuchar", "ttsLocale": "es-ES" },
+        { "spanish": "mirar", "english": "to watch / to look at", "pronunciation": "mee-RAR", "ttsText": "mirar", "ttsLocale": "es-ES" },
+        { "spanish": "caminar", "english": "to walk", "pronunciation": "kah-mee-NAR", "ttsText": "caminar", "ttsLocale": "es-ES" },
+        { "spanish": "cocinar", "english": "to cook", "pronunciation": "koh-see-NAR", "ttsText": "cocinar", "ttsLocale": "es-ES" },
+        { "spanish": "comprar", "english": "to buy", "pronunciation": "kohm-PRAR", "ttsText": "comprar", "ttsLocale": "es-ES" },
+        { "spanish": "usar", "english": "to use", "pronunciation": "oo-SAR", "ttsText": "usar", "ttsLocale": "es-ES" },
+        { "spanish": "llamar", "english": "to call", "pronunciation": "yah-MAR", "ttsText": "llamar", "ttsLocale": "es-ES" }
+      ],
+      "grammar": [
+        {
+          "topic": "Regular -AR Verb Conjugation",
+          "explanation": "Drop the '-ar' ending and add: -o (yo), -as (tú), -a (él/ella/usted), -amos (nosotros), -áis (vosotros), -an (ellos/ellas/ustedes).",
+          "examples": [
+            { "text": "hablar → yo hablo, tú hablas, él habla, nosotros hablamos, ellos hablan", "ttsText": "hablar: yo hablo, tú hablas, él habla, nosotros hablamos, ellos hablan.", "ttsLocale": "es-ES" },
+            { "text": "estudiar → yo estudio, tú estudias, ella estudia", "ttsText": "estudiar: yo estudio, tú estudias, ella estudia.", "ttsLocale": "es-ES" },
+            { "text": "trabajar → yo trabajo, tú trabajas, él trabaja", "ttsText": "trabajar: yo trabajo, tú trabajas, él trabaja.", "ttsLocale": "es-ES" }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "fill_blank",
+          "question": "Yo ___ español todos los días. (hablar)",
+          "questionTts": { "text": "Yo... español todos los días. Hablar.", "locale": "es-ES" },
+          "answer": "hablo",
+          "answerTts": { "text": "Yo hablo español todos los días.", "locale": "es-ES" }
+        },
+        {
+          "type": "multiple_choice",
+          "question": "How do you say 'She works' in Spanish?",
+          "questionTts": { "text": "How do you say 'She works' in Spanish?", "locale": "en-US" },
+          "options": ["Ella trabajar", "Ella trabaja", "Ella trabajo", "Ella trabajas"],
+          "optionTts": [
+            { "text": "Ella trabajar", "locale": "es-ES" },
+            { "text": "Ella trabaja", "locale": "es-ES" },
+            { "text": "Ella trabajo", "locale": "es-ES" },
+            { "text": "Ella trabajas", "locale": "es-ES" }
+          ],
+          "answer": "Ella trabaja",
+          "answerTts": { "text": "Ella trabaja.", "locale": "es-ES" }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Regular -ER and -IR Verbs",
+      "description": "Conjugate and use regular -ER and -IR verbs in the present tense.",
+      "icon": "verb_er_ir",
+      "estimatedMinutes": 180,
+      "tts": { "locale": "es-ES", "speechRate": 0.45 },
+      "vocabulary": [
+        { "spanish": "comer", "english": "to eat", "pronunciation": "koh-MEHR", "ttsText": "comer", "ttsLocale": "es-ES" },
+        { "spanish": "beber", "english": "to drink", "pronunciation": "beh-BEHR", "ttsText": "beber", "ttsLocale": "es-ES" },
+        { "spanish": "leer", "english": "to read", "pronunciation": "leh-EHR", "ttsText": "leer", "ttsLocale": "es-ES" },
+        { "spanish": "aprender", "english": "to learn", "pronunciation": "ah-prehn-DEHR", "ttsText": "aprender", "ttsLocale": "es-ES" },
+        { "spanish": "vivir", "english": "to live", "pronunciation": "bee-BEER", "ttsText": "vivir", "ttsLocale": "es-ES" },
+        { "spanish": "escribir", "english": "to write", "pronunciation": "ehs-kree-BEER", "ttsText": "escribir", "ttsLocale": "es-ES" },
+        { "spanish": "abrir", "english": "to open", "pronunciation": "ah-BREER", "ttsText": "abrir", "ttsLocale": "es-ES" },
+        { "spanish": "recibir", "english": "to receive", "pronunciation": "reh-see-BEER", "ttsText": "recibir", "ttsLocale": "es-ES" },
+        { "spanish": "subir", "english": "to go up / to climb", "pronunciation": "soo-BEER", "ttsText": "subir", "ttsLocale": "es-ES" },
+        { "spanish": "describir", "english": "to describe", "pronunciation": "dehs-kree-BEER", "ttsText": "describir", "ttsLocale": "es-ES" }
+      ],
+      "grammar": [
+        {
+          "topic": "-ER Verb Conjugation",
+          "explanation": "Drop '-er' and add: -o, -es, -e, -emos, -éis, -en.",
+          "examples": [
+            { "text": "comer → yo como, tú comes, él come, nosotros comemos, ellos comen", "ttsText": "comer: yo como, tú comes, él come, nosotros comemos, ellos comen.", "ttsLocale": "es-ES" },
+            { "text": "leer → yo leo, tú lees, ella lee", "ttsText": "leer: yo leo, tú lees, ella lee.", "ttsLocale": "es-ES" }
+          ]
+        },
+        {
+          "topic": "-IR Verb Conjugation",
+          "explanation": "Drop '-ir' and add: -o, -es, -e, -imos, -ís, -en. Note the difference in nosotros/vosotros forms from -ER verbs.",
+          "examples": [
+            { "text": "vivir → yo vivo, tú vives, él vive, nosotros vivimos, ellos viven", "ttsText": "vivir: yo vivo, tú vives, él vive, nosotros vivimos, ellos viven.", "ttsLocale": "es-ES" },
+            { "text": "escribir → yo escribo, tú escribes, ella escribe", "ttsText": "escribir: yo escribo, tú escribes, ella escribe.", "ttsLocale": "es-ES" }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "fill_blank",
+          "question": "Yo ___ en Madrid. (vivir)",
+          "questionTts": { "text": "Yo... en Madrid. Vivir.", "locale": "es-ES" },
+          "answer": "vivo",
+          "answerTts": { "text": "Yo vivo en Madrid.", "locale": "es-ES" }
+        },
+        {
+          "type": "multiple_choice",
+          "question": "What is 'they eat' in Spanish?",
+          "questionTts": { "text": "What is 'they eat' in Spanish?", "locale": "en-US" },
+          "options": ["Ellos como", "Ellos comen", "Ellos comes", "Ellos come"],
+          "optionTts": [
+            { "text": "Ellos como", "locale": "es-ES" },
+            { "text": "Ellos comen", "locale": "es-ES" },
+            { "text": "Ellos comes", "locale": "es-ES" },
+            { "text": "Ellos come", "locale": "es-ES" }
+          ],
+          "answer": "Ellos comen",
+          "answerTts": { "text": "Ellos comen.", "locale": "es-ES" }
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Definite & Indefinite Articles and Nouns",
+      "description": "Learn gender and number agreement with articles and common nouns.",
+      "icon": "article",
+      "estimatedMinutes": 180,
+      "tts": { "locale": "es-ES", "speechRate": 0.45 },
+      "vocabulary": [
+        { "spanish": "el", "english": "the (masculine singular)", "pronunciation": "ehl", "ttsText": "el", "ttsLocale": "es-ES" },
+        { "spanish": "la", "english": "the (feminine singular)", "pronunciation": "lah", "ttsText": "la", "ttsLocale": "es-ES" },
+        { "spanish": "los", "english": "the (masculine plural)", "pronunciation": "lohs", "ttsText": "los", "ttsLocale": "es-ES" },
+        { "spanish": "las", "english": "the (feminine plural)", "pronunciation": "lahs", "ttsText": "las", "ttsLocale": "es-ES" },
+        { "spanish": "un", "english": "a/an (masculine)", "pronunciation": "oon", "ttsText": "un", "ttsLocale": "es-ES" },
+        { "spanish": "una", "english": "a/an (feminine)", "pronunciation": "OO-nah", "ttsText": "una", "ttsLocale": "es-ES" },
+        { "spanish": "unos", "english": "some (masculine)", "pronunciation": "OO-nohs", "ttsText": "unos", "ttsLocale": "es-ES" },
+        { "spanish": "unas", "english": "some (feminine)", "pronunciation": "OO-nahs", "ttsText": "unas", "ttsLocale": "es-ES" },
+        { "spanish": "el libro", "english": "the book", "pronunciation": "ehl LEE-broh", "ttsText": "el libro", "ttsLocale": "es-ES" },
+        { "spanish": "la mesa", "english": "the table", "pronunciation": "lah MEH-sah", "ttsText": "la mesa", "ttsLocale": "es-ES" },
+        { "spanish": "la silla", "english": "the chair", "pronunciation": "lah SEE-yah", "ttsText": "la silla", "ttsLocale": "es-ES" },
+        { "spanish": "la casa", "english": "the house", "pronunciation": "lah KAH-sah", "ttsText": "la casa", "ttsLocale": "es-ES" },
+        { "spanish": "el perro", "english": "the dog", "pronunciation": "ehl PEH-rroh", "ttsText": "el perro", "ttsLocale": "es-ES" },
+        { "spanish": "la gata", "english": "the cat (female)", "pronunciation": "lah GAH-tah", "ttsText": "la gata", "ttsLocale": "es-ES" }
+      ],
+      "grammar": [
+        {
+          "topic": "Noun Gender",
+          "explanation": "Spanish nouns are either masculine or feminine. Generally, nouns ending in '-o' are masculine and those ending in '-a' are feminine. There are exceptions.",
+          "examples": [
+            { "text": "el libro (masc.) / la mesa (fem.)", "ttsText": "el libro. la mesa.", "ttsLocale": "es-ES" },
+            { "text": "el problema (masc. despite -a)", "ttsText": "el problema", "ttsLocale": "es-ES" },
+            { "text": "la mano (fem. despite -o)", "ttsText": "la mano", "ttsLocale": "es-ES" }
+          ]
+        },
+        {
+          "topic": "Article-Noun Agreement",
+          "explanation": "Articles must match the gender and number of the noun.",
+          "examples": [
+            { "text": "el libro / los libros", "ttsText": "el libro. los libros.", "ttsLocale": "es-ES" },
+            { "text": "la casa / las casas", "ttsText": "la casa. las casas.", "ttsLocale": "es-ES" },
+            { "text": "un perro / una gata", "ttsText": "un perro. una gata.", "ttsLocale": "es-ES" }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which article goes with 'casa'?",
+          "questionTts": { "text": "Which article goes with casa?", "locale": "en-US" },
+          "options": ["el", "la", "los", "un"],
+          "optionTts": [
+            { "text": "el", "locale": "es-ES" },
+            { "text": "la", "locale": "es-ES" },
+            { "text": "los", "locale": "es-ES" },
+            { "text": "un", "locale": "es-ES" }
+          ],
+          "answer": "la",
+          "answerTts": { "text": "la casa", "locale": "es-ES" }
+        },
+        {
+          "type": "fill_blank",
+          "question": "___ libros son interesantes. (The books are interesting.)",
+          "questionTts": { "text": "... libros son interesantes.", "locale": "es-ES" },
+          "answer": "Los",
+          "answerTts": { "text": "Los libros son interesantes.", "locale": "es-ES" }
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Adjectives and Noun-Adjective Agreement",
+      "description": "Describe people and things using adjectives, matching gender and number.",
+      "icon": "palette",
+      "estimatedMinutes": 180,
+      "tts": { "locale": "es-ES", "speechRate": 0.45 },
+      "vocabulary": [
+        { "spanish": "grande", "english": "big / large", "pronunciation": "GRAHN-deh", "ttsText": "grande", "ttsLocale": "es-ES" },
+        { "spanish": "pequeño/a", "english": "small", "pronunciation": "peh-KEH-nyoh/nyah", "ttsText": "pequeño. pequeña.", "ttsLocale": "es-ES" },
+        { "spanish": "bueno/a", "english": "good", "pronunciation": "BWEH-noh/nah", "ttsText": "bueno. buena.", "ttsLocale": "es-ES" },
+        { "spanish": "malo/a", "english": "bad", "pronunciation": "MAH-loh/lah", "ttsText": "malo. mala.", "ttsLocale": "es-ES" },
+        { "spanish": "nuevo/a", "english": "new", "pronunciation": "NWEH-boh/bah", "ttsText": "nuevo. nueva.", "ttsLocale": "es-ES" },
+        { "spanish": "viejo/a", "english": "old", "pronunciation": "BYEH-hoh/hah", "ttsText": "viejo. vieja.", "ttsLocale": "es-ES" },
+        { "spanish": "alto/a", "english": "tall", "pronunciation": "AHL-toh/tah", "ttsText": "alto. alta.", "ttsLocale": "es-ES" },
+        { "spanish": "bajo/a", "english": "short (height)", "pronunciation": "BAH-hoh/hah", "ttsText": "bajo. baja.", "ttsLocale": "es-ES" },
+        { "spanish": "bonito/a", "english": "pretty / nice", "pronunciation": "boh-NEE-toh/tah", "ttsText": "bonito. bonita.", "ttsLocale": "es-ES" },
+        { "spanish": "inteligente", "english": "intelligent", "pronunciation": "een-teh-lee-HEHN-teh", "ttsText": "inteligente", "ttsLocale": "es-ES" },
+        { "spanish": "rojo/a", "english": "red", "pronunciation": "ROH-hoh/hah", "ttsText": "rojo. roja.", "ttsLocale": "es-ES" },
+        { "spanish": "azul", "english": "blue", "pronunciation": "ah-SOOL", "ttsText": "azul", "ttsLocale": "es-ES" },
+        { "spanish": "verde", "english": "green", "pronunciation": "BEHR-deh", "ttsText": "verde", "ttsLocale": "es-ES" },
+        { "spanish": "feliz", "english": "happy", "pronunciation": "feh-LEES", "ttsText": "feliz", "ttsLocale": "es-ES" }
+      ],
+      "grammar": [
+        {
+          "topic": "Adjective Agreement",
+          "explanation": "Adjectives must agree in gender and number with the noun they modify. Adjectives ending in '-o' change to '-a' for feminine, add '-s' for plural. Adjectives ending in '-e' or a consonant are invariable in gender (only add '-s' for plural).",
+          "examples": [
+            { "text": "el libro nuevo / la casa nueva", "ttsText": "el libro nuevo. la casa nueva.", "ttsLocale": "es-ES" },
+            { "text": "los libros nuevos / las casas nuevas", "ttsText": "los libros nuevos. las casas nuevas.", "ttsLocale": "es-ES" },
+            { "text": "el hombre inteligente / la mujer inteligente", "ttsText": "el hombre inteligente. la mujer inteligente.", "ttsLocale": "es-ES" },
+            { "text": "los hombres inteligentes", "ttsText": "los hombres inteligentes", "ttsLocale": "es-ES" }
+          ]
+        },
+        {
+          "topic": "Word Order",
+          "explanation": "Descriptive adjectives typically follow the noun in Spanish.",
+          "examples": [
+            { "text": "un coche rojo (a red car)", "ttsText": "un coche rojo", "ttsLocale": "es-ES" },
+            { "text": "una casa grande (a big house)", "ttsText": "una casa grande", "ttsLocale": "es-ES" }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Complete: 'La casa ___ grande.' (The house is big.)",
+          "questionTts": { "text": "Complete: La casa... grande. The house is big.", "locale": "en-US" },
+          "options": ["es", "está", "son", "están"],
+          "optionTts": [
+            { "text": "es", "locale": "es-ES" },
+            { "text": "está", "locale": "es-ES" },
+            { "text": "son", "locale": "es-ES" },
+            { "text": "están", "locale": "es-ES" }
+          ],
+          "answer": "es",
+          "answerTts": { "text": "La casa es grande.", "locale": "es-ES" }
+        },
+        {
+          "type": "fill_blank",
+          "question": "Una mujer ___ (inteligente)",
+          "questionTts": { "text": "Una mujer... inteligente.", "locale": "es-ES" },
+          "answer": "inteligente",
+          "answerTts": { "text": "Una mujer inteligente.", "locale": "es-ES" }
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Telling Time & Daily Routines",
+      "description": "Learn to tell time and describe daily routines using reflexive verbs.",
+      "icon": "clock",
+      "estimatedMinutes": 180,
+      "tts": { "locale": "es-ES", "speechRate": 0.45 },
+      "vocabulary": [
+        { "spanish": "¿Qué hora es?", "english": "What time is it?", "pronunciation": "keh OH-rah ehs", "ttsText": "¿Qué hora es?", "ttsLocale": "es-ES" },
+        { "spanish": "Es la una", "english": "It is one o'clock", "pronunciation": "ehs lah OO-nah", "ttsText": "Es la una", "ttsLocale": "es-ES" },
+        { "spanish": "Son las dos", "english": "It is two o'clock", "pronunciation": "sohn lahs dohs", "ttsText": "Son las dos", "ttsLocale": "es-ES" },
+        { "spanish": "Son las tres y media", "english": "It is 3:30", "pronunciation": "sohn lahs trehs ee MEH-dyah", "ttsText": "Son las tres y media", "ttsLocale": "es-ES" },
+        { "spanish": "Son las cuatro y cuarto", "english": "It is 4:15", "pronunciation": "sohn lahs KWAH-troh ee KWAHR-toh", "ttsText": "Son las cuatro y cuarto", "ttsLocale": "es-ES" },
+        { "spanish": "Son las cinco menos cuarto", "english": "It is 4:45", "pronunciation": "sohn lahs SEEN-koh MEH-nohs KWAHR-toh", "ttsText": "Son las cinco menos cuarto", "ttsLocale": "es-ES" },
+        { "spanish": "la mañana", "english": "morning", "pronunciation": "lah mah-NYAH-nah", "ttsText": "la mañana", "ttsLocale": "es-ES" },
+        { "spanish": "la tarde", "english": "afternoon / evening", "pronunciation": "lah TAR-deh", "ttsText": "la tarde", "ttsLocale": "es-ES" },
+        { "spanish": "la noche", "english": "night", "pronunciation": "lah NOH-cheh", "ttsText": "la noche", "ttsLocale": "es-ES" },
+        { "spanish": "levantarse", "english": "to get up", "pronunciation": "leh-bahn-TAR-seh", "ttsText": "levantarse", "ttsLocale": "es-ES" },
+        { "spanish": "ducharse", "english": "to shower", "pronunciation": "doo-CHAR-seh", "ttsText": "ducharse", "ttsLocale": "es-ES" },
+        { "spanish": "desayunar", "english": "to have breakfast", "pronunciation": "deh-sah-yoo-NAR", "ttsText": "desayunar", "ttsLocale": "es-ES" },
+        { "spanish": "almorzar", "english": "to have lunch", "pronunciation": "ahl-mohr-SAR", "ttsText": "almorzar", "ttsLocale": "es-ES" },
+        { "spanish": "cenar", "english": "to have dinner", "pronunciation": "seh-NAR", "ttsText": "cenar", "ttsLocale": "es-ES" },
+        { "spanish": "acostarse", "english": "to go to bed", "pronunciation": "ah-kohs-TAR-seh", "ttsText": "acostarse", "ttsLocale": "es-ES" }
+      ],
+      "grammar": [
+        {
+          "topic": "Telling Time",
+          "explanation": "Use 'Es la una' for 1:00 and 'Son las [number]' for all other hours. For minutes past the hour, add 'y' + minutes. For minutes before, use 'menos' + minutes.",
+          "examples": [
+            { "text": "Es la una y diez. (1:10)", "ttsText": "Es la una y diez.", "ttsLocale": "es-ES" },
+            { "text": "Son las dos y media. (2:30)", "ttsText": "Son las dos y media.", "ttsLocale": "es-ES" },
+            { "text": "Son las cuatro menos cuarto. (3:45)", "ttsText": "Son las cuatro menos cuarto.", "ttsLocale": "es-ES" }
+          ]
+        },
+        {
+          "topic": "Reflexive Verbs",
+          "explanation": "Reflexive verbs describe actions done to oneself. The reflexive pronoun goes before the conjugated verb: me, te, se, nos, os, se.",
+          "examples": [
+            { "text": "Me levanto a las siete. (I get up at 7:00.)", "ttsText": "Me levanto a las siete.", "ttsLocale": "es-ES" },
+            { "text": "¿A qué hora te duchas? (What time do you shower?)", "ttsText": "¿A qué hora te duchas?", "ttsLocale": "es-ES" },
+            { "text": "Ella se acuesta a las diez. (She goes to bed at 10:00.)", "ttsText": "Ella se acuesta a las diez.", "ttsLocale": "es-ES" }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "How do you say 'It is 3:30'?",
+          "questionTts": { "text": "How do you say 'It is three thirty'?", "locale": "en-US" },
+          "options": ["Son las tres y cuarto", "Son las tres y media", "Es la tres", "Son las tres menos media"],
+          "optionTts": [
+            { "text": "Son las tres y cuarto", "locale": "es-ES" },
+            { "text": "Son las tres y media", "locale": "es-ES" },
+            { "text": "Es la tres", "locale": "es-ES" },
+            { "text": "Son las tres menos media", "locale": "es-ES" }
+          ],
+          "answer": "Son las tres y media",
+          "answerTts": { "text": "Son las tres y media.", "locale": "es-ES" }
+        },
+        {
+          "type": "fill_blank",
+          "question": "Yo ___ levanto a las siete. (reflexive pronoun)",
+          "questionTts": { "text": "Yo... levanto a las siete. Reflexive pronoun.", "locale": "es-ES" },
+          "answer": "me",
+          "answerTts": { "text": "Yo me levanto a las siete.", "locale": "es-ES" }
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Review & Everyday Conversations",
+      "description": "Consolidate everything learned: greetings, introductions, numbers, verbs, and basic conversation practice.",
+      "icon": "review",
+      "estimatedMinutes": 180,
+      "tts": { "locale": "es-ES", "speechRate": 0.45 },
+      "vocabulary": [
+        { "spanish": "¿Cómo te llamas?", "english": "What's your name?", "pronunciation": "KOH-moh teh YAH-mahs", "ttsText": "¿Cómo te llamas?", "ttsLocale": "es-ES" },
+        { "spanish": "Me llamo...", "english": "My name is...", "pronunciation": "meh YAH-moh", "ttsText": "Me llamo", "ttsLocale": "es-ES" },
+        { "spanish": "¿De dónde eres?", "english": "Where are you from?", "pronunciation": "deh DOHN-deh EH-rehs", "ttsText": "¿De dónde eres?", "ttsLocale": "es-ES" },
+        { "spanish": "¿Cuántos años tienes?", "english": "How old are you?", "pronunciation": "KWAHN-tohs AH-nyohs TYEH-nehs", "ttsText": "¿Cuántos años tienes?", "ttsLocale": "es-ES" },
+        { "spanish": "¿Qué te gusta hacer?", "english": "What do you like to do?", "pronunciation": "keh teh GOOS-tah ah-SEHR", "ttsText": "¿Qué te gusta hacer?", "ttsLocale": "es-ES" },
+        { "spanish": "Me gusta...", "english": "I like...", "pronunciation": "meh GOOS-tah", "ttsText": "Me gusta", "ttsLocale": "es-ES" },
+        { "spanish": "No me gusta...", "english": "I don't like...", "pronunciation": "noh meh GOOS-tah", "ttsText": "No me gusta", "ttsLocale": "es-ES" },
+        { "spanish": "¿Hablas inglés?", "english": "Do you speak English?", "pronunciation": "AH-blahs een-GLEHS", "ttsText": "¿Hablas inglés?", "ttsLocale": "es-ES" },
+        { "spanish": "Hablo un poco de español", "english": "I speak a little Spanish", "pronunciation": "AH-bloh oon POH-koh deh ehs-pah-NYOHL", "ttsText": "Hablo un poco de español", "ttsLocale": "es-ES" },
+        { "spanish": "¿Puedes repetir, por favor?", "english": "Can you repeat, please?", "pronunciation": "PWEH-dehs reh-peh-TEER pohr fah-BOHR", "ttsText": "¿Puedes repetir, por favor?", "ttsLocale": "es-ES" },
+        { "spanish": "No entiendo", "english": "I don't understand", "pronunciation": "noh ehn-TYEHN-doh", "ttsText": "No entiendo", "ttsLocale": "es-ES" },
+        { "spanish": "Más despacio, por favor", "english": "Slower, please", "pronunciation": "mahs dehs-PAH-syoh pohr fah-BOHR", "ttsText": "Más despacio, por favor", "ttsLocale": "es-ES" }
+      ],
+      "grammar": [
+        {
+          "topic": "Gustar (to like)",
+          "explanation": "'Gustar' works differently from English. The subject is the thing liked, and the person is an indirect object: me gusta (I like), te gusta (you like), le gusta (he/she likes).",
+          "examples": [
+            { "text": "Me gusta el café. (I like coffee.)", "ttsText": "Me gusta el café.", "ttsLocale": "es-ES" },
+            { "text": "¿Te gusta leer? (Do you like to read?)", "ttsText": "¿Te gusta leer?", "ttsLocale": "es-ES" },
+            { "text": "Le gustan los libros. (He/she likes books.)", "ttsText": "Le gustan los libros.", "ttsLocale": "es-ES" }
+          ]
+        },
+        {
+          "topic": "Poder (can/to be able to)",
+          "explanation": "Stem-changing verb: o→ue. Conjugation: yo puedo, tú puedes, él/ella puede.",
+          "examples": [
+            { "text": "¿Puedo hablar contigo? (Can I talk with you?)", "ttsText": "¿Puedo hablar contigo?", "ttsLocale": "es-ES" },
+            { "text": "¿Puedes ayudarme? (Can you help me?)", "ttsText": "¿Puedes ayudarme?", "ttsLocale": "es-ES" }
+          ]
+        }
+      ],
+      "conversationPractice": [
+        {
+          "scenario": "Meeting someone new",
+          "dialogue": [
+            { "speaker": "A", "text": "¡Hola! ¿Cómo te llamas?", "ttsText": "¡Hola! ¿Cómo te llamas?", "ttsLocale": "es-ES", "ttsVoice": "female" },
+            { "speaker": "B", "text": "Me llamo María. ¿Y tú?", "ttsText": "Me llamo María. ¿Y tú?", "ttsLocale": "es-ES", "ttsVoice": "male" },
+            { "speaker": "A", "text": "Me llamo Juan. Mucho gusto.", "ttsText": "Me llamo Juan. Mucho gusto.", "ttsLocale": "es-ES", "ttsVoice": "female" },
+            { "speaker": "B", "text": "El gusto es mío. ¿De dónde eres?", "ttsText": "El gusto es mío. ¿De dónde eres?", "ttsLocale": "es-ES", "ttsVoice": "male" },
+            { "speaker": "A", "text": "Soy de México. ¿Y tú?", "ttsText": "Soy de México. ¿Y tú?", "ttsLocale": "es-ES", "ttsVoice": "female" },
+            { "speaker": "B", "text": "Soy de España.", "ttsText": "Soy de España.", "ttsLocale": "es-ES", "ttsVoice": "male" }
+          ]
+        },
+        {
+          "scenario": "Asking for help in class",
+          "dialogue": [
+            { "speaker": "A", "text": "No entiendo. ¿Puedes repetir, por favor?", "ttsText": "No entiendo. ¿Puedes repetir, por favor?", "ttsLocale": "es-ES", "ttsVoice": "female" },
+            { "speaker": "B", "text": "Claro. ¿Qué parte no entiendes?", "ttsText": "Claro. ¿Qué parte no entiendes?", "ttsLocale": "es-ES", "ttsVoice": "male" },
+            { "speaker": "A", "text": "Más despacio, por favor.", "ttsText": "Más despacio, por favor.", "ttsLocale": "es-ES", "ttsVoice": "female" },
+            { "speaker": "B", "text": "Sí, claro.", "ttsText": "Sí, claro.", "ttsLocale": "es-ES", "ttsVoice": "male" }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "How do you say 'I don't understand'?",
+          "questionTts": { "text": "How do you say 'I don't understand'?", "locale": "en-US" },
+          "options": ["No hablo", "No entiendo", "No sé", "No puedo"],
+          "optionTts": [
+            { "text": "No hablo", "locale": "es-ES" },
+            { "text": "No entiendo", "locale": "es-ES" },
+            { "text": "No sé", "locale": "es-ES" },
+            { "text": "No puedo", "locale": "es-ES" }
+          ],
+          "answer": "No entiendo",
+          "answerTts": { "text": "No entiendo.", "locale": "es-ES" }
+        },
+        {
+          "type": "multiple_choice",
+          "question": "Complete: 'Me ___ los libros.' (I like books.)",
+          "questionTts": { "text": "Complete: Me... los libros. I like books.", "locale": "en-US" },
+          "options": ["gusta", "gustan", "gusto", "gustas"],
+          "optionTts": [
+            { "text": "gusta", "locale": "es-ES" },
+            { "text": "gustan", "locale": "es-ES" },
+            { "text": "gusto", "locale": "es-ES" },
+            { "text": "gustas", "locale": "es-ES" }
+          ],
+          "answer": "gustan",
+          "answerTts": { "text": "Me gustan los libros.", "locale": "es-ES" }
+        },
+        {
+          "type": "fill_blank",
+          "question": "¿___ años tienes? (How old are you?)",
+          "questionTts": { "text": "¿... años tienes?", "locale": "es-ES" },
+          "answer": "Cuántos",
+          "answerTts": { "text": "¿Cuántos años tienes?", "locale": "es-ES" }
+        }
+      ]
+    }
+  ]
+}

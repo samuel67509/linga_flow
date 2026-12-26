@@ -1,0 +1,943 @@
+{
+  "course": {
+    "id": "spanish-a2-elementary",
+    "title": "Spanish A2 - Elementary",
+    "description": "Build on your beginner Spanish: daily routines, shopping, directions, and talking about past experiences.",
+    "level": "A2",
+    "language": "Spanish",
+    "nativeLanguage": "English",
+    "prerequisite": "spanish-a1-beginner",
+    "totalUnits": 12,
+    "estimatedHours": 42,
+    "version": "1.1.0",
+    "tts": {
+      "locale": "es-ES",
+      "fallbackLocale": "es-MX",
+      "speechRate": 0.45,
+      "pitch": 1.0,
+      "volume": 1.0,
+      "autoPlayVocabulary": true,
+      "autoPlayExercises": false,
+      "highlightOnSpeak": true,
+      "slowSpeedFactor": 0.65
+    }
+  },
+  "units": [
+    {
+      "id": 1,
+      "title": "Daily Routines in Detail",
+      "description": "Describe a full day using reflexive verbs, time expressions, and frequency adverbs.",
+      "icon": "schedule",
+      "estimatedMinutes": 210,
+      "tts": { "locale": "es-ES", "speechRate": 0.45 },
+      "vocabulary": [
+        { "spanish": "despertarse", "english": "to wake up", "pronunciation": "dehs-pehr-TAR-seh", "ttsText": "despertarse", "ttsLocale": "es-ES" },
+        { "spanish": "vestirse", "english": "to get dressed", "pronunciation": "behs-TEER-seh", "ttsText": "vestirse", "ttsLocale": "es-ES" },
+        { "spanish": "peinarse", "english": "to comb one's hair", "pronunciation": "pey-NAR-seh", "ttsText": "peinarse", "ttsLocale": "es-ES" },
+        { "spanish": "afeitarse", "english": "to shave", "pronunciation": "ah-fey-TAR-seh", "ttsText": "afeitarse", "ttsLocale": "es-ES" },
+        { "spanish": "cepillarse los dientes", "english": "to brush one's teeth", "pronunciation": "seh-pee-YAR-seh lohs DYEHN-tehs", "ttsText": "cepillarse los dientes", "ttsLocale": "es-ES" },
+        { "spanish": "irse", "english": "to leave / to go away", "pronunciation": "EER-seh", "ttsText": "irse", "ttsLocale": "es-ES" },
+        { "spanish": "volver a casa", "english": "to return home", "pronunciation": "bohl-BEHR ah KAH-sah", "ttsText": "volver a casa", "ttsLocale": "es-ES" },
+        { "spanish": "dormirse", "english": "to fall asleep", "pronunciation": "dohr-MEER-seh", "ttsText": "dormirse", "ttsLocale": "es-ES" },
+        { "spanish": "siempre", "english": "always", "pronunciation": "SYEHM-preh", "ttsText": "siempre", "ttsLocale": "es-ES" },
+        { "spanish": "nunca", "english": "never", "pronunciation": "NOON-kah", "ttsText": "nunca", "ttsLocale": "es-ES" },
+        { "spanish": "a veces", "english": "sometimes", "pronunciation": "ah BEH-sehs", "ttsText": "a veces", "ttsLocale": "es-ES" },
+        { "spanish": "casi siempre", "english": "almost always", "pronunciation": "KAH-see SYEHM-preh", "ttsText": "casi siempre", "ttsLocale": "es-ES" },
+        { "spanish": "de vez en cuando", "english": "from time to time", "pronunciation": "deh behs ehn KWAHN-doh", "ttsText": "de vez en cuando", "ttsLocale": "es-ES" },
+        { "spanish": "antes de", "english": "before", "pronunciation": "AHN-tehs deh", "ttsText": "antes de", "ttsLocale": "es-ES" },
+        { "spanish": "después de", "english": "after", "pronunciation": "dehs-PWEHS deh", "ttsText": "después de", "ttsLocale": "es-ES" },
+        { "spanish": "luego", "english": "then / later", "pronunciation": "LWEH-goh", "ttsText": "luego", "ttsLocale": "es-ES" },
+        { "spanish": "por la mañana", "english": "in the morning", "pronunciation": "pohr lah mah-NYAH-nah", "ttsText": "por la mañana", "ttsLocale": "es-ES" },
+        { "spanish": "por la noche", "english": "at night", "pronunciation": "pohr lah NOH-cheh", "ttsText": "por la noche", "ttsLocale": "es-ES" }
+      ],
+      "grammar": [
+        {
+          "topic": "Reflexive Verbs with Stem Changes",
+          "explanation": "Many reflexive verbs are also stem-changing (e→ie, o→ue, e→i). The stem change applies to all forms except nosotros/vosotros. Reflexive pronouns: me, te, se, nos, os, se.",
+          "examples": [
+            { "text": "despertarse → me despierto, te despiertas, se despierta, nos despertamos", "ttsText": "despertarse: me despierto, te despiertas, se despierta, nos despertamos.", "ttsLocale": "es-ES" },
+            { "text": "dormirse → me duermo, te duermes, se duerme, nos dormimos", "ttsText": "dormirse: me duermo, te duermes, se duerme, nos dormimos.", "ttsLocale": "es-ES" },
+            { "text": "vestirse → me visto, te vistes, se viste, nos vestimos", "ttsText": "vestirse: me visto, te vistes, se viste, nos vestimos.", "ttsLocale": "es-ES" }
+          ]
+        },
+        {
+          "topic": "Frequency Adverbs",
+          "explanation": "Adverbs of frequency usually go before the conjugated verb or after it. 'Nunca' requires a negative construction: 'Nunca me levanto tarde' or 'No me levanto nunca tarde'.",
+          "examples": [
+            { "text": "Siempre me despierto a las siete.", "ttsText": "Siempre me despierto a las siete.", "ttsLocale": "es-ES" },
+            { "text": "A veces desayuno en casa.", "ttsText": "A veces desayuno en casa.", "ttsLocale": "es-ES" },
+            { "text": "Nunca bebo café por la noche.", "ttsText": "Nunca bebo café por la noche.", "ttsLocale": "es-ES" },
+            { "text": "Casi siempre voy al trabajo en metro.", "ttsText": "Casi siempre voy al trabajo en metro.", "ttsLocale": "es-ES" }
+          ]
+        },
+        {
+          "topic": "Time Expressions with 'antes de' / 'después de'",
+          "explanation": "'Antes de' and 'después de' are followed by an infinitive or a noun.",
+          "examples": [
+            { "text": "Antes de desayunar, me ducho.", "ttsText": "Antes de desayunar, me ducho.", "ttsLocale": "es-ES" },
+            { "text": "Después de la cena, veo la televisión.", "ttsText": "Después de la cena, veo la televisión.", "ttsLocale": "es-ES" }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "fill_blank",
+          "question": "Yo ___ despierto a las seis y media. (despertarse)",
+          "questionTts": { "text": "Yo... despierto a las seis y media. Despertarse.", "locale": "es-ES" },
+          "answer": "me",
+          "answerTts": { "text": "Yo me despierto a las seis y media.", "locale": "es-ES" }
+        },
+        {
+          "type": "multiple_choice",
+          "question": "Complete: 'Ella ___ duerme a las once.' (dormirse)",
+          "questionTts": { "text": "Complete: Ella... duerme a las once. Dormirse.", "locale": "en-US" },
+          "options": ["me", "te", "se", "nos"],
+          "optionTts": [
+            { "text": "me", "locale": "es-ES" },
+            { "text": "te", "locale": "es-ES" },
+            { "text": "se", "locale": "es-ES" },
+            { "text": "nos", "locale": "es-ES" }
+          ],
+          "answer": "se",
+          "answerTts": { "text": "Ella se duerme a las once.", "locale": "es-ES" }
+        },
+        {
+          "type": "multiple_choice",
+          "question": "Which sentence is correct?",
+          "questionTts": { "text": "Which sentence is correct?", "locale": "en-US" },
+          "options": ["Nunca me levanto tarde.", "Nunca no me levanto tarde.", "Me nunca levanto tarde.", "No me levanto nunca tarde."],
+          "optionTts": [
+            { "text": "Nunca me levanto tarde.", "locale": "es-ES" },
+            { "text": "Nunca no me levanto tarde.", "locale": "es-ES" },
+            { "text": "Me nunca levanto tarde.", "locale": "es-ES" },
+            { "text": "No me levanto nunca tarde.", "locale": "es-ES" }
+          ],
+          "answer": "Nunca me levanto tarde.",
+          "answerTts": { "text": "Nunca me levanto tarde.", "locale": "es-ES" }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Shopping for Clothes",
+      "description": "Shop for clothes, ask about sizes, colors, and prices, and handle payments.",
+      "icon": "shopping_bag",
+      "estimatedMinutes": 210,
+      "tts": { "locale": "es-ES", "speechRate": 0.45 },
+      "vocabulary": [
+        { "spanish": "la tienda", "english": "the shop / store", "pronunciation": "lah TYEHN-dah", "ttsText": "la tienda", "ttsLocale": "es-ES" },
+        { "spanish": "el centro comercial", "english": "the shopping mall", "pronunciation": "ehl SEHN-troh koh-mehr-SYAHL", "ttsText": "el centro comercial", "ttsLocale": "es-ES" },
+        { "spanish": "la ropa", "english": "clothes", "pronunciation": "lah ROH-pah", "ttsText": "la ropa", "ttsLocale": "es-ES" },
+        { "spanish": "la camisa", "english": "the shirt", "pronunciation": "lah kah-MEE-sah", "ttsText": "la camisa", "ttsLocale": "es-ES" },
+        { "spanish": "el pantalón", "english": "the trousers", "pronunciation": "ehl pahn-tah-LOHN", "ttsText": "el pantalón", "ttsLocale": "es-ES" },
+        { "spanish": "la falda", "english": "the skirt", "pronunciation": "lah FAHL-dah", "ttsText": "la falda", "ttsLocale": "es-ES" },
+        { "spanish": "el vestido", "english": "the dress", "pronunciation": "ehl behs-TEE-doh", "ttsText": "el vestido", "ttsLocale": "es-ES" },
+        { "spanish": "los zapatos", "english": "the shoes", "pronunciation": "lohs sah-PAH-tohs", "ttsText": "los zapatos", "ttsLocale": "es-ES" },
+        { "spanish": "la chaqueta", "english": "the jacket", "pronunciation": "lah chah-KEH-tah", "ttsText": "la chaqueta", "ttsLocale": "es-ES" },
+        { "spanish": "¿Cuánto cuesta?", "english": "How much does it cost?", "pronunciation": "KWAHN-toh KWEHS-tah", "ttsText": "¿Cuánto cuesta?", "ttsLocale": "es-ES" },
+        { "spanish": "¿Cuánto cuestan?", "english": "How much do they cost?", "pronunciation": "KWAHN-toh KWEHS-tahn", "ttsText": "¿Cuánto cuestan?", "ttsLocale": "es-ES" },
+        { "spanish": "caro/a", "english": "expensive", "pronunciation": "KAH-roh/rah", "ttsText": "caro. cara.", "ttsLocale": "es-ES" },
+        { "spanish": "barato/a", "english": "cheap", "pronunciation": "bah-RAH-toh/tah", "ttsText": "barato. barata.", "ttsLocale": "es-ES" },
+        { "spanish": "la talla", "english": "the size (clothing)", "pronunciation": "lah TAH-yah", "ttsText": "la talla", "ttsLocale": "es-ES" },
+        { "spanish": "el número", "english": "the size (shoes)", "pronunciation": "ehl NOO-meh-roh", "ttsText": "el número", "ttsLocale": "es-ES" },
+        { "spanish": "probárselo", "english": "to try it on", "pronunciation": "proh-BAR-seh-loh", "ttsText": "probárselo", "ttsLocale": "es-ES" },
+        { "spanish": "la caja", "english": "the checkout / till", "pronunciation": "lah KAH-hah", "ttsText": "la caja", "ttsLocale": "es-ES" },
+        { "spanish": "pagar con tarjeta", "english": "to pay by card", "pronunciation": "pah-GAR kohn tar-HEH-tah", "ttsText": "pagar con tarjeta", "ttsLocale": "es-ES" },
+        { "spanish": "pagar en efectivo", "english": "to pay in cash", "pronunciation": "pah-GAR ehn eh-fehk-TEE-boh", "ttsText": "pagar en efectivo", "ttsLocale": "es-ES" }
+      ],
+      "grammar": [
+        {
+          "topic": "Demonstratives (this/that/these/those)",
+          "explanation": "Use 'este/esta/estos/estas' (this/these, near) and 'ese/esa/esos/esas' (that/those, further). They agree in gender and number with the noun.",
+          "examples": [
+            { "text": "¿Cuánto cuesta esta camisa?", "ttsText": "¿Cuánto cuesta esta camisa?", "ttsLocale": "es-ES" },
+            { "text": "Estos zapatos son demasiado caros.", "ttsText": "Estos zapatos son demasiado caros.", "ttsLocale": "es-ES" },
+            { "text": "Me gusta esa falda.", "ttsText": "Me gusta esa falda.", "ttsLocale": "es-ES" }
+          ]
+        },
+        {
+          "topic": "Direct Object Pronouns",
+          "explanation": "Replace the direct object with lo/la/los/las. They usually go before the conjugated verb or attach to an infinitive.",
+          "examples": [
+            { "text": "¿Quieres probártelo? (Do you want to try it on?)", "ttsText": "¿Quieres probártelo?", "ttsLocale": "es-ES" },
+            { "text": "Lo compro. (I'll buy it.)", "ttsText": "Lo compro.", "ttsLocale": "es-ES" },
+            { "text": "Las llevo. (I'll take them.)", "ttsText": "Las llevo.", "ttsLocale": "es-ES" }
+          ]
+        },
+        {
+          "topic": "Saber vs. Conocer",
+          "explanation": "'Saber' = to know facts/how to do something. 'Conocer' = to know/be acquainted with people, places, or things.",
+          "examples": [
+            { "text": "¿Sabes cuánto cuesta? (Do you know how much it costs?)", "ttsText": "¿Sabes cuánto cuesta?", "ttsLocale": "es-ES" },
+            { "text": "¿Conoces esa tienda? (Do you know that shop?)", "ttsText": "¿Conoces esa tienda?", "ttsLocale": "es-ES" }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "How do you ask the price of a singular item?",
+          "questionTts": { "text": "How do you ask the price of a singular item?", "locale": "en-US" },
+          "options": ["¿Cuánto cuestan?", "¿Cuánto cuesta?", "¿Cuánto es?", "¿Qué cuesta?"],
+          "optionTts": [
+            { "text": "¿Cuánto cuestan?", "locale": "es-ES" },
+            { "text": "¿Cuánto cuesta?", "locale": "es-ES" },
+            { "text": "¿Cuánto es?", "locale": "es-ES" },
+            { "text": "¿Qué cuesta?", "locale": "es-ES" }
+          ],
+          "answer": "¿Cuánto cuesta?",
+          "answerTts": { "text": "¿Cuánto cuesta?", "locale": "es-ES" }
+        },
+        {
+          "type": "fill_blank",
+          "question": "¿Puedo probármelo? — Sí, claro. ___ está al fondo. (the fitting room)",
+          "questionTts": { "text": "¿Puedo probármelo? Sí, claro. ... está al fondo. The fitting room.", "locale": "es-ES" },
+          "answer": "El probador",
+          "answerTts": { "text": "El probador está al fondo.", "locale": "es-ES" }
+        },
+        {
+          "type": "multiple_choice",
+          "question": "Complete: '___ zapatos son muy caros.' (These shoes)",
+          "questionTts": { "text": "Complete: ... zapatos son muy caros. These shoes.", "locale": "en-US" },
+          "options": ["Este", "Esta", "Estos", "Estas"],
+          "optionTts": [
+            { "text": "Este", "locale": "es-ES" },
+            { "text": "Esta", "locale": "es-ES" },
+            { "text": "Estos", "locale": "es-ES" },
+            { "text": "Estas", "locale": "es-ES" }
+          ],
+          "answer": "Estos",
+          "answerTts": { "text": "Estos zapatos son muy caros.", "locale": "es-ES" }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "At the Market & Grocery Shopping",
+      "description": "Buy food at the market, ask for quantities, and talk about food preferences.",
+      "icon": "local_grocery_store",
+      "estimatedMinutes": 210,
+      "tts": { "locale": "es-ES", "speechRate": 0.45 },
+      "vocabulary": [
+        { "spanish": "el mercado", "english": "the market", "pronunciation": "ehl mehr-KAH-doh", "ttsText": "el mercado", "ttsLocale": "es-ES" },
+        { "spanish": "el supermercado", "english": "the supermarket", "pronunciation": "ehl soo-pehr-mehr-KAH-doh", "ttsText": "el supermercado", "ttsLocale": "es-ES" },
+        { "spanish": "la fruta", "english": "fruit", "pronunciation": "lah FROO-tah", "ttsText": "la fruta", "ttsLocale": "es-ES" },
+        { "spanish": "la verdura", "english": "vegetable", "pronunciation": "lah behr-DOO-rah", "ttsText": "la verdura", "ttsLocale": "es-ES" },
+        { "spanish": "la carne", "english": "meat", "pronunciation": "lah KAR-neh", "ttsText": "la carne", "ttsLocale": "es-ES" },
+        { "spanish": "el pescado", "english": "fish", "pronunciation": "ehl pehs-KAH-doh", "ttsText": "el pescado", "ttsLocale": "es-ES" },
+        { "spanish": "el pan", "english": "bread", "pronunciation": "ehl pahn", "ttsText": "el pan", "ttsLocale": "es-ES" },
+        { "spanish": "la leche", "english": "milk", "pronunciation": "lah LEH-cheh", "ttsText": "la leche", "ttsLocale": "es-ES" },
+        { "spanish": "los huevos", "english": "eggs", "pronunciation": "lohs WEH-bohs", "ttsText": "los huevos", "ttsLocale": "es-ES" },
+        { "spanish": "el queso", "english": "cheese", "pronunciation": "ehl KEH-soh", "ttsText": "el queso", "ttsLocale": "es-ES" },
+        { "spanish": "un kilo de", "english": "a kilo of", "pronunciation": "oon KEE-loh deh", "ttsText": "un kilo de", "ttsLocale": "es-ES" },
+        { "spanish": "una docena de", "english": "a dozen", "pronunciation": "OO-nah doh-SEH-nah deh", "ttsText": "una docena de", "ttsLocale": "es-ES" },
+        { "spanish": "una botella de", "english": "a bottle of", "pronunciation": "OO-nah boh-TEH-yah deh", "ttsText": "una botella de", "ttsLocale": "es-ES" },
+        { "spanish": "¿Algo más?", "english": "Anything else?", "pronunciation": "AHL-goh mahs", "ttsText": "¿Algo más?", "ttsLocale": "es-ES" },
+        { "spanish": "Eso es todo", "english": "That's all", "pronunciation": "EH-soh ehs TOH-doh", "ttsText": "Eso es todo", "ttsLocale": "es-ES" },
+        { "spanish": "¿A cuánto está?", "english": "How much is it per kilo/unit?", "pronunciation": "ah KWAHN-toh ehs-TAH", "ttsText": "¿A cuánto está?", "ttsLocale": "es-ES" }
+      ],
+      "grammar": [
+        {
+          "topic": "Quantities and Partitives",
+          "explanation": "Use 'de' after expressions of quantity: un kilo de, una botella de, mucho/poco de.",
+          "examples": [
+            { "text": "Quiero un kilo de manzanas.", "ttsText": "Quiero un kilo de manzanas.", "ttsLocale": "es-ES" },
+            { "text": "Una botella de agua, por favor.", "ttsText": "Una botella de agua, por favor.", "ttsLocale": "es-ES" },
+            { "text": "No tengo mucho dinero.", "ttsText": "No tengo mucho dinero.", "ttsLocale": "es-ES" }
+          ]
+        },
+        {
+          "topic": "Gustar and Similar Verbs (encantar, odiar)",
+          "explanation": "'Encantar' = to love; 'odiar' = to hate. Like 'gustar', the thing liked is the subject.",
+          "examples": [
+            { "text": "Me encanta el chocolate. (I love chocolate.)", "ttsText": "Me encanta el chocolate.", "ttsLocale": "es-ES" },
+            { "text": "Me gustan las verduras. (I like vegetables.)", "ttsText": "Me gustan las verduras.", "ttsLocale": "es-ES" },
+            { "text": "Odio el pescado. (I hate fish.)", "ttsText": "Odio el pescado.", "ttsLocale": "es-ES" }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "fill_blank",
+          "question": "Quiero un kilo ___ naranjas.",
+          "questionTts": { "text": "Quiero un kilo... naranjas.", "locale": "es-ES" },
+          "answer": "de",
+          "answerTts": { "text": "Quiero un kilo de naranjas.", "locale": "es-ES" }
+        },
+        {
+          "type": "multiple_choice",
+          "question": "Complete: 'Me ___ las fresas.' (I love strawberries.)",
+          "questionTts": { "text": "Complete: Me... las fresas. I love strawberries.", "locale": "en-US" },
+          "options": ["encanta", "encantan", "gusta", "gustan"],
+          "optionTts": [
+            { "text": "encanta", "locale": "es-ES" },
+            { "text": "encantan", "locale": "es-ES" },
+            { "text": "gusta", "locale": "es-ES" },
+            { "text": "gustan", "locale": "es-ES" }
+          ],
+          "answer": "encantan",
+          "answerTts": { "text": "Me encantan las fresas.", "locale": "es-ES" }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Asking for Directions",
+      "description": "Ask for and give directions in a city, and use imperative forms.",
+      "icon": "directions",
+      "estimatedMinutes": 210,
+      "tts": { "locale": "es-ES", "speechRate": 0.45 },
+      "vocabulary": [
+        { "spanish": "¿Dónde está...?", "english": "Where is...?", "pronunciation": "DOHN-deh ehs-TAH", "ttsText": "¿Dónde está?", "ttsLocale": "es-ES" },
+        { "spanish": "¿Cómo llego a...?", "english": "How do I get to...?", "pronunciation": "KOH-moh YEH-goh ah", "ttsText": "¿Cómo llego a?", "ttsLocale": "es-ES" },
+        { "spanish": "la calle", "english": "the street", "pronunciation": "lah KAH-yeh", "ttsText": "la calle", "ttsLocale": "es-ES" },
+        { "spanish": "la plaza", "english": "the square", "pronunciation": "lah PLAH-sah", "ttsText": "la plaza", "ttsLocale": "es-ES" },
+        { "spanish": "la esquina", "english": "the corner", "pronunciation": "lah ehs-KEE-nah", "ttsText": "la esquina", "ttsLocale": "es-ES" },
+        { "spanish": "el semáforo", "english": "the traffic light", "pronunciation": "ehl seh-MAH-foh-roh", "ttsText": "el semáforo", "ttsLocale": "es-ES" },
+        { "spanish": "la estación", "english": "the station", "pronunciation": "lah ehs-tah-SYOHN", "ttsText": "la estación", "ttsLocale": "es-ES" },
+        { "spanish": "el banco", "english": "the bank", "pronunciation": "ehl BAHN-koh", "ttsText": "el banco", "ttsLocale": "es-ES" },
+        { "spanish": "el hospital", "english": "the hospital", "pronunciation": "ehl ohs-pee-TAHL", "ttsText": "el hospital", "ttsLocale": "es-ES" },
+        { "spanish": "la farmacia", "english": "the pharmacy", "pronunciation": "lah far-MAH-syah", "ttsText": "la farmacia", "ttsLocale": "es-ES" },
+        { "spanish": "todo recto", "english": "straight ahead", "pronunciation": "TOH-doh REHK-toh", "ttsText": "todo recto", "ttsLocale": "es-ES" },
+        { "spanish": "a la derecha", "english": "to the right", "pronunciation": "ah lah deh-REH-chah", "ttsText": "a la derecha", "ttsLocale": "es-ES" },
+        { "spanish": "a la izquierda", "english": "to the left", "pronunciation": "ah lah ees-KYEHR-dah", "ttsText": "a la izquierda", "ttsLocale": "es-ES" },
+        { "spanish": "cruzar", "english": "to cross", "pronunciation": "kroo-SAR", "ttsText": "cruzar", "ttsLocale": "es-ES" },
+        { "spanish": "girar", "english": "to turn", "pronunciation": "hee-RAR", "ttsText": "girar", "ttsLocale": "es-ES" },
+        { "spanish": "seguir", "english": "to continue / follow", "pronunciation": "seh-GEER", "ttsText": "seguir", "ttsLocale": "es-ES" },
+        { "spanish": "cerca de", "english": "near", "pronunciation": "SEHR-kah deh", "ttsText": "cerca de", "ttsLocale": "es-ES" },
+        { "spanish": "lejos de", "english": "far from", "pronunciation": "LEH-hohs deh", "ttsText": "lejos de", "ttsLocale": "es-ES" },
+        { "spanish": "estar perdido/a", "english": "to be lost", "pronunciation": "ehs-TAR pehr-DEE-doh/dah", "ttsText": "estar perdido. estar perdida.", "ttsLocale": "es-ES" }
+      ],
+      "grammar": [
+        {
+          "topic": "Affirmative Imperatives (tú)",
+          "explanation": "For regular verbs, use the third-person singular present form. Irregulars: ve (ir), ven (venir), di (decir), haz (hacer), sal (salir), ten (tener).",
+          "examples": [
+            { "text": "Sigue todo recto. (Go straight ahead.)", "ttsText": "Sigue todo recto.", "ttsLocale": "es-ES" },
+            { "text": "Gira a la derecha. (Turn right.)", "ttsText": "Gira a la derecha.", "ttsLocale": "es-ES" },
+            { "text": "Cruza la calle. (Cross the street.)", "ttsText": "Cruza la calle.", "ttsLocale": "es-ES" },
+            { "text": "Ve al semáforo. (Go to the traffic light.)", "ttsText": "Ve al semáforo.", "ttsLocale": "es-ES" }
+          ]
+        },
+        {
+          "topic": "Estar + Prepositions of Place",
+          "explanation": "Use 'estar' to describe location with prepositions: en, al lado de, enfrente de, entre, detrás de, cerca de, lejos de.",
+          "examples": [
+            { "text": "El banco está al lado de la farmacia.", "ttsText": "El banco está al lado de la farmacia.", "ttsLocale": "es-ES" },
+            { "text": "La estación está enfrente del parque.", "ttsText": "La estación está enfrente del parque.", "ttsLocale": "es-ES" },
+            { "text": "El hospital está lejos de aquí.", "ttsText": "El hospital está lejos de aquí.", "ttsLocale": "es-ES" }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "How do you say 'Turn left'?",
+          "questionTts": { "text": "How do you say 'Turn left'?", "locale": "en-US" },
+          "options": ["Gira a la derecha", "Gira a la izquierda", "Sigue todo recto", "Cruza la calle"],
+          "optionTts": [
+            { "text": "Gira a la derecha", "locale": "es-ES" },
+            { "text": "Gira a la izquierda", "locale": "es-ES" },
+            { "text": "Sigue todo recto", "locale": "es-ES" },
+            { "text": "Cruza la calle", "locale": "es-ES" }
+          ],
+          "answer": "Gira a la izquierda",
+          "answerTts": { "text": "Gira a la izquierda.", "locale": "es-ES" }
+        },
+        {
+          "type": "fill_blank",
+          "question": "El banco está ___ de la plaza. (next to)",
+          "questionTts": { "text": "El banco está... de la plaza. Next to.", "locale": "es-ES" },
+          "answer": "al lado",
+          "answerTts": { "text": "El banco está al lado de la plaza.", "locale": "es-ES" }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Public Transport & Getting Around",
+      "description": "Use buses, trains, and taxis; buy tickets and ask about schedules.",
+      "icon": "train",
+      "estimatedMinutes": 210,
+      "tts": { "locale": "es-ES", "speechRate": 0.45 },
+      "vocabulary": [
+        { "spanish": "el autobús", "english": "the bus", "pronunciation": "ehl ow-toh-BOOS", "ttsText": "el autobús", "ttsLocale": "es-ES" },
+        { "spanish": "el tren", "english": "the train", "pronunciation": "ehl trehn", "ttsText": "el tren", "ttsLocale": "es-ES" },
+        { "spanish": "el metro", "english": "the subway", "pronunciation": "ehl MEH-troh", "ttsText": "el metro", "ttsLocale": "es-ES" },
+        { "spanish": "el billete", "english": "the ticket", "pronunciation": "ehl bee-YEH-teh", "ttsText": "el billete", "ttsLocale": "es-ES" },
+        { "spanish": "el horario", "english": "the schedule", "pronunciation": "ehl oh-RAH-ryoh", "ttsText": "el horario", "ttsLocale": "es-ES" },
+        { "spanish": "la parada", "english": "the stop", "pronunciation": "lah pah-RAH-dah", "ttsText": "la parada", "ttsLocale": "es-ES" },
+        { "spanish": "el andén", "english": "the platform", "pronunciation": "ehl ahn-DEHN", "ttsText": "el andén", "ttsLocale": "es-ES" },
+        { "spanish": "la salida", "english": "the exit", "pronunciation": "lah sah-LEE-dah", "ttsText": "la salida", "ttsLocale": "es-ES" },
+        { "spanish": "la llegada", "english": "the arrival", "pronunciation": "lah yeh-GAH-dah", "ttsText": "la llegada", "ttsLocale": "es-ES" },
+        { "spanish": "¿A qué hora sale?", "english": "What time does it leave?", "pronunciation": "ah keh OH-rah SAH-leh", "ttsText": "¿A qué hora sale?", "ttsLocale": "es-ES" },
+        { "spanish": "¿A qué hora llega?", "english": "What time does it arrive?", "pronunciation": "ah keh OH-rah YEH-gah", "ttsText": "¿A qué hora llega?", "ttsLocale": "es-ES" },
+        { "spanish": "ida y vuelta", "english": "round trip", "pronunciation": "EE-dah ee BWEHL-tah", "ttsText": "ida y vuelta", "ttsLocale": "es-ES" },
+        { "spanish": "solo ida", "english": "one way", "pronunciation": "SOH-loh EE-dah", "ttsText": "solo ida", "ttsLocale": "es-ES" },
+        { "spanish": "hacer transbordo", "english": "to transfer (lines)", "pronunciation": "ah-SEHR trahns-BOHR-doh", "ttsText": "hacer transbordo", "ttsLocale": "es-ES" },
+        { "spanish": "la línea", "english": "the line (metro/bus)", "pronunciation": "lah LEE-nyah", "ttsText": "la línea", "ttsLocale": "es-ES" }
+      ],
+      "grammar": [
+        {
+          "topic": "Ir a + Infinitive (Future Plans)",
+          "explanation": "Use 'ir a' + infinitive to talk about future plans. Conjugation: voy, vas, va, vamos, vais, van.",
+          "examples": [
+            { "text": "Voy a tomar el tren a las ocho.", "ttsText": "Voy a tomar el tren a las ocho.", "ttsLocale": "es-ES" },
+            { "text": "¿Vas a comprar un billete de ida y vuelta?", "ttsText": "¿Vas a comprar un billete de ida y vuelta?", "ttsLocale": "es-ES" },
+            { "text": "Vamos a hacer transbordo en la línea dos.", "ttsText": "Vamos a hacer transbordo en la línea dos.", "ttsLocale": "es-ES" }
+          ]
+        },
+        {
+          "topic": "Question Words Review",
+          "explanation": "¿Qué? (what), ¿Dónde? (where), ¿Cuándo? (when), ¿Cómo? (how), ¿Cuánto? (how much), ¿Quién? (who), ¿Por qué? (why).",
+          "examples": [
+            { "text": "¿Dónde está la parada de autobús?", "ttsText": "¿Dónde está la parada de autobús?", "ttsLocale": "es-ES" },
+            { "text": "¿Cuándo sale el próximo tren?", "ttsText": "¿Cuándo sale el próximo tren?", "ttsLocale": "es-ES" },
+            { "text": "¿Por qué está cerrado?", "ttsText": "¿Por qué está cerrado?", "ttsLocale": "es-ES" }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "How do you say 'round trip ticket'?",
+          "questionTts": { "text": "How do you say 'round trip ticket'?", "locale": "en-US" },
+          "options": ["Billete de solo ida", "Billete de ida y vuelta", "Billete de tren", "Billete de parada"],
+          "optionTts": [
+            { "text": "Billete de solo ida", "locale": "es-ES" },
+            { "text": "Billete de ida y vuelta", "locale": "es-ES" },
+            { "text": "Billete de tren", "locale": "es-ES" },
+            { "text": "Billete de parada", "locale": "es-ES" }
+          ],
+          "answer": "Billete de ida y vuelta",
+          "answerTts": { "text": "Billete de ida y vuelta.", "locale": "es-ES" }
+        },
+        {
+          "type": "fill_blank",
+          "question": "¿A qué hora ___ el tren? (llegar)",
+          "questionTts": { "text": "¿A qué hora... el tren? Llegar.", "locale": "es-ES" },
+          "answer": "llega",
+          "answerTts": { "text": "¿A qué hora llega el tren?", "locale": "es-ES" }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "The Preterite: Regular Verbs",
+      "description": "Talk about completed past actions using regular preterite verbs.",
+      "icon": "history",
+      "estimatedMinutes": 210,
+      "tts": { "locale": "es-ES", "speechRate": 0.45 },
+      "vocabulary": [
+        { "spanish": "ayer", "english": "yesterday", "pronunciation": "ah-YEHR", "ttsText": "ayer", "ttsLocale": "es-ES" },
+        { "spanish": "anteayer", "english": "the day before yesterday", "pronunciation": "ahn-teh-ah-YEHR", "ttsText": "anteayer", "ttsLocale": "es-ES" },
+        { "spanish": "la semana pasada", "english": "last week", "pronunciation": "lah seh-MAH-nah pah-SAH-dah", "ttsText": "la semana pasada", "ttsLocale": "es-ES" },
+        { "spanish": "el mes pasado", "english": "last month", "pronunciation": "ehl mehs pah-SAH-doh", "ttsText": "el mes pasado", "ttsLocale": "es-ES" },
+        { "spanish": "el año pasado", "english": "last year", "pronunciation": "ehl AH-nyoh pah-SAH-doh", "ttsText": "el año pasado", "ttsLocale": "es-ES" },
+        { "spanish": "hace dos días", "english": "two days ago", "pronunciation": "AH-seh dohs DEE-ahs", "ttsText": "hace dos días", "ttsLocale": "es-ES" },
+        { "spanish": "anoche", "english": "last night", "pronunciation": "ah-NOH-cheh", "ttsText": "anoche", "ttsLocale": "es-ES" },
+        { "spanish": "hablar → hablé", "english": "I spoke", "pronunciation": "ah-BLEH", "ttsText": "hablar: hablé.", "ttsLocale": "es-ES" },
+        { "spanish": "comer → comí", "english": "I ate", "pronunciation": "koh-MEE", "ttsText": "comer: comí.", "ttsLocale": "es-ES" },
+        { "spanish": "vivir → viví", "english": "I lived", "pronunciation": "bee-BEE", "ttsText": "vivir: viví.", "ttsLocale": "es-ES" },
+        { "spanish": "viajar", "english": "to travel", "pronunciation": "byah-HAR", "ttsText": "viajar", "ttsLocale": "es-ES" },
+        { "spanish": "visitar", "english": "to visit", "pronunciation": "bee-see-TAR", "ttsText": "visitar", "ttsLocale": "es-ES" },
+        { "spanish": "comprar", "english": "to buy", "pronunciation": "kohm-PRAR", "ttsText": "comprar", "ttsLocale": "es-ES" },
+        { "spanish": "conocer", "english": "to meet / to know", "pronunciation": "koh-noh-SEHR", "ttsText": "conocer", "ttsLocale": "es-ES" }
+      ],
+      "grammar": [
+        {
+          "topic": "Regular Preterite Conjugation",
+          "explanation": "-AR verbs: -é, -aste, -ó, -amos, -asteis, -aron. -ER/-IR verbs: -í, -iste, -ió, -imos, -isteis, -ieron.",
+          "examples": [
+            { "text": "hablar → hablé, hablaste, habló, hablamos, hablasteis, hablaron", "ttsText": "hablar: hablé, hablaste, habló, hablamos, hablasteis, hablaron.", "ttsLocale": "es-ES" },
+            { "text": "comer → comí, comiste, comió, comimos, comisteis, comieron", "ttsText": "comer: comí, comiste, comió, comimos, comisteis, comieron.", "ttsLocale": "es-ES" },
+            { "text": "vivir → viví, viviste, vivió, vivimos, vivisteis, vivieron", "ttsText": "vivir: viví, viviste, vivió, vivimos, vivisteis, vivieron.", "ttsLocale": "es-ES" }
+          ]
+        },
+        {
+          "topic": "Time Markers for the Past",
+          "explanation": "Preterite is often used with specific past time markers: ayer, la semana pasada, hace tres días, etc.",
+          "examples": [
+            { "text": "Ayer hablé con mi hermana.", "ttsText": "Ayer hablé con mi hermana.", "ttsLocale": "es-ES" },
+            { "text": "La semana pasada visitamos el museo.", "ttsText": "La semana pasada visitamos el museo.", "ttsLocale": "es-ES" },
+            { "text": "Hace dos años viví en Madrid.", "ttsText": "Hace dos años viví en Madrid.", "ttsLocale": "es-ES" }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "fill_blank",
+          "question": "Ayer yo ___ (hablar) con mi profesor.",
+          "questionTts": { "text": "Ayer yo... con mi profesor. Hablar.", "locale": "es-ES" },
+          "answer": "hablé",
+          "answerTts": { "text": "Ayer yo hablé con mi profesor.", "locale": "es-ES" }
+        },
+        {
+          "type": "multiple_choice",
+          "question": "Complete: 'Ellos ___ (comer) en un restaurante anoche.'",
+          "questionTts": { "text": "Complete: Ellos... en un restaurante anoche. Comer.", "locale": "en-US" },
+          "options": ["comieron", "comió", "comimos", "comiste"],
+          "optionTts": [
+            { "text": "comieron", "locale": "es-ES" },
+            { "text": "comió", "locale": "es-ES" },
+            { "text": "comimos", "locale": "es-ES" },
+            { "text": "comiste", "locale": "es-ES" }
+          ],
+          "answer": "comieron",
+          "answerTts": { "text": "Ellos comieron en un restaurante anoche.", "locale": "es-ES" }
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "The Preterite: Irregular Verbs",
+      "description": "Use common irregular preterite verbs to talk about past experiences.",
+      "icon": "bolt",
+      "estimatedMinutes": 210,
+      "tts": { "locale": "es-ES", "speechRate": 0.45 },
+      "vocabulary": [
+        { "spanish": "ir → fui", "english": "I went", "pronunciation": "fwee", "ttsText": "ir: fui.", "ttsLocale": "es-ES" },
+        { "spanish": "ser → fui", "english": "I was", "pronunciation": "fwee", "ttsText": "ser: fui.", "ttsLocale": "es-ES" },
+        { "spanish": "hacer → hice", "english": "I did / made", "pronunciation": "EE-seh", "ttsText": "hacer: hice.", "ttsLocale": "es-ES" },
+        { "spanish": "tener → tuve", "english": "I had", "pronunciation": "TOO-beh", "ttsText": "tener: tuve.", "ttsLocale": "es-ES" },
+        { "spanish": "estar → estuve", "english": "I was (state)", "pronunciation": "ehs-TOO-beh", "ttsText": "estar: estuve.", "ttsLocale": "es-ES" },
+        { "spanish": "poder → pude", "english": "I could", "pronunciation": "POO-deh", "ttsText": "poder: pude.", "ttsLocale": "es-ES" },
+        { "spanish": "poner → puse", "english": "I put", "pronunciation": "POO-seh", "ttsText": "poner: puse.", "ttsLocale": "es-ES" },
+        { "spanish": "saber → supe", "english": "I found out", "pronunciation": "SOO-peh", "ttsText": "saber: supe.", "ttsLocale": "es-ES" },
+        { "spanish": "venir → vine", "english": "I came", "pronunciation": "BEE-neh", "ttsText": "venir: vine.", "ttsLocale": "es-ES" },
+        { "spanish": "querer → quise", "english": "I wanted / tried", "pronunciation": "KEE-seh", "ttsText": "querer: quise.", "ttsLocale": "es-ES" },
+        { "spanish": "decir → dije", "english": "I said", "pronunciation": "DEE-heh", "ttsText": "decir: dije.", "ttsLocale": "es-ES" },
+        { "spanish": "traer → traje", "english": "I brought", "pronunciation": "TRAH-heh", "ttsText": "traer: traje.", "ttsLocale": "es-ES" }
+      ],
+      "grammar": [
+        {
+          "topic": "Irregular Preterite Stems",
+          "explanation": "Many irregular verbs share the same unstressed endings: -e, -iste, -o, -imos, -isteis, -ieron (no accent on -e/-o forms).",
+          "examples": [
+            { "text": "tener → tuve, tuviste, tuvo, tuvimos, tuvisteis, tuvieron", "ttsText": "tener: tuve, tuviste, tuvo, tuvimos, tuvisteis, tuvieron.", "ttsLocale": "es-ES" },
+            { "text": "estar → estuve, estuviste, estuvo, estuvimos, estuvisteis, estuvieron", "ttsText": "estar: estuve, estuviste, estuvo, estuvimos, estuvisteis, estuvieron.", "ttsLocale": "es-ES" },
+            { "text": "hacer → hice, hiciste, hizo, hicimos, hicisteis, hicieron", "ttsText": "hacer: hice, hiciste, hizo, hicimos, hicisteis, hicieron.", "ttsLocale": "es-ES" }
+          ]
+        },
+        {
+          "topic": "Ser and Ir Share the Same Preterite",
+          "explanation": "Both 'ser' (to be) and 'ir' (to go) use the same preterite forms: fui, fuiste, fue, fuimos, fuisteis, fueron. Context determines the meaning.",
+          "examples": [
+            { "text": "Fui al cine. (I went to the cinema.)", "ttsText": "Fui al cine.", "ttsLocale": "es-ES" },
+            { "text": "Fui estudiante. (I was a student.)", "ttsText": "Fui estudiante.", "ttsLocale": "es-ES" },
+            { "text": "Fue una experiencia increíble.", "ttsText": "Fue una experiencia increíble.", "ttsLocale": "es-ES" }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "fill_blank",
+          "question": "Ayer yo ___ (ir) al mercado.",
+          "questionTts": { "text": "Ayer yo... al mercado. Ir.", "locale": "es-ES" },
+          "answer": "fui",
+          "answerTts": { "text": "Ayer yo fui al mercado.", "locale": "es-ES" }
+        },
+        {
+          "type": "multiple_choice",
+          "question": "Complete: 'Ella ___ (hacer) la tarea anoche.'",
+          "questionTts": { "text": "Complete: Ella... la tarea anoche. Hacer.", "locale": "en-US" },
+          "options": ["hizo", "hice", "hacía", "hace"],
+          "optionTts": [
+            { "text": "hizo", "locale": "es-ES" },
+            { "text": "hice", "locale": "es-ES" },
+            { "text": "hacía", "locale": "es-ES" },
+            { "text": "hace", "locale": "es-ES" }
+          ],
+          "answer": "hizo",
+          "answerTts": { "text": "Ella hizo la tarea anoche.", "locale": "es-ES" }
+        },
+        {
+          "type": "multiple_choice",
+          "question": "What does 'tuve' mean?",
+          "questionTts": { "text": "What does tuve mean?", "locale": "en-US" },
+          "options": ["I had", "I have", "I will have", "I want"],
+          "optionTts": [
+            { "text": "I had", "locale": "en-US" },
+            { "text": "I have", "locale": "en-US" },
+            { "text": "I will have", "locale": "en-US" },
+            { "text": "I want", "locale": "en-US" }
+          ],
+          "answer": "I had",
+          "answerTts": { "text": "tuve means I had.", "locale": "en-US" }
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Telling Past Experiences & Stories",
+      "description": "Narrate past events, trips, and experiences using the preterite and connectors.",
+      "icon": "book",
+      "estimatedMinutes": 210,
+      "tts": { "locale": "es-ES", "speechRate": 0.45 },
+      "vocabulary": [
+        { "spanish": "primero", "english": "first", "pronunciation": "pree-MEH-roh", "ttsText": "primero", "ttsLocale": "es-ES" },
+        { "spanish": "luego", "english": "then", "pronunciation": "LWEH-goh", "ttsText": "luego", "ttsLocale": "es-ES" },
+        { "spanish": "después", "english": "afterwards", "pronunciation": "dehs-PWEHS", "ttsText": "después", "ttsLocale": "es-ES" },
+        { "spanish": "más tarde", "english": "later", "pronunciation": "mahs TAR-deh", "ttsText": "más tarde", "ttsLocale": "es-ES" },
+        { "spanish": "finalmente", "english": "finally", "pronunciation": "fee-nahl-MEHN-teh", "ttsText": "finalmente", "ttsLocale": "es-ES" },
+        { "spanish": "por eso", "english": "that's why", "pronunciation": "pohr EH-soh", "ttsText": "por eso", "ttsLocale": "es-ES" },
+        { "spanish": "sin embargo", "english": "however", "pronunciation": "seen ehm-BAHR-goh", "ttsText": "sin embargo", "ttsLocale": "es-ES" },
+        { "spanish": "el viaje", "english": "the trip", "pronunciation": "ehl BYAH-heh", "ttsText": "el viaje", "ttsLocale": "es-ES" },
+        { "spanish": "las vacaciones", "english": "the holidays/vacation", "pronunciation": "lahs bah-kah-SYOH-nehs", "ttsText": "las vacaciones", "ttsLocale": "es-ES" },
+        { "spanish": "divertido/a", "english": "fun", "pronunciation": "dee-behr-TEE-doh/dah", "ttsText": "divertido. divertida.", "ttsLocale": "es-ES" },
+        { "spanish": "interesante", "english": "interesting", "pronunciation": "een-teh-reh-SAHN-teh", "ttsText": "interesante", "ttsLocale": "es-ES" },
+        { "spanish": "inolvidable", "english": "unforgettable", "pronunciation": "ee-nohl-bee-DAH-bleh", "ttsText": "inolvidable", "ttsLocale": "es-ES" },
+        { "spanish": "conocer a", "english": "to meet (a person)", "pronunciation": "koh-noh-SEHR ah", "ttsText": "conocer a", "ttsLocale": "es-ES" }
+      ],
+      "grammar": [
+        {
+          "topic": "Sequencing Words in Narratives",
+          "explanation": "Use connectors to link past events: primero, luego, después, más tarde, finalmente.",
+          "examples": [
+            { "text": "Primero visité el museo. Luego comí en un restaurante. Después fui al parque. Finalmente volví al hotel.", "ttsText": "Primero visité el museo. Luego comí en un restaurante. Después fui al parque. Finalmente volví al hotel.", "ttsLocale": "es-ES" }
+          ]
+        },
+        {
+          "topic": "Preterite vs. Present Perfect (Introduction)",
+          "explanation": "The present perfect (he hablado) connects a past action to the present. Preterite is for completed past actions with a defined time.",
+          "examples": [
+            { "text": "Ayer visité el museo. (Preterite - finished action)", "ttsText": "Ayer visité el museo.", "ttsLocale": "es-ES" },
+            { "text": "Alguna vez he visitado el museo. (Present perfect - experience)", "ttsText": "Alguna vez he visitado el museo.", "ttsLocale": "es-ES" },
+            { "text": "¿Has viajado a España? (Have you ever traveled to Spain?)", "ttsText": "¿Has viajado a España?", "ttsLocale": "es-ES" }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which word indicates the beginning of a story?",
+          "questionTts": { "text": "Which word indicates the beginning of a story?", "locale": "en-US" },
+          "options": ["Finalmente", "Primero", "Sin embargo", "Por eso"],
+          "optionTts": [
+            { "text": "Finalmente", "locale": "es-ES" },
+            { "text": "Primero", "locale": "es-ES" },
+            { "text": "Sin embargo", "locale": "es-ES" },
+            { "text": "Por eso", "locale": "es-ES" }
+          ],
+          "answer": "Primero",
+          "answerTts": { "text": "Primero.", "locale": "es-ES" }
+        },
+        {
+          "type": "fill_blank",
+          "question": "¿___ viajado a España alguna vez? (Have you traveled...)",
+          "questionTts": { "text": "¿... viajado a España alguna vez?", "locale": "es-ES" },
+          "answer": "Has",
+          "answerTts": { "text": "¿Has viajado a España alguna vez?", "locale": "es-ES" }
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Describing People & Things (Past)",
+      "description": "Describe people's appearance, personality, and past states using the imperfect tense (introduction).",
+      "icon": "person_search",
+      "estimatedMinutes": 210,
+      "tts": { "locale": "es-ES", "speechRate": 0.45 },
+      "vocabulary": [
+        { "spanish": "delgado/a", "english": "slim", "pronunciation": "dehl-GAH-doh/dah", "ttsText": "delgado. delgada.", "ttsLocale": "es-ES" },
+        { "spanish": "gordo/a", "english": "fat", "pronunciation": "GOHR-doh/dah", "ttsText": "gordo. gorda.", "ttsLocale": "es-ES" },
+        { "spanish": "rubio/a", "english": "blonde", "pronunciation": "ROO-byoh/byah", "ttsText": "rubio. rubia.", "ttsLocale": "es-ES" },
+        { "spanish": "moreno/a", "english": "dark-haired / tanned", "pronunciation": "moh-REH-noh/nah", "ttsText": "moreno. morena.", "ttsLocale": "es-ES" },
+        { "spanish": "pelirrojo/a", "english": "red-haired", "pronunciation": "peh-lee-ROH-hoh/hah", "ttsText": "pelirrojo. pelirroja.", "ttsLocale": "es-ES" },
+        { "spanish": "calvo/a", "english": "bald", "pronunciation": "KAHL-boh/bah", "ttsText": "calvo. calva.", "ttsLocale": "es-ES" },
+        { "spanish": "simpático/a", "english": "nice / friendly", "pronunciation": "seem-PAH-tee-koh/kah", "ttsText": "simpático. simpática.", "ttsLocale": "es-ES" },
+        { "spanish": "antipático/a", "english": "unfriendly", "pronunciation": "ahn-tee-PAH-tee-koh/kah", "ttsText": "antipático. antipática.", "ttsLocale": "es-ES" },
+        { "spanish": "tímido/a", "english": "shy", "pronunciation": "TEE-mee-doh/dah", "ttsText": "tímido. tímida.", "ttsLocale": "es-ES" },
+        { "spanish": "alegre", "english": "cheerful", "pronunciation": "ah-LEH-greh", "ttsText": "alegre", "ttsLocale": "es-ES" },
+        { "spanish": "trabajador/a", "english": "hardworking", "pronunciation": "trah-bah-hah-DOHR/doh-rah", "ttsText": "trabajador. trabajadora.", "ttsLocale": "es-ES" },
+        { "spanish": "cuando era niño/a", "english": "when I was a child", "pronunciation": "KWAHN-doh EH-rah NEE-nyoh/nyah", "ttsText": "cuando era niño. cuando era niña.", "ttsLocale": "es-ES" },
+        { "spanish": "antes", "english": "before", "pronunciation": "AHN-tehs", "ttsText": "antes", "ttsLocale": "es-ES" },
+        { "spanish": "en aquella época", "english": "in those days", "pronunciation": "ehn ah-KEH-yah EH-poh-kah", "ttsText": "en aquella época", "ttsLocale": "es-ES" }
+      ],
+      "grammar": [
+        {
+          "topic": "Imperfect Tense: Regular Verbs (Introduction)",
+          "explanation": "-AR: -aba, -abas, -aba, -ábamos, -abais, -aban. -ER/-IR: -ía, -ías, -ía, -íamos, -íais, -ían. Used for descriptions, habits, and ongoing past actions.",
+          "examples": [
+            { "text": "Cuando era niño, jugaba al fútbol todos los días.", "ttsText": "Cuando era niño, jugaba al fútbol todos los días.", "ttsLocale": "es-ES" },
+            { "text": "Mi abuela cocinaba muy bien.", "ttsText": "Mi abuela cocinaba muy bien.", "ttsLocale": "es-ES" },
+            { "text": "Antes vivíamos en una casa pequeña.", "ttsText": "Antes vivíamos en una casa pequeña.", "ttsLocale": "es-ES" }
+          ]
+        },
+        {
+          "topic": "Ser vs. Estar in the Imperfect",
+          "explanation": "Imperfect 'ser' (era) describes permanent characteristics in the past. Imperfect 'estar' (estaba) describes states/locations in the past.",
+          "examples": [
+            { "text": "De niño, era muy tímido. (I was very shy as a child.)", "ttsText": "De niño, era muy tímido.", "ttsLocale": "es-ES" },
+            { "text": "Ayer estaba cansado. (Yesterday I was tired.)", "ttsText": "Ayer estaba cansado.", "ttsLocale": "es-ES" }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "fill_blank",
+          "question": "Cuando ___ niño, jugaba mucho. (ser)",
+          "questionTts": { "text": "Cuando... niño, jugaba mucho. Ser.", "locale": "es-ES" },
+          "answer": "era",
+          "answerTts": { "text": "Cuando era niño, jugaba mucho.", "locale": "es-ES" }
+        },
+        {
+          "type": "multiple_choice",
+          "question": "Complete: 'Mi abuelo ___ (cocinar) muy bien.'",
+          "questionTts": { "text": "Complete: Mi abuelo... muy bien. Cocinar.", "locale": "en-US" },
+          "options": ["cocinaba", "cocinó", "cocina", "cocinará"],
+          "optionTts": [
+            { "text": "cocinaba", "locale": "es-ES" },
+            { "text": "cocinó", "locale": "es-ES" },
+            { "text": "cocina", "locale": "es-ES" },
+            { "text": "cocinará", "locale": "es-ES" }
+          ],
+          "answer": "cocinaba",
+          "answerTts": { "text": "Mi abuelo cocinaba muy bien.", "locale": "es-ES" }
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "At a Restaurant",
+      "description": "Order food and drinks, ask about the menu, and handle the bill.",
+      "icon": "restaurant",
+      "estimatedMinutes": 210,
+      "tts": { "locale": "es-ES", "speechRate": 0.45 },
+      "vocabulary": [
+        { "spanish": "la carta", "english": "the menu", "pronunciation": "lah KAR-tah", "ttsText": "la carta", "ttsLocale": "es-ES" },
+        { "spanish": "el camarero", "english": "the waiter", "pronunciation": "ehl kah-mah-REH-roh", "ttsText": "el camarero", "ttsLocale": "es-ES" },
+        { "spanish": "la mesa", "english": "the table", "pronunciation": "lah MEH-sah", "ttsText": "la mesa", "ttsLocale": "es-ES" },
+        { "spanish": "el primer plato", "english": "the first course", "pronunciation": "ehl pree-MEHR PLAH-toh", "ttsText": "el primer plato", "ttsLocale": "es-ES" },
+        { "spanish": "el segundo plato", "english": "the main course", "pronunciation": "ehl seh-GOON-doh PLAH-toh", "ttsText": "el segundo plato", "ttsLocale": "es-ES" },
+        { "spanish": "el postre", "english": "the dessert", "pronunciation": "ehl POHS-treh", "ttsText": "el postre", "ttsLocale": "es-ES" },
+        { "spanish": "la bebida", "english": "the drink", "pronunciation": "lah beh-BEE-dah", "ttsText": "la bebida", "ttsLocale": "es-ES" },
+        { "spanish": "¿Qué me recomienda?", "english": "What do you recommend?", "pronunciation": "keh meh reh-koh-MYEHN-dah", "ttsText": "¿Qué me recomienda?", "ttsLocale": "es-ES" },
+        { "spanish": "Para mí...", "english": "For me...", "pronunciation": "PAH-rah mee", "ttsText": "Para mí", "ttsLocale": "es-ES" },
+        { "spanish": "De primero...", "english": "For the first course...", "pronunciation": "deh pree-MEHR-roh", "ttsText": "De primero", "ttsLocale": "es-ES" },
+        { "spanish": "De segundo...", "english": "For the main course...", "pronunciation": "deh seh-GOON-doh", "ttsText": "De segundo", "ttsLocale": "es-ES" },
+        { "spanish": "De postre...", "english": "For dessert...", "pronunciation": "deh POHS-treh", "ttsText": "De postre", "ttsLocale": "es-ES" },
+        { "spanish": "la cuenta", "english": "the bill", "pronunciation": "lah KWEHN-tah", "ttsText": "la cuenta", "ttsLocale": "es-ES" },
+        { "spanish": "sin gluten", "english": "gluten-free", "pronunciation": "seen GLOO-tehn", "ttsText": "sin gluten", "ttsLocale": "es-ES" },
+        { "spanish": "vegetariano/a", "english": "vegetarian", "pronunciation": "beh-heh-tah-RYAH-noh/nah", "ttsText": "vegetariano. vegetariana.", "ttsLocale": "es-ES" },
+        { "spanish": "¡Que aproveche!", "english": "Enjoy your meal!", "pronunciation": "keh ah-proh-BEH-cheh", "ttsText": "¡Que aproveche!", "ttsLocale": "es-ES" }
+      ],
+      "grammar": [
+        {
+          "topic": "Ordering with 'Para mí' and 'Quiero'",
+          "explanation": "'Para mí' (for me) is a polite way to order. 'Querría' (would like) is more polite than 'quiero' (I want).",
+          "examples": [
+            { "text": "Para mí, una sopa de primero.", "ttsText": "Para mí, una sopa de primero.", "ttsLocale": "es-ES" },
+            { "text": "Querría el pollo asado, por favor.", "ttsText": "Querría el pollo asado, por favor.", "ttsLocale": "es-ES" },
+            { "text": "¿Nos trae la cuenta, por favor?", "ttsText": "¿Nos trae la cuenta, por favor?", "ttsLocale": "es-ES" }
+          ]
+        },
+        {
+          "topic": "Direct Object Pronouns with Food",
+          "explanation": "Use lo/la/los/las to refer to dishes/drinks already mentioned.",
+          "examples": [
+            { "text": "¿Tiene paella? — Sí, la tenemos. (Yes, we have it.)", "ttsText": "¿Tiene paella? Sí, la tenemos.", "ttsLocale": "es-ES" },
+            { "text": "¿Los quieres con patatas? (Do you want them with potatoes?)", "ttsText": "¿Los quieres con patatas?", "ttsLocale": "es-ES" }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "How do you ask for the bill?",
+          "questionTts": { "text": "How do you ask for the bill?", "locale": "en-US" },
+          "options": ["La carta, por favor", "La cuenta, por favor", "El postre, por favor", "La mesa, por favor"],
+          "optionTts": [
+            { "text": "La carta, por favor", "locale": "es-ES" },
+            { "text": "La cuenta, por favor", "locale": "es-ES" },
+            { "text": "El postre, por favor", "locale": "es-ES" },
+            { "text": "La mesa, por favor", "locale": "es-ES" }
+          ],
+          "answer": "La cuenta, por favor",
+          "answerTts": { "text": "La cuenta, por favor.", "locale": "es-ES" }
+        },
+        {
+          "type": "fill_blank",
+          "question": "___ mí, una ensalada. (For me...)",
+          "questionTts": { "text": "... mí, una ensalada. For me.", "locale": "es-ES" },
+          "answer": "Para",
+          "answerTts": { "text": "Para mí, una ensalada.", "locale": "es-ES" }
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "Health, Body & Emergencies",
+      "description": "Describe symptoms, talk about health, and handle emergencies using 'doler' and 'tener'.",
+      "icon": "local_hospital",
+      "estimatedMinutes": 210,
+      "tts": { "locale": "es-ES", "speechRate": 0.45 },
+      "vocabulary": [
+        { "spanish": "la cabeza", "english": "the head", "pronunciation": "lah kah-BEH-sah", "ttsText": "la cabeza", "ttsLocale": "es-ES" },
+        { "spanish": "la garganta", "english": "the throat", "pronunciation": "lah gar-GAHN-tah", "ttsText": "la garganta", "ttsLocale": "es-ES" },
+        { "spanish": "el estómago", "english": "the stomach", "pronunciation": "ehl ehs-TOH-mah-goh", "ttsText": "el estómago", "ttsLocale": "es-ES" },
+        { "spanish": "la espalda", "english": "the back", "pronunciation": "lah ehs-PAHL-dah", "ttsText": "la espalda", "ttsLocale": "es-ES" },
+        { "spanish": "el brazo", "english": "the arm", "pronunciation": "ehl BRAH-soh", "ttsText": "el brazo", "ttsLocale": "es-ES" },
+        { "spanish": "la pierna", "english": "the leg", "pronunciation": "lah PYEHR-nah", "ttsText": "la pierna", "ttsLocale": "es-ES" },
+        { "spanish": "doler", "english": "to hurt / to ache", "pronunciation": "doh-LEHR", "ttsText": "doler", "ttsLocale": "es-ES" },
+        { "spanish": "Me duele la cabeza", "english": "My head hurts", "pronunciation": "meh DWEH-leh lah kah-BEH-sah", "ttsText": "Me duele la cabeza", "ttsLocale": "es-ES" },
+        { "spanish": "Me duele el estómago", "english": "My stomach hurts", "pronunciation": "meh DWEH-leh ehl ehs-TOH-mah-goh", "ttsText": "Me duele el estómago", "ttsLocale": "es-ES" },
+        { "spanish": "tener fiebre", "english": "to have a fever", "pronunciation": "teh-NEHR FYEH-breh", "ttsText": "tener fiebre", "ttsLocale": "es-ES" },
+        { "spanish": "tener tos", "english": "to have a cough", "pronunciation": "teh-NEHR tohs", "ttsText": "tener tos", "ttsLocale": "es-ES" },
+        { "spanish": "estar resfriado/a", "english": "to have a cold", "pronunciation": "ehs-TAR rehs-free-AH-doh/dah", "ttsText": "estar resfriado. estar resfriada.", "ttsLocale": "es-ES" },
+        { "spanish": "la receta", "english": "the prescription", "pronunciation": "lah reh-SEH-tah", "ttsText": "la receta", "ttsLocale": "es-ES" },
+        { "spanish": "la pastilla", "english": "the pill", "pronunciation": "lah pahs-TEE-yah", "ttsText": "la pastilla", "ttsLocale": "es-ES" },
+        { "spanish": "¡Socorro!", "english": "Help!", "pronunciation": "soh-KOH-rroh", "ttsText": "¡Socorro!", "ttsLocale": "es-ES" },
+        { "spanish": "¡Llame a una ambulancia!", "english": "Call an ambulance!", "pronunciation": "YAH-meh ah OO-nah ahm-boo-LAHN-syah", "ttsText": "¡Llame a una ambulancia!", "ttsLocale": "es-ES" }
+      ],
+      "grammar": [
+        {
+          "topic": "Doler (to hurt) - Like Gustar",
+          "explanation": "The body part is the subject. Use 'me duele' (singular body part) or 'me duelen' (plural body parts). Also: te duele, le duele, nos duele, les duele.",
+          "examples": [
+            { "text": "Me duele la cabeza.", "ttsText": "Me duele la cabeza.", "ttsLocale": "es-ES" },
+            { "text": "Me duelen los pies.", "ttsText": "Me duelen los pies.", "ttsLocale": "es-ES" },
+            { "text": "¿Te duele la garganta?", "ttsText": "¿Te duele la garganta?", "ttsLocale": "es-ES" },
+            { "text": "Le duele el estómago.", "ttsText": "Le duele el estómago.", "ttsLocale": "es-ES" }
+          ]
+        },
+        {
+          "topic": "Tener + Health Expressions",
+          "explanation": "Many health conditions use 'tener': tener fiebre, tener tos, tener dolor de...",
+          "examples": [
+            { "text": "Tengo fiebre y dolor de cabeza.", "ttsText": "Tengo fiebre y dolor de cabeza.", "ttsLocale": "es-ES" },
+            { "text": "¿Tienes tos?", "ttsText": "¿Tienes tos?", "ttsLocale": "es-ES" },
+            { "text": "Tengo dolor de garganta.", "ttsText": "Tengo dolor de garganta.", "ttsLocale": "es-ES" }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "fill_blank",
+          "question": "Me ___ la cabeza. (doler)",
+          "questionTts": { "text": "Me... la cabeza. Doler.", "locale": "es-ES" },
+          "answer": "duele",
+          "answerTts": { "text": "Me duele la cabeza.", "locale": "es-ES" }
+        },
+        {
+          "type": "multiple_choice",
+          "question": "Complete: 'Me ___ los ojos.' (My eyes hurt.)",
+          "questionTts": { "text": "Complete: Me... los ojos. My eyes hurt.", "locale": "en-US" },
+          "options": ["duele", "duelen", "doler", "dolía"],
+          "optionTts": [
+            { "text": "duele", "locale": "es-ES" },
+            { "text": "duelen", "locale": "es-ES" },
+            { "text": "doler", "locale": "es-ES" },
+            { "text": "dolía", "locale": "es-ES" }
+          ],
+          "answer": "duelen",
+          "answerTts": { "text": "Me duelen los ojos.", "locale": "es-ES" }
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "Review & Real-Life Conversations",
+      "description": "Consolidate A2 skills: daily routines, shopping, directions, past experiences, and practical conversations.",
+      "icon": "forum",
+      "estimatedMinutes": 210,
+      "tts": { "locale": "es-ES", "speechRate": 0.45 },
+      "vocabulary": [
+        { "spanish": "¿Puede ayudarme?", "english": "Can you help me?", "pronunciation": "PWEH-deh ah-yoo-DAR-meh", "ttsText": "¿Puede ayudarme?", "ttsLocale": "es-ES" },
+        { "spanish": "¿Me lo puede envolver para regalo?", "english": "Can you gift-wrap it for me?", "pronunciation": "meh loh PWEH-deh ehn-bohl-BEHR PAH-rah reh-GAH-loh", "ttsText": "¿Me lo puede envolver para regalo?", "ttsLocale": "es-ES" },
+        { "spanish": "¿Tiene algo más barato?", "english": "Do you have anything cheaper?", "pronunciation": "TYEH-neh AHL-goh mahs bah-RAH-toh", "ttsText": "¿Tiene algo más barato?", "ttsLocale": "es-ES" },
+        { "spanish": "¿Cuánto tarda en llegar?", "english": "How long does it take to arrive?", "pronunciation": "KWAHN-toh TAR-dah ehn yeh-GAR", "ttsText": "¿Cuánto tarda en llegar?", "ttsLocale": "es-ES" },
+        { "spanish": "¿Me puede decir dónde está...?", "english": "Can you tell me where ... is?", "pronunciation": "meh PWEH-deh deh-SEER DOHN-deh ehs-TAH", "ttsText": "¿Me puede decir dónde está?", "ttsLocale": "es-ES" },
+        { "spanish": "¿Qué me recomienda?", "english": "What do you recommend?", "pronunciation": "keh meh reh-koh-MYEHN-dah", "ttsText": "¿Qué me recomienda?", "ttsLocale": "es-ES" },
+        { "spanish": "Lo siento, no lo sé", "english": "Sorry, I don't know", "pronunciation": "loh SYEHN-toh noh loh seh", "ttsText": "Lo siento, no lo sé", "ttsLocale": "es-ES" },
+        { "spanish": "Muchas gracias por su ayuda", "english": "Thank you very much for your help", "pronunciation": "MOO-chahs GRAH-syahs pohr soo ah-YOO-dah", "ttsText": "Muchas gracias por su ayuda", "ttsLocale": "es-ES" },
+        { "spanish": "De nada", "english": "You're welcome", "pronunciation": "deh NAH-dah", "ttsText": "De nada", "ttsLocale": "es-ES" },
+        { "spanish": "Perdone, ¿puedo preguntarle algo?", "english": "Excuse me, can I ask you something?", "pronunciation": "pehr-DOH-neh PWEH-doh preh-goon-TAR-leh AHL-goh", "ttsText": "Perdone, ¿puedo preguntarle algo?", "ttsLocale": "es-ES" }
+      ],
+      "grammar": [
+        {
+          "topic": "Formal Commands (usted) Review",
+          "explanation": "Use third-person singular of present subjunctive for formal commands: hable, coma, viva, vaya, tenga, haga, diga.",
+          "examples": [
+            { "text": "Hable más despacio, por favor. (Speak slower, please.)", "ttsText": "Hable más despacio, por favor.", "ttsLocale": "es-ES" },
+            { "text": "Vaya todo recto. (Go straight ahead.)", "ttsText": "Vaya todo recto.", "ttsLocale": "es-ES" },
+            { "text": "Tenga cuidado. (Be careful.)", "ttsText": "Tenga cuidado.", "ttsLocale": "es-ES" }
+          ]
+        },
+        {
+          "topic": "Preterite + Imperfect in Context",
+          "explanation": "Imperfect sets the scene/background; preterite describes completed actions that moved the story forward.",
+          "examples": [
+            { "text": "Ayer estaba en el centro cuando vi a mi amigo. (I was downtown when I saw my friend.)", "ttsText": "Ayer estaba en el centro cuando vi a mi amigo.", "ttsLocale": "es-ES" },
+            { "text": "Hacía sol y la gente caminaba por la calle. De repente, empezó a llover.", "ttsText": "Hacía sol y la gente caminaba por la calle. De repente, empezó a llover.", "ttsLocale": "es-ES" }
+          ]
+        }
+      ],
+      "conversationPractice": [
+        {
+          "scenario": "Shopping for a gift",
+          "dialogue": [
+            { "speaker": "A", "text": "Perdone, ¿puede ayudarme?", "ttsText": "Perdone, ¿puede ayudarme?", "ttsLocale": "es-ES", "ttsVoice": "female" },
+            { "speaker": "B", "text": "Sí, claro. ¿Qué busca?", "ttsText": "Sí, claro. ¿Qué busca?", "ttsLocale": "es-ES", "ttsVoice": "male" },
+            { "speaker": "A", "text": "Busco una chaqueta para mi padre.", "ttsText": "Busco una chaqueta para mi padre.", "ttsLocale": "es-ES", "ttsVoice": "female" },
+            { "speaker": "B", "text": "¿Qué talla usa?", "ttsText": "¿Qué talla usa?", "ttsLocale": "es-ES", "ttsVoice": "male" },
+            { "speaker": "A", "text": "Usa la talla L. ¿Cuánto cuesta esta?", "ttsText": "Usa la talla ele. ¿Cuánto cuesta esta?", "ttsLocale": "es-ES", "ttsVoice": "female" },
+            { "speaker": "B", "text": "Cuesta cincuenta euros.", "ttsText": "Cuesta cincuenta euros.", "ttsLocale": "es-ES", "ttsVoice": "male" },
+            { "speaker": "A", "text": "¿Me la puede envolver para regalo?", "ttsText": "¿Me la puede envolver para regalo?", "ttsLocale": "es-ES", "ttsVoice": "female" },
+            { "speaker": "B", "text": "Por supuesto.", "ttsText": "Por supuesto.", "ttsLocale": "es-ES", "ttsVoice": "male" }
+          ]
+        },
+        {
+          "scenario": "Telling a friend about a trip",
+          "dialogue": [
+            { "speaker": "A", "text": "¿Qué tal las vacaciones?", "ttsText": "¿Qué tal las vacaciones?", "ttsLocale": "es-ES", "ttsVoice": "female" },
+            { "speaker": "B", "text": "Muy bien, gracias. Fui a Sevilla con mi familia.", "ttsText": "Muy bien, gracias. Fui a Sevilla con mi familia.", "ttsLocale": "es-ES", "ttsVoice": "male" },
+            { "speaker": "A", "text": "¿Qué visitasteis?", "ttsText": "¿Qué visitasteis?", "ttsLocale": "es-ES", "ttsVoice": "female" },
+            { "speaker": "B", "text": "Primero visitamos la catedral y la Giralda. Luego comimos en un restaurante típico.", "ttsText": "Primero visitamos la catedral y la Giralda. Luego comimos en un restaurante típico.", "ttsLocale": "es-ES", "ttsVoice": "male" },
+            { "speaker": "A", "text": "¿Qué tal la comida?", "ttsText": "¿Qué tal la comida?", "ttsLocale": "es-ES", "ttsVoice": "female" },
+            { "speaker": "B", "text": "¡Deliciosa! Me encantó el gazpacho.", "ttsText": "¡Deliciosa! Me encantó el gazpacho.", "ttsLocale": "es-ES", "ttsVoice": "male" },
+            { "speaker": "A", "text": "¿Y el tiempo?", "ttsText": "¿Y el tiempo?", "ttsLocale": "es-ES", "ttsVoice": "female" },
+            { "speaker": "B", "text": "Hacía mucho calor, pero fue un viaje inolvidable.", "ttsText": "Hacía mucho calor, pero fue un viaje inolvidable.", "ttsLocale": "es-ES", "ttsVoice": "male" }
+          ]
+        }
+      ],
+      "exercises": [
+        {
+          "type": "multiple_choice",
+          "question": "Which sentence describes a completed past action?",
+          "questionTts": { "text": "Which sentence describes a completed past action?", "locale": "en-US" },
+          "options": ["Caminaba por la calle.", "Fui al mercado ayer.", "Solía jugar al fútbol.", "Estaba lloviendo."],
+          "optionTts": [
+            { "text": "Caminaba por la calle.", "locale": "es-ES" },
+            { "text": "Fui al mercado ayer.", "locale": "es-ES" },
+            { "text": "Solía jugar al fútbol.", "locale": "es-ES" },
+            { "text": "Estaba lloviendo.", "locale": "es-ES" }
+          ],
+          "answer": "Fui al mercado ayer.",
+          "answerTts": { "text": "Fui al mercado ayer.", "locale": "es-ES" }
+        },
+        {
+          "type": "fill_blank",
+          "question": "Perdone, ¿___ ayudarme? (Can you help me?)",
+          "questionTts": { "text": "Perdone, ¿... ayudarme? Can you help me.", "locale": "es-ES" },
+          "answer": "puede",
+          "answerTts": { "text": "Perdone, ¿puede ayudarme?", "locale": "es-ES" }
+        },
+        {
+          "type": "multiple_choice",
+          "question": "Complete: 'Ayer ___ (hablar) con el camarero.'",
+          "questionTts": { "text": "Complete: Ayer... con el camarero. Hablar.", "locale": "en-US" },
+          "options": ["hablé", "hablaba", "hablo", "hablaré"],
+          "optionTts": [
+            { "text": "hablé", "locale": "es-ES" },
+            { "text": "hablaba", "locale": "es-ES" },
+            { "text": "hablo", "locale": "es-ES" },
+            { "text": "hablaré", "locale": "es-ES" }
+          ],
+          "answer": "hablé",
+          "answerTts": { "text": "Ayer hablé con el camarero.", "locale": "es-ES" }
+        }
+      ]
+    }
+  ]
+}
